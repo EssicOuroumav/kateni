@@ -1,14 +1,14 @@
 {
- "verifie_le": "28/11/2026",
+ "verifie_le": "29/11/2026",
  "en_saison": 39,
  "treve": false,
  "alertes": [
   {
    "championnat": "POR",
    "dernier": "08/11/2026",
-   "jours": 20,
+   "jours": 21,
    "seuil": 10,
-   "jours_de_match_l_an_dernier": 2,
+   "jours_de_match_l_an_dernier": 3,
    "en_retard": true
   }
  ]

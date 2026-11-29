@@ -303,12 +303,62 @@ NBA,2026-11-29 01:30:00Z,Houston Rockets,Philadelphia 76ers,2026-11-28 21:54:37Z
 NCAA,2026-11-29 03:00:00Z,UC San Diego Tritons,Loyola Marymount Lions,2026-11-28 21:54:59Z,Draft Kings,-1.5,153.5,1.769,2.1
 NCAA,2026-11-29 03:30:00Z,Louisville Cardinals,Creighton Bluejays,2026-11-28 14:23:35Z,DraftKings,-4.5,158.5,1.488,2.7
 NCAA,2026-11-29 03:30:00Z,Creighton Bluejays,Louisville Cardinals,2026-11-28 21:54:59Z,Draft Kings,6.5,158.5,2.95,1.42
-NCAA,2026-11-29 18:00:00Z,Dayton Flyers,Memphis Tigers,2026-11-28 21:55:00Z,Draft Kings,6.5,154.5,3.5,1.323
-NCAA,2026-11-29 18:00:00Z,Massachusetts Minutemen,Loyola Chicago Ramblers,2026-11-28 21:55:00Z,Draft Kings,1.5,145.5,1.952,1.87
-NCAA,2026-11-29 19:00:00Z,New Mexico Lobos,Utah State Aggies,2026-11-28 21:55:00Z,Draft Kings,3.5,162.5,2.3,1.645
-NCAA,2026-11-29 19:00:00Z,Florida Atlantic Owls,Davidson Wildcats,2026-11-28 21:55:00Z,Draft Kings,2.5,145.5,2.24,1.676
-NCAA,2026-11-29 20:30:00Z,Saint Louis Billikens,South Florida Bulls,2026-11-28 21:55:00Z,Draft Kings,-4.5,165.5,1.459,2.8
-NBA,2026-12-05 00:00:00Z,Atlanta Hawks,Philadelphia 76ers,2026-11-28 21:54:38Z,Draft Kings,1.5,229.5,1.99,1.855
-NBA,2026-12-05 02:30:00Z,Dallas Mavericks,San Antonio Spurs,2026-11-28 21:54:38Z,Draft Kings,8.5,222.5,3.7,1.298
-NBA,2026-12-06 00:30:00Z,Detroit Pistons,Boston Celtics,2026-11-28 21:54:39Z,Draft Kings,4.5,206.5,2.46,1.575
-NBA,2026-12-06 03:00:00Z,Portland Trail Blazers,Memphis Grizzlies,2026-11-28 21:54:39Z,Draft Kings,-5.5,226.5,1.472,2.77
+NCAA,2026-11-29 17:00:00Z,Maine Black Bears,Niagara Purple Eagles,2026-11-29 14:26:40Z,DraftKings,-3.5,136.5,1.602,2.4
+NCAA,2026-11-29 17:00:00Z,Colgate Raiders,Merrimack Warriors,2026-11-29 14:26:40Z,DraftKings,-1.5,128.5,1.847,1.98
+NCAA,2026-11-29 18:00:00Z,Dayton Flyers,Memphis Tigers,2026-11-29 14:26:40Z,DraftKings,6.5,152.5,3.2,1.37
+NCAA,2026-11-29 18:00:00Z,Massachusetts Minutemen,Loyola Chicago Ramblers,2026-11-29 14:26:40Z,DraftKings,1.5,144.5,2.02,1.82
+NCAA,2026-11-29 18:00:00Z,UMass Lowell River Hawks,Radford Highlanders,2026-11-29 14:26:40Z,DraftKings,-1.5,138.5,,
+NCAA,2026-11-29 18:00:00Z,App State Mountaineers,Dartmouth Big Green,2026-11-29 14:26:40Z,DraftKings,-8.5,138.5,1.192,4.9
+NCAA,2026-11-29 18:30:00Z,UIC Flames,Canisius Golden Griffins,2026-11-29 14:26:40Z,DraftKings,-22.5,137.5,1.015,21.0
+NCAA,2026-11-29 19:00:00Z,Green Bay Phoenix,North Dakota Fighting Hawks,2026-11-29 14:26:40Z,DraftKings,-9.5,148.5,1.213,4.6
+NCAA,2026-11-29 19:00:00Z,Charleston Cougars,Howard Bison,2026-11-29 14:26:40Z,DraftKings,-8.5,156.5,1.253,4.1
+NCAA,2026-11-29 19:00:00Z,Tulsa Golden Hurricane,IU Indianapolis Jaguars,2026-11-29 14:26:40Z,DraftKings,-14.5,157.5,1.074,9.0
+NCAA,2026-11-29 19:00:00Z,New Mexico Lobos,Utah State Aggies,2026-11-29 14:26:40Z,DraftKings,1.5,162.5,1.98,1.847
+NCAA,2026-11-29 19:00:00Z,Fairfield Stags,Central Connecticut Blue Devils,2026-11-29 14:26:40Z,DraftKings,-8.5,133.5,1.253,4.1
+NCAA,2026-11-29 19:00:00Z,Yale Bulldogs,Quinnipiac Bobcats,2026-11-29 14:26:40Z,DraftKings,-9.5,140.5,1.187,5.0
+NCAA,2026-11-29 19:00:00Z,Florida Atlantic Owls,Davidson Wildcats,2026-11-29 14:26:40Z,DraftKings,1.5,144.5,2.0,1.833
+NCAA,2026-11-29 19:00:00Z,Holy Cross Crusaders,New Hampshire Wildcats,2026-11-29 14:26:40Z,DraftKings,4.5,140.5,2.6,1.521
+NCAA,2026-11-29 19:00:00Z,Arkansas State Red Wolves,Rice Owls,2026-11-29 14:26:40Z,DraftKings,-6.5,169.5,1.351,3.3
+NCAA,2026-11-29 19:00:00Z,Sacred Heart Pioneers,NJIT Highlanders,2026-11-29 14:26:40Z,DraftKings,-7.5,149.5,1.294,3.7
+NCAA,2026-11-29 19:00:00Z,Tulane Green Wave,UL Monroe Warhawks,2026-11-29 14:26:40Z,DraftKings,-9.5,150.5,1.187,5.0
+NCAA,2026-11-29 19:00:00Z,South Carolina Upstate Spartans,West Georgia Wolves,2026-11-29 14:26:40Z,DraftKings,-1.5,149.5,1.833,2.0
+NCAA,2026-11-29 19:30:00Z,Oregon State Beavers,Milwaukee Panthers,2026-11-29 14:26:40Z,DraftKings,-17.5,157.5,1.042,13.0
+NCAA,2026-11-29 19:30:00Z,Hofstra Pride,Vermont Catamounts,2026-11-29 14:26:40Z,DraftKings,-1.5,130.5,1.87,1.952
+NCAA,2026-11-29 19:30:00Z,Lafayette Leopards,Le Moyne Dolphins,2026-11-29 14:26:40Z,DraftKings,-6.5,143.5,1.377,3.15
+NCAA,2026-11-29 20:00:00Z,Charlotte 49ers,Western Carolina Catamounts,2026-11-29 14:26:40Z,DraftKings,-11.5,146.5,1.125,6.5
+NCAA,2026-11-29 20:00:00Z,Florida State Seminoles,West Florida Argonauts,2026-11-29 14:26:40Z,DraftKings,-26.5,152.5,1.005,36.0
+NCAA,2026-11-29 20:00:00Z,Longwood Lancers,Maryland Eastern Shore Hawks,2026-11-29 14:26:40Z,DraftKings,-14.5,138.5,,
+NCAA,2026-11-29 20:00:00Z,Wyoming Cowboys,Eastern Washington Eagles,2026-11-29 14:26:40Z,DraftKings,-13.5,151.5,1.095,7.75
+NCAA,2026-11-29 20:00:00Z,Oklahoma State Cowboys,Tennessee State Tigers,2026-11-29 14:26:40Z,DraftKings,-23.5,170.5,1.015,21.0
+NBA,2026-11-29 20:30:00Z,Cleveland Cavaliers,Miami Heat,2026-11-29 14:26:15Z,DraftKings,1.5,240.5,1.943,1.901
+NCAA,2026-11-29 20:30:00Z,Saint Louis Billikens,South Florida Bulls,2026-11-29 14:26:40Z,DraftKings,-5.5,166.5,1.459,2.8
+NBA,2026-11-29 21:00:00Z,Memphis Grizzlies,Los Angeles Lakers,2026-11-29 14:26:15Z,DraftKings,4.5,229.5,2.6,1.524
+NBA,2026-11-29 21:00:00Z,San Antonio Spurs,Boston Celtics,2026-11-29 14:26:15Z,DraftKings,-4.5,213.5,1.51,2.64
+NCAA,2026-11-29 21:00:00Z,Houston Cougars,Queens University Royals,2026-11-29 14:26:40Z,DraftKings,-36.5,152.5,,
+NCAA,2026-11-29 21:00:00Z,Texas Southern Tigers,Tarleton State Texans,2026-11-29 14:26:40Z,DraftKings,6.5,151.5,3.25,1.36
+NCAA,2026-11-29 21:00:00Z,Southern Miss Golden Eagles,Grambling Tigers,2026-11-29 14:26:40Z,DraftKings,-8.5,152.5,1.253,4.1
+NCAA,2026-11-29 21:00:00Z,SIU Edwardsville Cougars,UTSA Roadrunners,2026-11-29 14:26:40Z,DraftKings,1.5,143.5,1.98,1.847
+NCAA,2026-11-29 21:00:00Z,Boise State Broncos,North Dakota State Bison,2026-11-29 14:26:40Z,DraftKings,-10.5,155.5,1.154,5.7
+NCAA,2026-11-29 21:00:00Z,Bryant Bulldogs,Iona Gaels,2026-11-29 14:26:40Z,DraftKings,-1.5,127.5,1.8,2.05
+NCAA,2026-11-29 21:00:00Z,East Tennessee State Buccaneers,Morehead State Eagles,2026-11-29 14:26:40Z,DraftKings,-12.5,139.5,1.095,7.75
+NCAA,2026-11-29 21:00:00Z,James Madison Dukes,William & Mary Tribe,2026-11-29 14:26:40Z,DraftKings,-6.5,159.5,1.351,3.3
+NCAA,2026-11-29 21:00:00Z,Stanford Cardinal,Portland Pilots,2026-11-29 14:26:40Z,DraftKings,-16.5,146.5,1.048,12.0
+NCAA,2026-11-29 21:00:00Z,American University Eagles,Hampton Pirates,2026-11-29 14:26:40Z,DraftKings,-8.5,133.5,1.253,4.1
+NBA,2026-11-29 22:00:00Z,Utah Jazz,Phoenix Suns,2026-11-29 14:26:15Z,DraftKings,4.5,222.5,2.69,1.493
+NCAA,2026-11-29 22:00:00Z,Texas State Bobcats,Nicholls Colonels,2026-11-29 14:26:40Z,DraftKings,-19.5,140.5,,
+NCAA,2026-11-29 22:00:00Z,LSU New Orleans Privateers,Florida Gulf Coast Eagles,2026-11-29 14:26:40Z,DraftKings,1.5,147.5,2.14,1.741
+NCAA,2026-11-29 22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,2026-11-29 14:26:40Z,DraftKings,-24.5,161.5,1.011,26.0
+NBA,2026-11-29 23:00:00Z,Detroit Pistons,Orlando Magic,2026-11-29 14:26:15Z,DraftKings,-4.5,207.5,1.508,2.64
+NBA,2026-11-29 23:00:00Z,New York Knicks,Atlanta Hawks,2026-11-29 14:26:15Z,DraftKings,-5.5,217.5,1.448,2.85
+NBA,2026-11-29 23:00:00Z,Toronto Raptors,Denver Nuggets,2026-11-29 14:26:15Z,DraftKings,3.5,223.5,2.42,1.592
+NBA,2026-11-29 23:00:00Z,Portland Trail Blazers,New Orleans Pelicans,2026-11-29 14:26:15Z,DraftKings,-10.5,229.5,1.221,4.51
+NCAA,2026-11-29 23:00:00Z,Fresno State Bulldogs,South Dakota State Jackrabbits,2026-11-29 14:26:40Z,DraftKings,-2.5,149.5,1.741,2.14
+NCAA,2026-11-29 23:30:00Z,North Texas Mean Green,Drake Bulldogs,2026-11-29 14:26:40Z,DraftKings,-1.5,140.5,1.909,1.909
+NCAA,2026-11-30 00:30:00Z,Washington Huskies,Norfolk State Spartans,2026-11-29 14:26:40Z,DraftKings,-23.5,144.5,1.011,26.0
+NCAA,2026-11-30 01:00:00Z,Grand Canyon Lopes,Incarnate Word Cardinals,2026-11-29 14:26:40Z,DraftKings,-32.5,154.5,,
+NBA,2026-11-30 01:30:00Z,Golden State Warriors,LA Clippers,2026-11-29 14:26:15Z,DraftKings,-2.5,215.5,1.649,2.3
+NBA,2026-11-30 02:00:00Z,Sacramento Kings,Minnesota Timberwolves,2026-11-29 14:26:15Z,DraftKings,8.5,220.5,3.86,1.279
+NBA,2026-12-05 00:00:00Z,Atlanta Hawks,Philadelphia 76ers,2026-11-29 14:26:17Z,DraftKings,1.5,229.5,1.952,1.885
+NBA,2026-12-05 02:30:00Z,Dallas Mavericks,San Antonio Spurs,2026-11-29 14:26:17Z,DraftKings,8.5,222.5,3.61,1.309
+NBA,2026-12-06 00:30:00Z,Detroit Pistons,Boston Celtics,2026-11-29 14:26:17Z,DraftKings,4.5,205.5,2.46,1.575
+NBA,2026-12-06 03:00:00Z,Portland Trail Blazers,Memphis Grizzlies,2026-11-29 14:26:17Z,DraftKings,-5.5,226.5,1.446,2.86
