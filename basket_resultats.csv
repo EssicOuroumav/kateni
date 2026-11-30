@@ -20062,6 +20062,7 @@ NCAA,2026-11-29 18:00:00Z,Massachusetts Minutemen,Loyola Chicago Ramblers,24.0,,
 NCAA,2026-11-29 18:00:00Z,New Haven Chargers,Mitchell Mariners,46.0,,38.0,,0,19.0,,30.0,,0,84,49,False
 NCAA,2026-11-29 18:00:00Z,UMass Lowell River Hawks,Radford Highlanders,26.0,,43.0,,0,40.0,,36.0,,0,69,76,True
 NCAA,2026-11-29 18:30:00Z,UIC Flames,Canisius Golden Griffins,45.0,,38.0,,0,31.0,,35.0,,0,83,66,False
+NCAA,2026-11-29 19:00:00Z,Arkansas State Red Wolves,Rice Owls,38.0,,41.0,,39,41.0,,38.0,,36,118,115,False
 NCAA,2026-11-29 19:00:00Z,Charleston Cougars,Howard Bison,33.0,,53.0,,0,33.0,,45.0,,0,86,78,False
 NCAA,2026-11-29 19:00:00Z,Fairfield Stags,Central Connecticut Blue Devils,30.0,,41.0,,0,27.0,,19.0,,0,71,46,False
 NCAA,2026-11-29 19:00:00Z,Florida Atlantic Owls,Davidson Wildcats,22.0,,50.0,,0,35.0,,43.0,,0,72,78,False
@@ -20077,3 +20078,39 @@ NCAA,2026-11-29 19:00:00Z,Yale Bulldogs,Quinnipiac Bobcats,33.0,,30.0,,0,24.0,,3
 NCAA,2026-11-29 19:30:00Z,Hofstra Pride,Vermont Catamounts,42.0,,40.0,,0,26.0,,38.0,,0,82,64,False
 NCAA,2026-11-29 19:30:00Z,Lafayette Leopards,Le Moyne Dolphins,42.0,,33.0,,0,31.0,,33.0,,0,75,64,False
 NCAA,2026-11-29 19:30:00Z,Oregon State Beavers,Milwaukee Panthers,35.0,,34.0,,16,32.0,,37.0,,7,85,76,False
+NCAA,2026-11-29 20:00:00Z,Charlotte 49ers,Western Carolina Catamounts,43.0,,41.0,,0,35.0,,42.0,,0,84,77,False
+NCAA,2026-11-29 20:00:00Z,Florida State Seminoles,West Florida Argonauts,48.0,,45.0,,0,31.0,,41.0,,0,93,72,True
+NCAA,2026-11-29 20:00:00Z,Longwood Lancers,Maryland Eastern Shore Hawks,38.0,,48.0,,0,27.0,,41.0,,0,86,68,False
+NCAA,2026-11-29 20:00:00Z,Oklahoma State Cowboys,Tennessee State Tigers,41.0,,44.0,,0,25.0,,46.0,,0,85,71,False
+NCAA,2026-11-29 20:00:00Z,Wyoming Cowboys,Eastern Washington Eagles,47.0,,41.0,,0,13.0,,32.0,,0,88,45,False
+NBA,2026-11-29 20:30:00Z,Cleveland Cavaliers,Miami Heat,29.0,29.0,20.0,41.0,0,36.0,20.0,32.0,36.0,0,119,124,False
+NCAA,2026-11-29 20:45:00Z,Kent State Golden Flashes,Malone Pioneers,48.0,,45.0,,0,28.0,,23.0,,0,93,51,False
+NBA,2026-11-29 21:00:00Z,Memphis Grizzlies,Los Angeles Lakers,16.0,24.0,24.0,31.0,0,33.0,25.0,19.0,26.0,0,95,103,False
+NBA,2026-11-29 21:00:00Z,San Antonio Spurs,Boston Celtics,24.0,36.0,34.0,32.0,0,28.0,31.0,29.0,17.0,0,126,105,False
+NCAA,2026-11-29 21:00:00Z,American University Eagles,Hampton Pirates,30.0,,48.0,,0,22.0,,39.0,,0,78,61,False
+NCAA,2026-11-29 21:00:00Z,Boise State Broncos,North Dakota State Bison,47.0,,50.0,,0,36.0,,37.0,,0,97,73,True
+NCAA,2026-11-29 21:00:00Z,Bryant Bulldogs,Iona Gaels,37.0,,46.0,,0,41.0,,31.0,,0,83,72,False
+NCAA,2026-11-29 21:00:00Z,East Tennessee State Buccaneers,Morehead State Eagles,39.0,,42.0,,0,47.0,,30.0,,0,81,77,False
+NCAA,2026-11-29 21:00:00Z,Houston Cougars,Queens University Royals,45.0,,50.0,,0,34.0,,26.0,,0,95,60,False
+NCAA,2026-11-29 21:00:00Z,James Madison Dukes,William & Mary Tribe,46.0,,44.0,,0,44.0,,42.0,,0,90,86,False
+NCAA,2026-11-29 21:00:00Z,SIU Edwardsville Cougars,UTSA Roadrunners,38.0,,43.0,,0,39.0,,26.0,,0,81,65,False
+NCAA,2026-11-29 21:00:00Z,Saint Louis Billikens,South Florida Bulls,48.0,,36.0,,0,41.0,,46.0,,0,84,87,True
+NCAA,2026-11-29 21:00:00Z,Southern Miss Golden Eagles,Grambling Tigers,26.0,,33.0,,0,26.0,,44.0,,0,59,70,False
+NCAA,2026-11-29 21:00:00Z,Stanford Cardinal,Portland Pilots,47.0,,34.0,,0,30.0,,30.0,,0,81,60,False
+NCAA,2026-11-29 21:00:00Z,Texas Southern Tigers,Tarleton State Texans,28.0,,27.0,,0,39.0,,37.0,,0,55,76,False
+NBA,2026-11-29 22:00:00Z,Utah Jazz,Phoenix Suns,29.0,24.0,29.0,30.0,0,27.0,25.0,30.0,23.0,0,112,105,False
+NCAA,2026-11-29 22:00:00Z,Alabama State Hornets,Arkansas Monticello Boll Weevils,31.0,,41.0,,0,19.0,,41.0,,0,72,60,False
+NCAA,2026-11-29 22:00:00Z,LSU New Orleans Privateers,Florida Gulf Coast Eagles,37.0,,49.0,,0,46.0,,49.0,,0,86,95,False
+NCAA,2026-11-29 22:00:00Z,Samford Bulldogs,Point Skyhawks,48.0,,60.0,,0,34.0,,29.0,,0,108,63,False
+NCAA,2026-11-29 22:00:00Z,Texas State Bobcats,Nicholls Colonels,47.0,,35.0,,0,19.0,,42.0,,0,82,61,False
+NCAA,2026-11-29 22:30:00Z,Ohio State Buckeyes,Lipscomb Bisons,43.0,,50.0,,0,34.0,,37.0,,0,93,71,False
+NBA,2026-11-29 23:00:00Z,Detroit Pistons,Orlando Magic,18.0,34.0,23.0,26.0,0,29.0,23.0,29.0,27.0,0,101,108,False
+NBA,2026-11-29 23:00:00Z,New York Knicks,Atlanta Hawks,22.0,30.0,23.0,33.0,0,37.0,34.0,32.0,29.0,0,108,132,False
+NBA,2026-11-29 23:00:00Z,Portland Trail Blazers,New Orleans Pelicans,25.0,25.0,25.0,37.0,0,23.0,31.0,28.0,27.0,0,112,109,False
+NBA,2026-11-29 23:00:00Z,Toronto Raptors,Denver Nuggets,30.0,22.0,35.0,31.0,0,27.0,25.0,35.0,18.0,0,118,105,False
+NCAA,2026-11-29 23:00:00Z,Fresno State Bulldogs,South Dakota State Jackrabbits,33.0,,48.0,,0,31.0,,48.0,,0,81,79,True
+NCAA,2026-11-29 23:30:00Z,Drake Bulldogs,North Texas Mean Green,23.0,,24.0,,0,26.0,,36.0,,0,47,62,True
+NCAA,2026-11-30 00:30:00Z,Washington Huskies,Norfolk State Spartans,31.0,,37.0,,0,24.0,,35.0,,0,68,59,False
+NCAA,2026-11-30 01:00:00Z,Grand Canyon Lopes,Incarnate Word Cardinals,47.0,,44.0,,0,29.0,,42.0,,0,91,71,False
+NBA,2026-11-30 01:30:00Z,Golden State Warriors,LA Clippers,22.0,28.0,30.0,25.0,0,31.0,28.0,25.0,19.0,0,105,103,False
+NBA,2026-11-30 02:00:00Z,Sacramento Kings,Minnesota Timberwolves,27.0,20.0,23.0,28.0,0,25.0,36.0,26.0,29.0,0,98,116,False

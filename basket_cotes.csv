@@ -358,17 +358,24 @@ NCAA,2026-11-30 00:30:00Z,Washington Huskies,Norfolk State Spartans,2026-11-29 2
 NCAA,2026-11-30 01:00:00Z,Grand Canyon Lopes,Incarnate Word Cardinals,2026-11-29 21:54:29Z,DraftKings,-30.5,152.5,,
 NBA,2026-11-30 01:30:00Z,Golden State Warriors,LA Clippers,2026-11-29 21:54:09Z,DraftKings,-3.5,215.5,1.645,2.3
 NBA,2026-11-30 02:00:00Z,Sacramento Kings,Minnesota Timberwolves,2026-11-29 21:54:09Z,DraftKings,9.5,220.5,4.01,1.263
-NCAA,2026-11-30 23:30:00Z,UConn Huskies,Rider Broncs,2026-11-29 21:54:29Z,DraftKings,-43.5,137.5,,
-NCAA,2026-12-01 00:00:00Z,Kennesaw State Owls,Florida A&M Rattlers,2026-11-29 21:54:29Z,DraftKings,-24.5,155.5,,
-NCAA,2026-12-01 00:00:00Z,Fairleigh Dickinson Knights,Binghamton Bearcats,2026-11-29 21:54:29Z,DraftKings,-2.5,136.5,,
-NCAA,2026-12-01 00:30:00Z,Wichita State Shockers,Southeast Missouri State Redhawks,2026-11-29 21:54:29Z,DraftKings,-20.5,150.5,,
-NCAA,2026-12-01 01:00:00Z,Missouri State Bears,Lindenwood Lions,2026-11-29 21:54:29Z,DraftKings,-7.5,140.5,1.263,4.0
-NCAA,2026-12-01 01:00:00Z,Murray State Racers,Washington State Cougars,2026-11-29 21:54:29Z,DraftKings,-10.5,155.5,,
-NCAA,2026-12-01 01:00:00Z,South Dakota Coyotes,Montana State Bobcats,2026-11-29 21:54:29Z,DraftKings,4.5,146.5,2.8,1.459
-NCAA,2026-12-01 01:00:00Z,Houston Christian Huskies,Western Illinois Leathernecks,2026-11-29 21:54:29Z,DraftKings,-14.5,134.5,,
-NCAA,2026-12-01 01:00:00Z,Evansville Purple Aces,Chicago State Cougars,2026-11-29 21:54:29Z,DraftKings,-8.5,131.5,,
-NCAA,2026-12-01 02:00:00Z,Arizona State Sun Devils,Montana Grizzlies,2026-11-29 21:54:29Z,DraftKings,-22.5,142.5,,
-NBA,2026-12-05 00:00:00Z,Atlanta Hawks,Philadelphia 76ers,2026-11-29 21:54:11Z,DraftKings,1.5,229.5,1.952,1.885
-NBA,2026-12-05 02:30:00Z,Dallas Mavericks,San Antonio Spurs,2026-11-29 21:54:11Z,DraftKings,8.5,222.5,3.61,1.309
-NBA,2026-12-06 00:30:00Z,Detroit Pistons,Boston Celtics,2026-11-29 21:54:11Z,DraftKings,4.5,205.5,2.46,1.575
-NBA,2026-12-06 03:00:00Z,Portland Trail Blazers,Memphis Grizzlies,2026-11-29 21:54:11Z,DraftKings,-5.5,226.5,1.446,2.86
+NCAA,2026-11-30 23:30:00Z,UConn Huskies,Rider Broncs,2026-11-30 17:06:36Z,Draft Kings,-44.5,139.5,,
+NBA,2026-12-01 00:00:00Z,Charlotte Hornets,Washington Wizards,2026-11-30 17:06:13Z,Draft Kings,-3.5,213.5,1.645,2.31
+NBA,2026-12-01 00:00:00Z,Detroit Pistons,Denver Nuggets,2026-11-30 17:06:13Z,Draft Kings,-2.5,220.5,1.8,2.05
+NCAA,2026-12-01 00:00:00Z,Kennesaw State Owls,Florida A&M Rattlers,2026-11-30 17:06:36Z,Draft Kings,-24.5,155.5,1.005,36.0
+NCAA,2026-12-01 00:00:00Z,Fairleigh Dickinson Knights,Binghamton Bearcats,2026-11-30 17:06:36Z,Draft Kings,-3.5,136.5,1.617,2.36
+NBA,2026-12-01 00:30:00Z,Brooklyn Nets,Oklahoma City Thunder,2026-11-30 17:06:13Z,Draft Kings,8.5,225.5,3.7,1.298
+NBA,2026-12-01 00:30:00Z,Houston Rockets,Los Angeles Lakers,2026-11-30 17:06:13Z,Draft Kings,-7.5,221.5,1.41,3.01
+NCAA,2026-12-01 00:30:00Z,Wichita State Shockers,Southeast Missouri State Redhawks,2026-11-30 17:06:36Z,Draft Kings,-20.5,151.5,1.025,17.0
+NBA,2026-12-01 01:00:00Z,Dallas Mavericks,Boston Celtics,2026-11-30 17:06:13Z,Draft Kings,2.5,219.5,2.2,1.704
+NBA,2026-12-01 01:00:00Z,Milwaukee Bucks,San Antonio Spurs,2026-11-30 17:06:13Z,Draft Kings,13.5,228.5,6.05,1.143
+NCAA,2026-12-01 01:00:00Z,Missouri State Bears,Lindenwood Lions,2026-11-30 17:06:36Z,Draft Kings,-7.5,140.5,1.282,3.8
+NCAA,2026-12-01 01:00:00Z,Murray State Racers,Washington State Cougars,2026-11-30 17:06:36Z,Draft Kings,-10.5,159.5,1.182,5.1
+NCAA,2026-12-01 01:00:00Z,South Dakota Coyotes,Montana State Bobcats,2026-11-30 17:06:36Z,Draft Kings,4.5,147.5,2.7,1.488
+NCAA,2026-12-01 01:00:00Z,Houston Christian Huskies,Western Illinois Leathernecks,2026-11-30 17:06:36Z,Draft Kings,-13.5,136.5,1.095,7.75
+NCAA,2026-12-01 01:00:00Z,Evansville Purple Aces,Chicago State Cougars,2026-11-30 17:06:36Z,Draft Kings,-7.5,133.5,1.278,3.85
+NCAA,2026-12-01 02:00:00Z,Arizona State Sun Devils,Montana Grizzlies,2026-11-30 17:06:36Z,Draft Kings,-22.5,141.5,1.015,21.0
+NBA,2026-12-01 03:00:00Z,Sacramento Kings,New Orleans Pelicans,2026-11-30 17:06:13Z,Draft Kings,2.5,227.5,2.2,1.704
+NBA,2026-12-05 00:00:00Z,Atlanta Hawks,Philadelphia 76ers,2026-11-30 17:06:14Z,Draft Kings,1.5,229.5,1.952,1.885
+NBA,2026-12-05 02:30:00Z,Dallas Mavericks,San Antonio Spurs,2026-11-30 17:06:14Z,Draft Kings,8.5,222.5,3.61,1.309
+NBA,2026-12-06 00:30:00Z,Detroit Pistons,Boston Celtics,2026-11-30 17:06:15Z,Draft Kings,4.5,205.5,2.46,1.575
+NBA,2026-12-06 03:00:00Z,Portland Trail Blazers,Memphis Grizzlies,2026-11-30 17:06:15Z,Draft Kings,-5.5,226.5,1.461,2.8
