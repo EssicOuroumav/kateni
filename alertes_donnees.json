@@ -1,6 +1,23 @@
 {
- "verifie_le": "03/12/2026",
+ "verifie_le": "04/12/2026",
  "en_saison": 39,
  "treve": false,
- "alertes": []
+ "alertes": [
+  {
+   "championnat": "EuroCup",
+   "dernier": "18/11/2026",
+   "jours": 16,
+   "seuil": 10,
+   "jours_de_match_l_an_dernier": 2,
+   "en_retard": true
+  },
+  {
+   "championnat": "L2",
+   "dernier": "23/11/2026",
+   "jours": 11,
+   "seuil": 10,
+   "jours_de_match_l_an_dernier": 2,
+   "en_retard": true
+  }
+ ]
 }

@@ -1,51 +1,12 @@
 ligue,DateUtc,HomeTeam,AwayTeam,H1,H2,H3,H4,HOT,A1,A2,A3,A4,AOT,HPTS,APTS,Neutre
-EuroLeague,2026-12-03 17:30:00Z,Anadolu Efes Istanbul,Valencia Basket,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-03 17:45:00Z,Fenerbahce Tarfin Istanbul,Crvena Zvezda Meridianbet Belgrade,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-03 18:45:00Z,Hapoel IBI Tel Aviv,Armani Olimpia Milan,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-03 19:00:00Z,FC Bayern Munich,Paris Basketball,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-03 19:45:00Z,Real Madrid,FC Barcelona,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-03 20:00:00Z,Virtus Bologna,Partizan Mozzart Bet Belgrade,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-03 20:00:00Z,Kosner Baskonia Vitoria-Gasteiz,Maccabi Rapyd Tel Aviv,0,0,0,0,0,0,0,0,0,0,0,0,
-NCAA,2026-12-03 23:00:00Z,Indiana Hoosiers,Western Illinois Leathernecks,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-03 23:00:00Z,Vermont Catamounts,Princeton Tigers,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:00:00Z,Central Connecticut Blue Devils,Mitchell Mariners,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:00:00Z,North Florida Ospreys,South Dakota Coyotes,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:00:00Z,Radford Highlanders,Virginia Lynchburg Dragons,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:00:00Z,Elon Phoenix,James Madison Dukes,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:00:00Z,VCU Rams,Coppin State Eagles,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:00:00Z,Le Moyne Dolphins,Binghamton Bearcats,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:00:00Z,Fordham Rams,St. Francis (IL) Fighting Saints,,,,,0,,,,,0,0,0,False
-NBA,2026-12-04 00:30:00Z,Miami Heat,Washington Wizards,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:30:00Z,Southeast Missouri State Redhawks,Mission Patriots,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 00:30:00Z,Green Bay Phoenix,Northern Illinois Huskies,,,,,0,,,,,0,0,0,False
-NBA,2026-12-04 01:00:00Z,Chicago Bulls,Cleveland Cavaliers,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,Arkansas State Red Wolves,Missouri State Bears,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,Howard Bison,Grambling Tigers,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,Nicholls Colonels,UT Rio Grande Valley Vaqueros,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,Southern Illinois Salukis,Washington State Cougars,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,St. Thomas Tommies,North Central (MN) Rams,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,Milwaukee Panthers,Wright State Raiders,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,Northern Arizona Lumberjacks,Montana Grizzlies,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,Northern Colorado Bears,Idaho Vandals,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:00:00Z,North Dakota State Bison,UC Davis Aggies,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 01:30:00Z,Southern Utah Thunderbirds,Idaho State Bengals,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 02:00:00Z,Utah Tech Trailblazers,Weber State Wildcats,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 02:30:00Z,Cal State Bakersfield Roadrunners,UC Santa Barbara Gauchos,,,,,0,,,,,0,0,0,False
-NBA,2026-12-04 03:00:00Z,Portland Trail Blazers,Utah Jazz,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 03:00:00Z,Cal State Northridge Matadors,Cal Poly Mustangs,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 03:00:00Z,UC Irvine Anteaters,UC Riverside Highlanders,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 03:00:00Z,Long Beach State Beach,Utah Valley Wolverines,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 03:00:00Z,Cal State Fullerton Titans,Sacramento State Hornets,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 03:00:00Z,Portland State Vikings,Eastern Washington Eagles,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 03:30:00Z,UC San Diego Tritons,California Baptist Lancers,,,,,0,,,,,0,0,0,False
 NBL,2026-12-04 06:30:00Z,New Zealand Breakers,Melbourne United,,,,,0,,,,,0,0,0,False
 NBL,2026-12-04 08:30:00Z,Illawarra Hawks,Sydney Kings,,,,,0,,,,,0,0,0,False
 EuroLeague,2026-12-04 17:00:00Z,Besiktas Fuzul Istanbul,Panathinaikos AKTOR Athens,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroLeague,2026-12-04 18:00:00Z,Zalgiris Kaunas,Dubai Basketball,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroLeague,2026-12-04 19:15:00Z,Olympiacos Piraeus,LDLC ASVEL Villeurbanne,0,0,0,0,0,0,0,0,0,0,0,0,
 NCAA,2026-12-04 21:00:00Z,Prairie View A&M Panthers,Jarvis Christian Bulldogs,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-04 22:00:00Z,Tennessee State Tigers,Grambling Tigers,,,,,0,,,,,0,0,0,True
 NCAA,2026-12-04 23:00:00Z,New Haven Chargers,Columbia Lions,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-04 23:00:00Z,Tennessee State Tigers,Grambling Tigers,,,,,0,,,,,0,0,0,True
 NCAA,2026-12-04 23:00:00Z,Bryant Bulldogs,Brown Bears,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-04 23:30:00Z,Niagara Purple Eagles,Mount St. Mary's Mountaineers,,,,,0,,,,,0,0,0,False
 NBA,2026-12-05 00:00:00Z,Atlanta Hawks,Philadelphia 76ers,,,,,0,,,,,0,0,0,False
@@ -361,7 +322,6 @@ NCAA,2026-12-10 00:00:00Z,Yale Bulldogs,Rhode Island College Anchormen,,,,,0,,,,
 NCAA,2026-12-10 00:00:00Z,Florida Atlantic Owls,Barry Buccaneers,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 00:00:00Z,North Carolina A&T Aggies,James Madison Dukes,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 00:00:00Z,New Haven Chargers,NJIT Highlanders,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-10 00:00:00Z,Tennessee State Tigers,Oakwood Ambassadors,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 00:00:00Z,Georgia Tech Yellow Jackets,The Citadel Bulldogs,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 00:00:00Z,South Florida Bulls,Jacksonville Dolphins,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 00:00:00Z,East Carolina Pirates,Coastal Carolina Chanticleers,,,,,0,,,,,0,0,0,False
@@ -379,6 +339,7 @@ NCAA,2026-12-10 00:30:00Z,Marquette Golden Eagles,New Hampshire Wildcats,,,,,0,,
 NCAA,2026-12-10 01:00:00Z,Grambling Tigers,Jarvis Christian Bulldogs,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 01:00:00Z,Murray State Racers,Arkansas-Pine Bluff Golden Lions,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 01:00:00Z,Southern Illinois Salukis,Southeast Missouri State Redhawks,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-10 01:00:00Z,Tennessee State Tigers,Oakwood Ambassadors,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 01:00:00Z,Abilene Christian Wildcats,Hardin Simmons Cowboys,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 01:00:00Z,Baylor Bears,Queens University Royals,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-10 01:30:00Z,Maryland Terrapins,Michigan State Spartans,,,,,0,,,,,0,0,0,False
@@ -803,12 +764,67 @@ NCAA,2026-12-18 02:00:00Z,Eastern Washington Eagles,Seattle Pacific Falcons,,,,,
 NCAA,2026-12-18 02:00:00Z,UC Davis Aggies,Idaho State Bengals,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-18 02:00:00Z,Oklahoma Sooners,Jackson State Tigers,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-18 02:30:00Z,Oregon State Beavers,Cleveland State Vikings,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 05:00:00Z,Arkansas-Pine Bluff Golden Lions,Champion Christian Tigers,,,,,0,,,,,0,0,0,False
+NBL,2026-12-18 06:30:00Z,New Zealand Breakers,Tasmania JackJumpers,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 16:00:00Z,Youngstown State Penguins,Penn State Shenango Nittany Lions,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 17:00:00Z,UIC Flames,Charlotte 49ers,,,,,0,,,,,0,0,0,False
 EuroLeague,2026-12-18 17:30:00Z,Anadolu Efes Istanbul,Armani Olimpia Milan,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroLeague,2026-12-18 18:30:00Z,Olympiacos Piraeus,Partizan Mozzart Bet Belgrade,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroLeague,2026-12-18 19:00:00Z,FC Bayern Munich,Panathinaikos AKTOR Athens,0,0,0,0,0,0,0,0,0,0,0,0,
+NCAA,2026-12-18 19:00:00Z,Charleston Southern Buccaneers,Piedmont Lions,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 19:00:00Z,Loyola Chicago Ramblers,Florida Atlantic Owls,,,,,0,,,,,0,0,0,True
 EuroLeague,2026-12-18 19:30:00Z,Kosner Baskonia Vitoria-Gasteiz,Paris Basketball,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroLeague,2026-12-18 19:30:00Z,Crvena Zvezda Meridianbet Belgrade,Besiktas Fuzul Istanbul,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroLeague,2026-12-18 19:45:00Z,FC Barcelona,Virtus Bologna,0,0,0,0,0,0,0,0,0,0,0,0,
+NCAA,2026-12-18 21:30:00Z,Nevada Wolf Pack,Colorado State Rams,,,,,0,,,,,0,0,0,True
+NCAA,2026-12-18 22:00:00Z,Vanderbilt Commodores,Southern Indiana Screaming Eagles,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 22:00:00Z,South Carolina Upstate Spartans,Paine Lions,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 23:00:00Z,Florida Gators,Grand Canyon Lopes,,,,,0,,,,,0,0,0,True
+NCAA,2026-12-18 23:00:00Z,Indiana Hoosiers,Missouri Tigers,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 23:00:00Z,Gardner-Webb Runnin' Bulldogs,Toccoa Falls Eagles,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 23:30:00Z,Stony Brook Seawolves,New Haven Chargers,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-18 23:30:00Z,Niagara Purple Eagles,Binghamton Bearcats,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 00:00:00Z,Charlotte Hornets,Oklahoma City Thunder,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 00:00:00Z,Miami Heat,LA Clippers,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 00:00:00Z,Washington Wizards,New York Knicks,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Pittsburgh Panthers,Georgia State Panthers,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Eastern Kentucky Colonels,South Dakota State Jackrabbits,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Western Michigan Broncos,Great Lakes Christian Crusaders,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Valparaiso Beacons,SIU Edwardsville Cougars,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Norfolk State Spartans,Virginia Lynchburg Dragons,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,La Salle Explorers,Delaware Valley Aggies,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Davidson Wildcats,Drake Bulldogs,,,,,0,,,,,0,0,0,True
+NCAA,2026-12-19 00:00:00Z,Bucknell Bison,Immaculata Mighty Macs,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Charleston Cougars,Northern Colorado Bears,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Saint Peter's Peacocks,Le Moyne Dolphins,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Loyola Maryland Greyhounds,Fairleigh Dickinson Knights,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,East Carolina Pirates,Campbell Fighting Camels,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:00:00Z,Richmond Spiders,William & Mary Tribe,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 00:30:00Z,Boston Celtics,Utah Jazz,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 00:30:00Z,Brooklyn Nets,Orlando Magic,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 00:30:00Z,Detroit Pistons,Cleveland Cavaliers,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 00:30:00Z,Toronto Raptors,Golden State Warriors,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:30:00Z,Wichita State Shockers,South Carolina State Bulldogs,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 00:30:00Z,Tulane Green Wave,Mississippi Valley State Delta Devils,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 01:00:00Z,Memphis Grizzlies,Houston Rockets,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 01:00:00Z,Milwaukee Bucks,Phoenix Suns,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 01:00:00Z,Minnesota Timberwolves,Los Angeles Lakers,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 01:00:00Z,New Orleans Pelicans,Sacramento Kings,,,,,0,,,,,0,0,0,False
+NBA,2026-12-19 01:00:00Z,San Antonio Spurs,Chicago Bulls,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 01:00:00Z,LSU Tigers,High Point Panthers,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 01:00:00Z,UC Riverside Highlanders,Utah Tech Trailblazers,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 01:00:00Z,Southern Illinois Salukis,Northern Iowa Panthers,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 01:00:00Z,Bradley Braves,Belmont Bruins,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 01:00:00Z,Kansas State Wildcats,Little Rock Trojans,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 01:30:00Z,Air Force Falcons,Alabama State Hornets,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 02:00:00Z,UC Santa Barbara Gauchos,Weber State Wildcats,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 02:00:00Z,Idaho Vandals,Northwest Indian RedHawks,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 02:00:00Z,Montana Grizzlies,Pepperdine Waves,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 02:30:00Z,Missouri State Bears,Iowa State Cyclones,,,,,0,,,,,0,0,0,True
+NCAA,2026-12-19 03:00:00Z,UC Irvine Anteaters,New Mexico Lobos,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 03:00:00Z,Saint Mary's Gaels,Iona Gaels,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 03:00:00Z,Stanford Cardinal,San José State Spartans,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-19 04:00:00Z,Pacific Tigers,Southern Jaguars,,,,,0,,,,,0,0,0,False
 EuroCup,2026-12-22 16:00:00Z,Bahcesehir College Istanbul,BOSNA BH Telecom Sarajevo,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroCup,2026-12-22 17:00:00Z,Lietkabelis Panevezys,Balkan Botevgrad,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroCup,2026-12-22 17:00:00Z,Neptunas Klaipeda,Buducnost VOLI Podgorica,0,0,0,0,0,0,0,0,0,0,0,0,
