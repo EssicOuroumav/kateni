@@ -447,6 +447,10 @@ def test_sentinelle_repere_un_championnat_bloque_sans_fausse_alerte():
     bloque = df[~((df["competition"] == "AAA") & (df["Date"] > "2026-11-01"))]  # AAA ne reçoit plus rien
     r = verifier(bloque, aujourd_hui=date(2026, 11, 24))
     assert [a["championnat"] for a in r["alertes"]] == ["AAA"]
+    # Pause du calendrier : la source annonce déjà le prochain match -> pas d'alerte ; match annoncé dans 3 semaines -> alerte
+    assert verifier(bloque, aujourd_hui=date(2026, 11, 24), prochains={"AAA": "2026-11-28"})["alertes"] == []
+    assert [a["championnat"] for a in verifier(bloque, aujourd_hui=date(2026, 11, 24),
+                                                 prochains={"AAA": "2026-12-20"})["alertes"]] == ["AAA"]
     tous = df[df["Date"] <= "2026-11-01"]  # tout le monde s'arrête : trêve, pas de panne
     assert verifier(tous, aujourd_hui=date(2026, 11, 24))["alertes"] == []
 

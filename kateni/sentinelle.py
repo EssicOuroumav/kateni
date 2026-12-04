@@ -9,6 +9,7 @@ Règle, pour chaque championnat (foot) ou ligue (basket) :
   - « en retard » : aucun résultat depuis plus de max(10 jours, 3 × l'écart habituel entre deux journées) ;
   - et « attendu » : l'an dernier, à la même période (du dernier résultat à aujourd'hui), le championnat avait
     joué au moins 2 jours de match (évite les fausses alertes de fin de saison et de trêve propre au championnat) ;
+  - pause du calendrier : si la source annonce déjà un match dans les 10 prochains jours, pas d'alerte ;
   - trêve générale : si plus de la moitié des championnats en saison sont « en retard » en même temps, c'est une
     trêve (internationale, Noël), pas une panne : aucune alerte.
 Le robot écrit alertes_donnees.json ; l'app l'affiche au propriétaire (page Calendrier).
@@ -38,7 +39,8 @@ def _retard(dates: pd.Series, aujourd_hui: pd.Timestamp) -> dict | None:
             "jours_de_match_l_an_dernier": l_an_dernier, "en_retard": attente > seuil and l_an_dernier >= 2}
 
 
-def verifier(foot: pd.DataFrame, basket: pd.DataFrame | None = None, aujourd_hui: date | None = None) -> dict:
+def verifier(foot: pd.DataFrame, basket: pd.DataFrame | None = None, aujourd_hui: date | None = None,
+             prochains: dict | None = None) -> dict:
     """foot : colonnes competition, Date ; basket : colonnes ligue, DateUtc. Renvoie {"alertes": [...], "treve": bool}."""
     auj = pd.Timestamp(aujourd_hui or date.today())
     etats = {}
@@ -54,6 +56,12 @@ def verifier(foot: pd.DataFrame, basket: pd.DataFrame | None = None, aujourd_hui
             r = _retard(g, auj)
             if r:
                 etats[lg] = r
+    # Pause du calendrier (trêve propre à la compétition, coupe nationale…) : si la source annonce déjà un match
+    # dans les 10 prochains jours, elle fonctionne -> pas d'alerte (faux positifs EuroCup et Ligue 2, 04/12/2026)
+    for k, v in etats.items():
+        prochain = (prochains or {}).get(k)
+        if v["en_retard"] and prochain is not None and pd.Timestamp(prochain) <= auj + pd.Timedelta(days=10):
+            v["en_retard"], v["prochain_match"] = False, f"{pd.Timestamp(prochain):%d/%m/%Y}"
     en_retard = {k: v for k, v in etats.items() if v["en_retard"]}
     treve = len(etats) > 0 and len(en_retard) > len(etats) / 2
     alertes = [] if treve else [{"championnat": k, **v} for k, v in sorted(en_retard.items())]
