@@ -20362,3 +20362,59 @@ NBA,2026-12-05 02:30:00Z,Dallas Mavericks,San Antonio Spurs,33.0,15.0,38.0,36.0,
 NCAA,2026-12-05 03:00:00Z,Loyola Marymount Lions,Hawai'i Rainbow Warriors,26.0,,30.0,,0,35.0,,26.0,,0,56,61,False
 NBL,2026-12-05 06:30:00Z,Cairns Taipans,South East Melbourne Phoenix,34.0,24.0,17.0,28.0,0,32.0,34.0,11.0,35.0,0,103,112,False
 NBL,2026-12-05 08:30:00Z,Adelaide 36ers,Tasmania JackJumpers,26.0,27.0,21.0,16.0,0,25.0,26.0,27.0,21.0,0,90,99,False
+NCAA,2026-12-05 17:00:00Z,Baylor Bears,Memphis Tigers,41.0,,49.0,,0,34.0,,42.0,,0,90,76,False
+NCAA,2026-12-05 17:00:00Z,Florida State Seminoles,Dayton Flyers,51.0,,44.0,,0,48.0,,33.0,,0,95,81,False
+NCAA,2026-12-05 17:00:00Z,Michigan Wolverines,Louisville Cardinals,40.0,,51.0,,0,29.0,,45.0,,0,91,74,True
+NCAA,2026-12-05 17:00:00Z,Oklahoma Sooners,Arizona State Sun Devils,19.0,,35.0,,0,27.0,,32.0,,0,54,59,True
+NCAA,2026-12-05 17:00:00Z,Rhode Island Rams,Providence Friars,33.0,,42.0,,0,38.0,,33.0,,0,75,71,False
+NCAA,2026-12-05 17:00:00Z,St. John's Red Storm,Arizona Wildcats,28.0,,36.0,,0,30.0,,32.0,,0,64,62,False
+NCAA,2026-12-05 17:30:00Z,St. Bonaventure Bonnies,Florida Atlantic Owls,42.0,,35.0,,0,30.0,,42.0,,0,77,72,False
+NCAA,2026-12-05 18:00:00Z,Ball State Cardinals,Eastern Michigan Eagles,35.0,,30.0,,22,27.0,,38.0,,18,87,83,False
+NCAA,2026-12-05 18:00:00Z,Creighton Bluejays,Nebraska Cornhuskers,37.0,,36.0,,0,36.0,,42.0,,0,73,78,False
+NCAA,2026-12-05 18:00:00Z,Detroit Mercy Titans,Northern Kentucky Norse,34.0,,29.0,,0,28.0,,41.0,,0,63,69,False
+NCAA,2026-12-05 18:00:00Z,Gardner-Webb Runnin' Bulldogs,Queens University Royals,34.0,,41.0,,0,36.0,,50.0,,0,75,86,False
+NCAA,2026-12-05 18:00:00Z,Georgia Southern Eagles,Johnson C. Smith Golden Bulls,57.0,,46.0,,0,22.0,,40.0,,0,103,62,False
+NCAA,2026-12-05 18:00:00Z,Kentucky Wildcats,App State Mountaineers,40.0,,36.0,,0,30.0,,35.0,,0,76,65,False
+NCAA,2026-12-05 18:00:00Z,Liberty Flames,Christendom Crusaders,48.0,,43.0,,0,20.0,,29.0,,0,91,49,False
+NCAA,2026-12-05 18:00:00Z,Maine Black Bears,Stony Brook Seawolves,24.0,,26.0,,0,34.0,,31.0,,0,50,65,False
+NCAA,2026-12-05 18:00:00Z,Robert Morris Colonials,Youngstown State Penguins,19.0,,40.0,,0,38.0,,31.0,,0,59,69,False
+NCAA,2026-12-05 18:00:00Z,Stonehill Skyhawks,Holy Cross Crusaders,24.0,,38.0,,8,25.0,,37.0,,6,70,68,False
+NCAA,2026-12-05 18:00:00Z,VMI Keydets,East Tennessee State Buccaneers,31.0,,37.0,,0,33.0,,37.0,,0,68,70,False
+NCAA,2026-12-05 18:00:00Z,Western Carolina Catamounts,The Citadel Bulldogs,38.0,,31.0,,0,22.0,,26.0,,0,69,48,False
+NCAA,2026-12-05 19:00:00Z,Bellarmine Knights,Eastern Illinois Panthers,46.0,,33.0,,0,34.0,,37.0,,0,79,71,False
+NCAA,2026-12-05 19:00:00Z,Bowling Green Falcons,Western Michigan Broncos,34.0,,50.0,,0,22.0,,42.0,,0,84,64,False
+NCAA,2026-12-05 19:00:00Z,Bucknell Bison,St. Thomas Tommies,30.0,,49.0,,0,27.0,,42.0,,0,79,69,False
+NCAA,2026-12-05 19:00:00Z,Campbell Fighting Camels,Norfolk State Spartans,42.0,,42.0,,0,37.0,,35.0,,0,84,72,False
+NCAA,2026-12-05 19:00:00Z,Central Arkansas Bears,Kansas Christian Falcons,72.0,,45.0,,0,33.0,,19.0,,0,117,52,False
+NCAA,2026-12-05 19:00:00Z,Chattanooga Mocs,Brescia Bearcats,48.0,,50.0,,0,18.0,,21.0,,0,98,39,False
+NCAA,2026-12-05 19:00:00Z,Chicago State Cougars,Illinois State Redbirds,31.0,,32.0,,0,22.0,,32.0,,0,63,54,False
+NCAA,2026-12-05 19:00:00Z,Colgate Raiders,Cornell Big Red,42.0,,40.0,,0,44.0,,30.0,,0,82,74,False
+NCAA,2026-12-05 19:00:00Z,Delaware Blue Hens,Yale Bulldogs,36.0,,40.0,,0,29.0,,29.0,,0,76,58,False
+NCAA,2026-12-05 19:00:00Z,Delaware State Hornets,UMBC Retrievers,22.0,,38.0,,0,24.0,,40.0,,0,60,64,False
+NCAA,2026-12-05 19:00:00Z,Drexel Dragons,La Salle Explorers,23.0,,41.0,,0,35.0,,39.0,,0,64,74,False
+NCAA,2026-12-05 19:00:00Z,East Carolina Pirates,Radford Highlanders,34.0,,35.0,,16,34.0,,35.0,,10,85,79,False
+NCAA,2026-12-05 19:00:00Z,Evansville Purple Aces,Western Kentucky Hilltoppers,34.0,,45.0,,0,30.0,,35.0,,0,79,65,False
+NCAA,2026-12-05 19:00:00Z,George Washington Revolutionaries,Long Island University Sharks,34.0,,54.0,,0,20.0,,37.0,,0,88,57,False
+NCAA,2026-12-05 19:00:00Z,Green Bay Phoenix,Wright State Raiders,43.0,,40.0,,0,37.0,,38.0,,0,83,75,False
+NCAA,2026-12-05 19:00:00Z,IU Indianapolis Jaguars,Oakland Golden Grizzlies,39.0,,50.0,,15,49.0,,40.0,,12,104,101,False
+NCAA,2026-12-05 19:00:00Z,LSU Tigers,Hofstra Pride,44.0,,42.0,,0,23.0,,40.0,,0,86,63,False
+NCAA,2026-12-05 19:00:00Z,Lehigh Mountain Hawks,Monmouth Hawks,28.0,,32.0,,14,27.0,,33.0,,11,74,71,False
+NCAA,2026-12-05 19:00:00Z,Lindenwood Lions,Omaha Mavericks,34.0,,37.0,,0,45.0,,39.0,,0,71,84,False
+NCAA,2026-12-05 19:00:00Z,Marquette Golden Eagles,Wisconsin Badgers,43.0,,42.0,,0,17.0,,35.0,,0,85,52,False
+NCAA,2026-12-05 19:00:00Z,Maryland Eastern Shore Hawks,North Carolina A&T Aggies,21.0,,20.0,,0,36.0,,36.0,,0,41,72,False
+NCAA,2026-12-05 19:00:00Z,Morehead State Eagles,Presbyterian Blue Hose,38.0,,31.0,,0,28.0,,32.0,,0,69,60,False
+NCAA,2026-12-05 19:00:00Z,Morgan State Bears,Mercyhurst Lakers,31.0,,38.0,,0,30.0,,41.0,,0,69,71,False
+NCAA,2026-12-05 19:00:00Z,North Carolina Central Eagles,South Carolina Upstate Spartans,22.0,,31.0,,0,34.0,,22.0,,0,53,56,False
+NCAA,2026-12-05 19:00:00Z,North Florida Ospreys,Florida Polytechnic Phoenix,44.0,,41.0,,0,34.0,,41.0,,0,85,75,False
+NCAA,2026-12-05 19:00:00Z,Notre Dame Fighting Irish,TCU Horned Frogs,32.0,,41.0,,0,38.0,,38.0,,0,73,76,False
+NCAA,2026-12-05 19:00:00Z,Old Dominion Monarchs,Richmond Spiders,35.0,,31.0,,0,35.0,,24.0,,0,66,59,False
+NCAA,2026-12-05 19:00:00Z,Purdue Fort Wayne Mastodons,Cleveland State Vikings,37.0,,30.0,,0,33.0,,35.0,,0,67,68,False
+NCAA,2026-12-05 19:00:00Z,SE Louisiana Lions,Incarnate Word Cardinals,42.0,,26.0,,0,30.0,,33.0,,0,68,63,False
+NCAA,2026-12-05 19:00:00Z,UL Monroe Warhawks,Georgia State Panthers,38.0,,37.0,,0,42.0,,38.0,,0,75,80,False
+NCAA,2026-12-05 19:00:00Z,UNC Greensboro Spartans,Furman Paladins,32.0,,41.0,,0,38.0,,40.0,,0,73,78,False
+NCAA,2026-12-05 19:00:00Z,West Florida Argonauts,Pensacola Christian PENSACOLA CHRISTIAN,58.0,,51.0,,0,17.0,,16.0,,0,109,33,False
+NCAA,2026-12-05 19:15:00Z,New Mexico Lobos,New Mexico State Aggies,29.0,,43.0,,0,15.0,,49.0,,0,72,64,False
+NCAA,2026-12-05 19:30:00Z,Michigan State Spartans,Drake Bulldogs,38.0,,39.0,,0,34.0,,33.0,,0,77,67,False
+NCAA,2026-12-05 19:35:00Z,Fresno State Bulldogs,Southern Jaguars,45.0,,42.0,,0,34.0,,35.0,,0,87,69,False
+NCAA,2026-12-05 20:00:00Z,Northern Illinois Huskies,Milwaukee Panthers,37.0,,47.0,,0,31.0,,35.0,,0,84,66,False
+NCAA,2026-12-05 20:00:00Z,South Alabama Jaguars,UTSA Roadrunners,32.0,,43.0,,0,23.0,,42.0,,0,75,65,False
