@@ -697,3 +697,24 @@ def test_basket_desaccord_modele_marche():
     assert sans_taux == "Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton."
     assert outsider(2.40, 0.38) == "Outsider : le marché la voit perdante"
     assert outsider(2.40, 0.55) is None and outsider(1.90, 0.38) is None and outsider(None, 0.3) is None
+
+
+def test_basket_fiabilite_bilan(tmp_path):
+    """t5 : tableau de fiabilité du basket pour Bilan (6 ligues, tranches « annoncé → arrivé »), ligne « Kateni contre
+    le marché » pour les ligues mesurées en t1, et fichier absent -> None (la page affiche « pas encore disponible »)."""
+    import json
+    from kateni.fiabilite_basket import charger, lignes_fiabilite, lignes_marche, mesurer
+    resultats, _ = _basket_synthetique()
+    d = mesurer(resultats, debut="2025-11-20")
+    assert d["NCAA"]["matchs"] > 100 and len(d["NCAA"]["tranches"]) == 3
+    lignes = lignes_fiabilite(d)
+    assert lignes[0]["Ligue"] == "NCAA" and "→" in "".join(str(v) for v in lignes[0].values())
+    assert {"Ligue", "Matchs", "Bons vainqueurs", "50 à 65 %", "65 à 80 %", "80 % et plus"} <= set(lignes[0])
+    marche = {"NCAA": {"statut": "mesuré", "matchs": 428, "log_loss": {"modèle": 0.5047, "marché": 0.4762},
+                       "bons_vainqueurs": {"modèle": 0.741, "marché": 0.723}},
+              "NBA": {"statut": "trop peu de matchs, modèle seul conservé", "matchs": 10, "part_modele": 1.0}}
+    lm = lignes_marche(marche)
+    assert [x["Ligue"] for x in lm] == ["NCAA"] and lm[0]["Plus fiable"] == "le marché"
+    assert charger(tmp_path / "absent.json") is None
+    (tmp_path / "f.json").write_text(json.dumps(d))
+    assert charger(tmp_path / "f.json")["NCAA"]["matchs"] == d["NCAA"]["matchs"]
