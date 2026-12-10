@@ -124,6 +124,41 @@ def ajuster_au_marche(mod, dom: str, ext: str, ligue: str | None, neutre: bool, 
             "source": "marché" if w == 0 else "modèle + marché"}
 
 
+SEUIL_DESACCORD = 0.15   # 15 points d'écart entre le modèle seul et le marché sur le vainqueur
+
+
+def taux_marche_desaccords(ligue: str | None) -> float | None:
+    """Part des désaccords où le marché a eu raison, d'après la mesure (docs/mesures/basket_marche.json)."""
+    import json
+    from pathlib import Path
+    f = Path(__file__).resolve().parent.parent / "docs/mesures/basket_marche.json"
+    try:
+        d = json.loads(f.read_text(encoding="utf-8")).get(ligue or "", {}).get("desaccords") or {}
+    except (OSError, ValueError):
+        return None
+    k = d.get("equipe_kateni_gagne")
+    return None if k is None or not d.get("n") else 1 - float(k)
+
+
+def message_desaccord(rm: dict, dom: str, ext: str, taux_marche: float | None = None) -> str | None:
+    """Avertissement quand le modèle seul (pk) et le marché (pm) diffèrent de 15 points ou plus ; sinon None."""
+    pk, pm = rm.get("pk"), rm.get("pm")
+    if pk is None or pm is None or abs(pk - pm) < SEUIL_DESACCORD:
+        return None
+    equipe, q = (dom, pm) if pm >= 0.5 else (ext, 1 - pm)
+    msg = f"Le marché n'est pas d'accord avec le modèle : il donne {q:.0%} à {equipe}."
+    if taux_marche is not None:
+        msg += f" Le marché a eu raison dans {taux_marche:.0%} de ces désaccords."
+    return msg.replace("%", " %").replace("  %", " %")
+
+
+def outsider(cote: float | None, chance_marche: float | None) -> str | None:
+    """Sélection sur une équipe payée 2,20 ou plus que le marché voit perdante (moins de 50 %)."""
+    if cote is None or chance_marche is None or float(cote) < 2.20 or chance_marche >= 0.5:
+        return None
+    return "Outsider : le marché la voit perdante"
+
+
 def _ll(p: np.ndarray, y: np.ndarray) -> float:
     p = np.clip(p, 1e-4, 1 - 1e-4)
     return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))
