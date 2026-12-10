@@ -572,3 +572,41 @@ Résultat du match (t. rég)
     r = reconnaitre(texte, cal)
     assert [(x["i_cal"], x["marche"], x["selection"], x["cote"]) for x in r] == [
         (0, "Total buts 2.5", "Moins", 1.89), (1, "Les deux équipes marquent", "Non", 2.08), (2, "1N2", "1", 2.10)]
+
+
+def _basket_synthetique(n_matchs=400, avec_cotes_depuis=200):
+    """Ligue fictive : 12 équipes de forces croissantes ; cotes (handicap juste) pour les matchs récents."""
+    import numpy as np
+    rng = np.random.default_rng(0)
+    lignes, cotes = [], []
+    equipes = [f"E{i}" for i in range(12)]
+    for k in range(n_matchs):
+        h, a = rng.choice(equipes, 2, replace=False)
+        jour = pd.Timestamp("2025-11-01", tz="UTC") + pd.Timedelta(days=k // 4)
+        fort = int(h[1:]) - int(a[1:])
+        hp, ap = 75 + fort + rng.normal(0, 10), 75 + rng.normal(0, 10)
+        lignes.append({"ligue": "NCAA", "DateUtc": jour.strftime("%Y-%m-%d %H:%M:%SZ"), "HomeTeam": h, "AwayTeam": a,
+                       "HPTS": round(hp), "APTS": round(ap), **{f"H{q}": 20 for q in range(1, 5)},
+                       **{f"A{q}": 19 for q in range(1, 5)}})
+        if k >= avec_cotes_depuis:
+            cotes.append({"ligue": "NCAA", "DateUtc": jour.strftime("%Y-%m-%d %H:%M:%SZ"), "HomeTeam": h, "AwayTeam": a,
+                          "handicap_dom": -fort, "total": 150.5, "cote_dom": None, "cote_ext": None})
+    return pd.DataFrame(lignes), cotes
+
+
+def test_basket_marche_mesure():
+    """t1 : mesure Kateni contre le marché (probas du marché sans marge, sinon handicap ; réglage puis vérification
+    par date ; ligue avec moins de 50 matchs : modèle seul conservé)."""
+    from kateni.basket_marche import evaluer, proba_marche
+    assert proba_marche(1.87, 1.952, -1.5, 11.0) == pytest.approx((1 / 1.87) / (1 / 1.87 + 1 / 1.952))
+    assert 0.5 < proba_marche(None, None, -4.5, 11.0) < 0.7   # sans cotes vainqueur : depuis le handicap
+    assert proba_marche(None, None, None, 11.0) is None
+    resultats, cotes = _basket_synthetique()
+    cotes.append({"ligue": "NBA", "DateUtc": "2025-12-30 01:00:00Z", "HomeTeam": "X", "AwayTeam": "Y",
+                  "handicap_dom": -3.5, "total": 220.5, "cote_dom": 1.6, "cote_ext": 2.4})
+    r = evaluer(resultats, pd.DataFrame(cotes))
+    assert r["NBA"]["statut"] == "trop peu de matchs, modèle seul conservé"
+    n = r["NCAA"]
+    assert n["matchs"] > 150 and set(n["log_loss"]) >= {"modèle", "marché", "10 %", "25 %", "50 %"}
+    assert 0.0 <= n["part_modele"] <= 0.5 and n["fin_reglage"] < n["debut_verification"]
+    assert "desaccords" in n and "cote_2_20" in n

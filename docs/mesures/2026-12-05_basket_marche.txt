@@ -1,0 +1,26 @@
+python3 scripts/mesure_basket_marche.py — 05/12/2026 (cotes DraftKings relevées par le robot depuis le 25/11/2026)
+
+NBA : 69 matchs joués avec cotes · réglage jusqu'au 2026-11-28, vérification à partir du 2026-11-29
+  Version     log loss vérif.  bons vainqueurs
+  modèle               0.6857            56.8%
+  50 %                 0.6821            63.6%
+  25 %                 0.6839            63.6%
+  10 %                 0.6861            61.4%
+  marché               0.6881            59.1%
+  -> part du modèle retenue (réglage) : 50%
+  Désaccords (Kateni et le marché ne donnent pas le même vainqueur) : 12 matchs, l'équipe de Kateni a gagné 58%
+  Équipe donnée gagnante par Kateni à cote ≥ 2,20 : 7 matchs, gagnés 43%
+
+NCAA : 428 matchs joués avec cotes · réglage jusqu'au 2026-11-28, vérification à partir du 2026-11-29
+  Version     log loss vérif.  bons vainqueurs
+  modèle               0.5047            74.1%
+  50 %                 0.4844            74.5%
+  25 %                 0.4789            74.1%
+  10 %                 0.4770            72.7%
+  marché               0.4762            72.3%
+  -> part du modèle retenue (réglage) : 0%
+  Désaccords (Kateni et le marché ne donnent pas le même vainqueur) : 52 matchs, l'équipe de Kateni a gagné 46%
+  Équipe donnée gagnante par Kateni à cote ≥ 2,20 : 21 matchs, gagnés 33%
+
+Décision : NCAA -> marché seul (0 % de modèle) quand les cotes existent. NBA -> 50 % modèle / 50 % marché (69 matchs
+seulement : à remesurer quand il y en aura plus). Autres ligues : pas de cotes relevées, modèle seul inchangé.

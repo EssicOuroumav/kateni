@@ -1,0 +1,131 @@
+"""
+Kateni — basket : le modèle face aux cotes du marché (05/12/2026)
+==================================================================
+Les cotes du marché (DraftKings, relevées par le robot via ESPN dans basket_cotes.csv) donnent :
+  - la chance du vainqueur : cotes « vainqueur » sans marge ; à défaut, le handicap (loi normale de l'écart) ;
+  - les points attendus : écart = −handicap, total = ligne de total.
+`evaluer` compare, sans fuite, le modèle seul, le marché seul et des mélanges, réglés sur la première moitié des
+matchs (par date) et vérifiés sur la seconde. Utilisé par scripts/mesure_basket_marche.py et, pour les chiffres
+affichés, par la page Basket et Mon coupon (ticket t2).
+"""
+
+from __future__ import annotations
+
+import numpy as np
+import pandas as pd
+from scipy.stats import norm
+
+MIN_MATCHS = 50          # en dessous, une ligue garde le modèle seul (trop peu de matchs pour juger)
+MELANGES = {"10 %": 0.10, "25 %": 0.25, "50 %": 0.50}
+
+
+def _cote(x) -> float | None:
+    try:
+        v = float(x)
+    except (TypeError, ValueError):
+        return None
+    return v if v > 1 and not np.isnan(v) else None
+
+
+def proba_marche(cote_dom, cote_ext, handicap_dom, sd_ecart: float) -> float | None:
+    """Chance que l'équipe à domicile gagne selon le marché (prolongations comprises), ou None sans cotes."""
+    c1, c2 = _cote(cote_dom), _cote(cote_ext)
+    if c1 and c2:
+        return float((1 / c1) / (1 / c1 + 1 / c2))
+    try:
+        h = float(handicap_dom)
+    except (TypeError, ValueError):
+        return None
+    if np.isnan(h):
+        return None
+    return float(1 - norm.cdf(0, -h, sd_ecart))
+
+
+def points_marche(handicap_dom, total) -> tuple[float, float] | None:
+    """(points dom, points ext) attendus par le marché : écart = −handicap, somme = total."""
+    try:
+        h, t = float(handicap_dom), float(total)
+    except (TypeError, ValueError):
+        return None
+    if np.isnan(h) or np.isnan(t):
+        return None
+    return (t - h) / 2, (t + h) / 2
+
+
+def _ll(p: np.ndarray, y: np.ndarray) -> float:
+    p = np.clip(p, 1e-4, 1 - 1e-4)
+    return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))
+
+
+def predictions(resultats: pd.DataFrame, cotes: pd.DataFrame) -> pd.DataFrame:
+    """Chaque match joué qui a des cotes : chance du modèle (réajusté avec les seuls matchs d'avant le jour du match)
+    et chance du marché. Colonnes : ligue, t, pk, pm, y, cote_fav_kateni."""
+    from kateni.basket import ajuster
+    r = resultats.copy()
+    r["t"] = pd.to_datetime(r["DateUtc"], utc=True, format="ISO8601")
+    c = cotes.copy()
+    c["t"] = pd.to_datetime(c["DateUtc"], utc=True, format="ISO8601")
+    cols = ["ligue", "HomeTeam", "AwayTeam", "t", "HPTS", "APTS"] + (["Neutre"] if "Neutre" in r.columns else [])
+    m = c.merge(r[cols], on=["ligue", "HomeTeam", "AwayTeam", "t"])
+    m = m[m["HPTS"].notna()]
+    out = []
+    for jour, g in m.groupby(m["t"].dt.normalize()):
+        mod = ajuster(resultats, date_ref=jour.tz_localize(None))
+        for _, x in g.iterrows():
+            if not (mod.connait(x["HomeTeam"]) and mod.connait(x["AwayTeam"])):
+                continue
+            ne = x.get("Neutre")
+            ne = bool(ne) if ne is not None and not pd.isna(ne) else False
+            a, b = mod.points(x["HomeTeam"], x["AwayTeam"], x["ligue"], ne)
+            sd_e, _ = mod.ecarts_types(x["ligue"])
+            pk = float(1 - norm.cdf(0, a - b, sd_e))
+            pm = proba_marche(x.get("cote_dom"), x.get("cote_ext"), x.get("handicap_dom"), sd_e)
+            if pm is None:
+                continue
+            fav_dom = pk > 0.5
+            cote_fav = _cote(x.get("cote_dom") if fav_dom else x.get("cote_ext"))
+            out.append({"ligue": x["ligue"], "t": x["t"], "pk": pk, "pm": pm,
+                        "y": float(x["HPTS"] > x["APTS"]), "cote_fav_kateni": cote_fav})
+    return pd.DataFrame(out, columns=["ligue", "t", "pk", "pm", "y", "cote_fav_kateni"])
+
+
+def evaluer(resultats: pd.DataFrame, cotes: pd.DataFrame, min_matchs: int = MIN_MATCHS) -> dict:
+    """Par ligue : log loss et bons vainqueurs (vérification) du modèle, du marché et des mélanges ; part du modèle
+    retenue (réglée sur la première moitié des matchs) ; désaccords. Ligue trop petite : modèle seul conservé."""
+    d = predictions(resultats, cotes)
+    ligues = sorted(set(cotes["ligue"]) | set(d["ligue"]))
+    res = {}
+    for lg in ligues:
+        g = d[d["ligue"] == lg].sort_values("t").reset_index(drop=True)
+        if len(g) < min_matchs:
+            res[lg] = {"statut": "trop peu de matchs, modèle seul conservé", "matchs": int(len(g)), "part_modele": 1.0}
+            continue
+        # Coupure à un changement de jour : aucun jour à la fois dans le réglage et dans la vérification
+        jours = g["t"].dt.normalize()
+        jour_coupe = jours.iloc[len(g) // 2]
+        reg, ver = g[jours < jour_coupe], g[jours >= jour_coupe]
+        if not len(reg) or not len(ver):
+            res[lg] = {"statut": "trop peu de matchs, modèle seul conservé", "matchs": int(len(g)), "part_modele": 1.0}
+            continue
+        candidats = {"marché": 0.0, **MELANGES, "modèle": 1.0}
+        ll_reg = {k: _ll(w * reg["pk"] + (1 - w) * reg["pm"], reg["y"].to_numpy()) for k, w in candidats.items()}
+        w_retenu = min((w for k, w in candidats.items() if w <= 0.5), key=lambda w: _ll(
+            w * reg["pk"] + (1 - w) * reg["pm"], reg["y"].to_numpy()))
+        ll_ver, bons = {}, {}
+        for k, w in candidats.items():
+            p = (w * ver["pk"] + (1 - w) * ver["pm"]).to_numpy()
+            ll_ver[k] = _ll(p, ver["y"].to_numpy())
+            bons[k] = float(((p > 0.5) == (ver["y"].to_numpy() == 1)).mean())
+        equipe_kateni_gagne = np.where(g["pk"] > 0.5, g["y"], 1 - g["y"])
+        desac = (g["pk"] > 0.5) != (g["pm"] > 0.5)
+        cher = pd.to_numeric(g["cote_fav_kateni"], errors="coerce").fillna(0) >= 2.20
+        res[lg] = {
+            "statut": "mesuré", "matchs": int(len(g)), "part_modele": float(w_retenu),
+            "fin_reglage": f"{reg['t'].max():%Y-%m-%d}", "debut_verification": f"{ver['t'].min():%Y-%m-%d}",
+            "log_loss_reglage": ll_reg, "log_loss": ll_ver, "bons_vainqueurs": bons,
+            "desaccords": {"n": int(desac.sum()),
+                           "equipe_kateni_gagne": float(equipe_kateni_gagne[desac].mean()) if desac.any() else None},
+            "cote_2_20": {"n": int(cher.sum()),
+                          "equipe_kateni_gagne": float(equipe_kateni_gagne[cher].mean()) if cher.any() else None},
+        }
+    return res
