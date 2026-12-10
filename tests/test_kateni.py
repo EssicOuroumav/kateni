@@ -685,10 +685,13 @@ def test_basket_desaccord_modele_marche():
     équipe à cote ≥ 2,20 que le marché voit perdante ; rien sous 15 points."""
     from kateni.basket_marche import message_desaccord, outsider
     fort = {"pk": 0.62, "pm": 0.40, "source": "marché"}           # modèle : dom ; marché : ext à 60 %
-    msg = message_desaccord(fort, "Vermont", "Princeton", taux_marche=0.54)
-    assert msg == ("Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton. "
-                   "Le marché a eu raison dans 54 % de ces désaccords.")
-    assert message_desaccord({"pk": 0.55, "pm": 0.45, "source": "marché"}, "A", "B", taux_marche=0.54) is None  # 10 pts
+    msg = message_desaccord(fort, "Vermont", "Princeton", taux_marche=(0.54, 52))
+    assert msg == ("Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton. Quand le modèle et le "
+                   "marché ne donnent pas le même vainqueur, le marché a eu raison dans 54 % des cas (52 matchs).")
+    assert message_desaccord({"pk": 0.55, "pm": 0.45, "source": "marché"}, "A", "B", taux_marche=(0.54, 52)) is None
+    assert message_desaccord({"pk": 0.60, "pm": 0.45, "source": "marché"}, "A", "B") is not None   # 15 pts : inclus
+    meme = message_desaccord({"pk": 0.75, "pm": 0.55, "source": "marché"}, "A", "B", taux_marche=(0.54, 52))
+    assert meme == "Le marché n'est pas d'accord avec le modèle : il donne 55 % à A."   # même vainqueur : pas de taux
     assert message_desaccord({"pk": 0.70, "pm": None, "source": "modèle"}, "A", "B") is None      # pas de cotes
     sans_taux = message_desaccord(fort, "Vermont", "Princeton", taux_marche=None)
     assert sans_taux == "Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton."
