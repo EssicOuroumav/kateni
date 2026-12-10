@@ -58,6 +58,7 @@ else:
     st.markdown("Pour chaque ligue, depuis octobre 2025 : quand Kateni (modèle seul) donne un favori à telle chance, "
                 "combien de fois ce favori a vraiment gagné.")
     st.dataframe(pd.DataFrame(lignes_fiabilite(fb)), hide_index=True)
+    st.caption("« – » : moins de 30 matchs dans cette tranche, trop peu pour juger.")
     lm = lignes_marche(charger_bk(RACINE / "docs/mesures/basket_marche.json"))
     if lm:
         st.markdown("**Kateni contre le marché** (matchs dont le robot a relevé les cotes) : quand le marché est plus "
