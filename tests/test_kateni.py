@@ -649,3 +649,32 @@ def test_basket_pronostic_tire_du_marche():
     assert t["a"] + t["b"] == pytest.approx(148.5) and t["a"] < t["b"]   # écart tiré des cotes : l'extérieur favori
     rien = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"cote_dom": None, "handicap_dom": None}, part=0.0)
     assert rien["source"] == "modèle" and rien["p"]["Vainqueur"] == pytest.approx(avant["Vainqueur"])
+
+
+def test_basket_debut_saison_ncaa():
+    """t3 : rappel des forces NCAA à chaque nouvelle saison (matchs de la saison passée moins pesants) et demi-vie
+    propre à la NCAA ; les autres ligues gardent exactement leurs pronostics."""
+    from kateni.basket import ajuster
+    lignes = []
+    for k in range(120):   # NCAA : saison 2025-26 (A domine) puis 2026-27 (B domine) ; NBA à côté
+        saison2 = k >= 60
+        jour = pd.Timestamp("2026-01-10" if not saison2 else "2026-11-05") + pd.Timedelta(days=k % 60)
+        dom, ext = ("A", "B") if k % 2 else ("B", "A")
+        fort = "B" if saison2 else "A"
+        lignes.append({"ligue": "NCAA", "DateUtc": f"{jour:%Y-%m-%d} 01:00:00Z", "HomeTeam": dom, "AwayTeam": ext,
+                       "HPTS": 80 if dom == fort else 70, "APTS": 70 if dom == fort else 80,
+                       **{f"H{q}": 20 for q in range(1, 5)}, **{f"A{q}": 18 for q in range(1, 5)}})
+        lignes.append({"ligue": "NBA", "DateUtc": f"{jour:%Y-%m-%d} 02:00:00Z", "HomeTeam": "C" if k % 2 else "D",
+                       "AwayTeam": "D" if k % 2 else "C", "HPTS": 110, "APTS": 105,
+                       **{f"H{q}": 27 for q in range(1, 5)}, **{f"A{q}": 26 for q in range(1, 5)}})
+    df = pd.DataFrame(lignes)
+    ref = "2026-11-20"
+    base = ajuster(df, date_ref=ref, min_matchs=0)
+    rappel = ajuster(df, date_ref=ref, min_matchs=0, rappel_saison=0.6)
+    court = ajuster(df, date_ref=ref, min_matchs=0, demi_vie_ncaa=30.0)
+    ecart = lambda m: m.points("B", "A", "NCAA", neutre=True)[0] - m.points("B", "A", "NCAA", neutre=True)[1]  # noqa: E731
+    assert ecart(rappel) > ecart(base) and ecart(court) > ecart(base)   # la saison en cours (B fort) compte plus
+    assert rappel.n_matchs["A"] < base.n_matchs["A"]
+    for m in (rappel, court):  # NBA : rien ne change
+        assert m.points("C", "D", "NBA") == pytest.approx(base.points("C", "D", "NBA"))
+        assert m.ecarts_types("NBA") == pytest.approx(base.ecarts_types("NBA"))
