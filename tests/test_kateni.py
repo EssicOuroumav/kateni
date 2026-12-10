@@ -714,7 +714,7 @@ def test_basket_fiabilite_bilan(tmp_path):
                        "bons_vainqueurs": {"modèle": 0.741, "marché": 0.723}},
               "NBA": {"statut": "trop peu de matchs, modèle seul conservé", "matchs": 10, "part_modele": 1.0}}
     lm = lignes_marche(marche)
-    assert [x["Ligue"] for x in lm] == ["NCAA"] and lm[0]["Plus fiable"] == "le marché"
+    assert [x["Ligue"] for x in lm] == ["NCAA"] and lm[0]["Chances les plus justes"] == "le marché"
     assert charger(tmp_path / "absent.json") is None
     (tmp_path / "f.json").write_text(json.dumps(d))
     assert charger(tmp_path / "f.json")["NCAA"]["matchs"] == d["NCAA"]["matchs"]

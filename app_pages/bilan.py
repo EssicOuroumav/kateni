@@ -46,6 +46,27 @@ st.markdown(
     "la durée demande en plus une cote Betclic **plus haute que la cote juste** (« Bon pari seulement si Betclic paie "
     "plus de… »).")
 
+# ---------------------------------------------------------------- basket (ticket t5)
+st.subheader("Basket : Kateni dit-il vrai ?", anchor=False, icon=":material/sports_basketball:")
+from kateni.fiabilite_basket import charger as charger_bk, lignes_fiabilite, lignes_marche  # noqa: E402
+
+fb = charger_bk()
+if not fb:
+    st.info("Mesure pas encore disponible (elle se calcule avec `scripts/mesure_fiabilite_basket.py`).",
+            icon=":material/hourglass_empty:")
+else:
+    st.markdown("Pour chaque ligue, depuis octobre 2025 : quand Kateni (modèle seul) donne un favori à telle chance, "
+                "combien de fois ce favori a vraiment gagné.")
+    st.dataframe(pd.DataFrame(lignes_fiabilite(fb)), hide_index=True)
+    lm = lignes_marche(charger_bk(RACINE / "docs/mesures/basket_marche.json"))
+    if lm:
+        st.markdown("**Kateni contre le marché** (matchs dont le robot a relevé les cotes) : quand le marché est plus "
+                    "fiable, la page Basket et Mon coupon suivent ses cotes (badge « Cotes du marché »).")
+        st.dataframe(pd.DataFrame(lm), hide_index=True)
+        st.caption("« Chances les plus justes » ne compte pas seulement le vainqueur : il juge si les pourcentages "
+                   "annoncés sont justes (un favori annoncé à 90 % qui perd coûte plus qu'un favori à 55 %). Le marché "
+                   "peut trouver un peu moins de vainqueurs et donner pourtant des chances plus justes.")
+
 with st.container(border=True):
     st.subheader("Ce que dit le backtest", anchor=False, icon=":material/science:")
     st.markdown(
