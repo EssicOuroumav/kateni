@@ -1,0 +1,10 @@
+python3 scripts/mesure_basket_saison.py — 10/12/2026 (ticket t3, NCAA)
+Choix sur novembre 2025 - mars 2026, vérification sur novembre - décembre 2026 (log loss, bons vainqueurs)
+
+actuel         réglage 0.5458 (71.0%, 5759 matchs) · vérification 0.5212 (74.2%, 1504 matchs)
+rappel 30 %    réglage 0.5485 (71.2%, 5759 matchs) · vérification 0.5295 (73.9%, 1504 matchs)
+rappel 60 %    réglage 0.5528 (71.1%, 5759 matchs) · vérification 0.5417 (73.9%, 1504 matchs)
+demi-vie 30 j  réglage 0.5691 (70.5%, 5759 matchs) · vérification 0.5723 (73.6%, 1504 matchs)
+
+Meilleure variante sur le réglage : actuel. Vérification : 0.5212 contre 0.5212 pour l'actuel -> NON ADOPTÉE
+(RAPPEL_SAISON_NCAA = 0.0, DEMI_VIE_NCAA = None restent dans kateni/basket.py.)

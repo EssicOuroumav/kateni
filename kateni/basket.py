@@ -37,6 +37,10 @@ SD_PAR_LIGUE = False
 # (en EuroCup, cela écartait les équipes de début de saison).
 MIN_MATCHS = 8
 LIGUES_FILTREES = {"NCAA"}  # filtrées, et avec leurs propres écarts-types
+# Début de saison NCAA (ticket t3, scripts/mesure_basket_saison.py) : rappel entre saisons et demi-vie propre.
+# 0 / None = réglage d'avant (adopté seulement si la mesure s'améliore).
+RAPPEL_SAISON_NCAA = 0.0
+DEMI_VIE_NCAA = None
 
 
 @dataclass
@@ -107,7 +111,8 @@ def joue_la_veille(df: pd.DataFrame) -> tuple[np.ndarray, np.ndarray]:
 
 def ajuster(df: pd.DataFrame, date_ref=None, demi_vie: float = DEMI_VIE, rappel: float = RAPPEL,
             quarts=None, elargir: bool = True, ridge_dom: float | None = None,
-            fatigue: bool | None = None, min_matchs: int | None = None) -> ModeleBasket:
+            fatigue: bool | None = None, min_matchs: int | None = None, rappel_saison: float | None = None,
+            demi_vie_ncaa: float | None = None) -> ModeleBasket:
     """df : basket_resultats.csv (colonnes ligue, DateUtc, HomeTeam, AwayTeam, H1..H4, A1..A4, HPTS, APTS).
     Matrice creuse : la NCAA compte des centaines d'équipes."""
     from scipy import sparse
@@ -129,7 +134,16 @@ def ajuster(df: pd.DataFrame, date_ref=None, demi_vie: float = DEMI_VIE, rappel:
         d = d[~d["ligue"].isin(MI_TEMPS)]
     hp, ap = _points_periode(d, quarts)
     d = d.assign(hp=hp, ap=ap).dropna(subset=["hp", "ap"])
-    w = 0.5 ** ((ref - d["t"]).dt.total_seconds() / 86400 / demi_vie)
+    # Demi-vie propre à la NCAA (si réglée) ; rappel des forces NCAA à chaque nouvelle saison : les matchs d'avant
+    # le 1er octobre de la saison en cours pèsent (1 − rappel) fois moins (les effectifs changent beaucoup l'été).
+    rappel_saison = RAPPEL_SAISON_NCAA if rappel_saison is None else rappel_saison
+    demi_vie_ncaa = DEMI_VIE_NCAA if demi_vie_ncaa is None else demi_vie_ncaa
+    ncaa = d["ligue"].isin(LIGUES_FILTREES).to_numpy()
+    dv = np.where(ncaa, demi_vie_ncaa or demi_vie, demi_vie)
+    w = pd.Series(0.5 ** ((ref - d["t"]).dt.total_seconds().to_numpy() / 86400 / dv), index=d.index)
+    if rappel_saison:
+        debut = pd.Timestamp(ref.year if ref.month >= 7 else ref.year - 1, 10, 1, tz="UTC")
+        w = w.where(~(ncaa & (d["t"] < debut).to_numpy()), w * (1 - rappel_saison))
 
     equipes = sorted(set(d["HomeTeam"]) | set(d["AwayTeam"]))
     ligues = sorted(d["ligue"].unique())
@@ -299,16 +313,18 @@ def libelle_selection(marche: str, sel: str, dom: str, ext: str, ligne: float | 
     return f"Points de {qui} : {sens} de {l}"
 
 
-def chance_selection(m: "ModeleBasket", s: dict, neutre: bool = False) -> float | None:
-    """Chance que la sélection passe (match entier, prolongations comprises), avec les écarts-types mesurés."""
+def chance_selection(m: "ModeleBasket", s: dict, neutre: bool = False, cotes: dict | None = None,
+                     part: float | None = None) -> float | None:
+    """Chance que la sélection passe (match entier, prolongations comprises), avec les écarts-types mesurés.
+    Avec les cotes du marché du match : mêmes chiffres que la page Basket (kateni/basket_marche.ajuster_au_marche)."""
+    from kateni.basket_marche import ajuster_au_marche
     if not (m.connait(s["dom"]) and m.connait(s["ext"])):
         return None
-    a, b = m.points(s["dom"], s["ext"], s.get("competition"), neutre)
-    sd_e, sd_t = m.ecarts_types(s.get("competition"))
+    r = ajuster_au_marche(m, s["dom"], s["ext"], s.get("competition"), neutre, cotes, part)
+    a, b, sd_e, sd_t = r["a"], r["b"], r["sd_e"], r["sd_t"]
     marche, sel, ligne = s["marche"], s["selection"], s.get("ligne")
     if marche == "Basket Vainqueur":
-        v = marches(a, b, sd_e, sd_t)["Vainqueur"]
-        return float(v[sel])
+        return float(r["p"]["Vainqueur"][sel])
     if ligne is None:
         return None
     if marche == "Basket Handicap":   # dom avec handicap h gagne si écart + h > 0 ; ext si écart < h

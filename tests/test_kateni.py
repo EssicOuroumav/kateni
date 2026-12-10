@@ -572,3 +572,149 @@ Résultat du match (t. rég)
     r = reconnaitre(texte, cal)
     assert [(x["i_cal"], x["marche"], x["selection"], x["cote"]) for x in r] == [
         (0, "Total buts 2.5", "Moins", 1.89), (1, "Les deux équipes marquent", "Non", 2.08), (2, "1N2", "1", 2.10)]
+
+
+def _basket_synthetique(n_matchs=400, avec_cotes_depuis=200):
+    """Ligue fictive : 12 équipes de forces croissantes ; cotes (handicap juste) pour les matchs récents."""
+    import numpy as np
+    rng = np.random.default_rng(0)
+    lignes, cotes = [], []
+    equipes = [f"E{i}" for i in range(12)]
+    for k in range(n_matchs):
+        h, a = rng.choice(equipes, 2, replace=False)
+        jour = pd.Timestamp("2025-11-01", tz="UTC") + pd.Timedelta(days=k // 4)
+        fort = int(h[1:]) - int(a[1:])
+        hp, ap = 75 + fort + rng.normal(0, 10), 75 + rng.normal(0, 10)
+        lignes.append({"ligue": "NCAA", "DateUtc": jour.strftime("%Y-%m-%d %H:%M:%SZ"), "HomeTeam": h, "AwayTeam": a,
+                       "HPTS": round(hp), "APTS": round(ap), **{f"H{q}": 20 for q in range(1, 5)},
+                       **{f"A{q}": 19 for q in range(1, 5)}})
+        if k >= avec_cotes_depuis:
+            cotes.append({"ligue": "NCAA", "DateUtc": jour.strftime("%Y-%m-%d %H:%M:%SZ"), "HomeTeam": h, "AwayTeam": a,
+                          "handicap_dom": -fort, "total": 150.5, "cote_dom": None, "cote_ext": None})
+    return pd.DataFrame(lignes), cotes
+
+
+def test_basket_marche_mesure():
+    """t1 : mesure Kateni contre le marché (probas du marché sans marge, sinon handicap ; réglage puis vérification
+    par date ; ligue avec moins de 50 matchs : modèle seul conservé)."""
+    from kateni.basket_marche import evaluer, proba_marche
+    assert proba_marche(1.87, 1.952, -1.5, 11.0) == pytest.approx((1 / 1.87) / (1 / 1.87 + 1 / 1.952))
+    assert 0.5 < proba_marche(None, None, -4.5, 11.0) < 0.7   # sans cotes vainqueur : depuis le handicap
+    assert proba_marche(None, None, None, 11.0) is None
+    resultats, cotes = _basket_synthetique()
+    cotes.append({"ligue": "NBA", "DateUtc": "2025-12-30 01:00:00Z", "HomeTeam": "X", "AwayTeam": "Y",
+                  "handicap_dom": -3.5, "total": 220.5, "cote_dom": 1.6, "cote_ext": 2.4})
+    r = evaluer(resultats, pd.DataFrame(cotes))
+    assert r["NBA"]["statut"] == "trop peu de matchs, modèle seul conservé"
+    n = r["NCAA"]
+    assert n["matchs"] > 150 and set(n["log_loss"]) >= {"modèle", "marché", "10 %", "25 %", "50 %"}
+    assert 0.0 <= n["part_modele"] <= 0.5 and n["fin_reglage"] < n["debut_verification"]
+    assert "desaccords" in n and "cote_2_20" in n
+
+
+def _modele_ncaa_synthetique():
+    from kateni.basket import ajuster
+    resultats, _ = _basket_synthetique()
+    return ajuster(resultats)
+
+
+def test_basket_pronostic_tire_du_marche():
+    """t2 : avec cotes, la chance du vainqueur et les lignes viennent du marché (part du modèle de la ligue) ;
+    sans cotes, rien ne change ; cotes incomplètes : handicap seul, ou modèle seul ; Mon coupon = mêmes chiffres."""
+    from kateni.basket import chance_selection, marches
+    from kateni.basket_marche import ajuster_au_marche
+    m = _modele_ncaa_synthetique()
+    cotes = {"cote_dom": 1.87, "cote_ext": 1.952, "handicap_dom": -1.5, "total": 152.5}
+    r = ajuster_au_marche(m, "E6", "E5", "NCAA", False, cotes, part=0.0)
+    juste = (1 / 1.87) / (1 / 1.87 + 1 / 1.952)
+    assert r["source"] == "marché" and r["p"]["Vainqueur"]["1"] == pytest.approx(juste, abs=0.01)
+    assert r["pk"] != pytest.approx(r["p"]["Vainqueur"]["1"], abs=1e-6)        # le modèle seul reste disponible
+    assert 0.45 <= r["p"]["Match : total 152.5"]["Plus"] <= 0.55                # lignes centrées sur le marché
+    # Mon coupon : mêmes chances
+    s = {"dom": "E6", "ext": "E5", "competition": "NCAA", "marche": "Basket Vainqueur", "selection": "1"}
+    assert chance_selection(m, s, False, cotes=cotes, part=0.0) == pytest.approx(r["p"]["Vainqueur"]["1"])
+    st = {**s, "marche": "Basket Total", "selection": "Plus", "ligne": 152.5}
+    assert chance_selection(m, st, False, cotes=cotes, part=0.0) == pytest.approx(r["p"]["Match : total 152.5"]["Plus"])
+    # Sans cotes : identique au modèle d'aujourd'hui
+    a, b = m.points("E6", "E5", "NCAA")
+    avant = marches(a, b, *m.ecarts_types("NCAA"))
+    sans = ajuster_au_marche(m, "E6", "E5", "NCAA", False, None)
+    assert sans["source"] == "modèle" and sans["p"]["Vainqueur"] == pytest.approx(avant["Vainqueur"])
+    assert chance_selection(m, s, False) == pytest.approx(avant["Vainqueur"]["1"])
+    # Cotes incomplètes
+    h = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"handicap_dom": -4.5, "total": 150.5}, part=0.0)
+    assert h["source"] == "marché" and h["p"]["Vainqueur"]["1"] > 0.5
+    # Total sans handicap (recette t2 : East Carolina – Richmond) : le total reste centré sur la ligne du marché
+    t = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"cote_dom": 2.2, "cote_ext": 1.704, "total": 148.5}, part=0.0)
+    assert t["a"] + t["b"] == pytest.approx(148.5) and t["a"] < t["b"]   # écart tiré des cotes : l'extérieur favori
+    rien = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"cote_dom": None, "handicap_dom": None}, part=0.0)
+    assert rien["source"] == "modèle" and rien["p"]["Vainqueur"] == pytest.approx(avant["Vainqueur"])
+
+
+def test_basket_debut_saison_ncaa():
+    """t3 : rappel des forces NCAA à chaque nouvelle saison (matchs de la saison passée moins pesants) et demi-vie
+    propre à la NCAA ; les autres ligues gardent exactement leurs pronostics."""
+    from kateni.basket import ajuster
+    lignes = []
+    for k in range(120):   # NCAA : saison 2025-26 (A domine) puis 2026-27 (B domine) ; NBA à côté
+        saison2 = k >= 60
+        jour = pd.Timestamp("2026-01-10" if not saison2 else "2026-11-05") + pd.Timedelta(days=k % 60)
+        dom, ext = ("A", "B") if k % 2 else ("B", "A")
+        fort = "B" if saison2 else "A"
+        lignes.append({"ligue": "NCAA", "DateUtc": f"{jour:%Y-%m-%d} 01:00:00Z", "HomeTeam": dom, "AwayTeam": ext,
+                       "HPTS": 80 if dom == fort else 70, "APTS": 70 if dom == fort else 80,
+                       **{f"H{q}": 20 for q in range(1, 5)}, **{f"A{q}": 18 for q in range(1, 5)}})
+        lignes.append({"ligue": "NBA", "DateUtc": f"{jour:%Y-%m-%d} 02:00:00Z", "HomeTeam": "C" if k % 2 else "D",
+                       "AwayTeam": "D" if k % 2 else "C", "HPTS": 110, "APTS": 105,
+                       **{f"H{q}": 27 for q in range(1, 5)}, **{f"A{q}": 26 for q in range(1, 5)}})
+    df = pd.DataFrame(lignes)
+    ref = "2026-11-20"
+    base = ajuster(df, date_ref=ref, min_matchs=0)
+    rappel = ajuster(df, date_ref=ref, min_matchs=0, rappel_saison=0.6)
+    court = ajuster(df, date_ref=ref, min_matchs=0, demi_vie_ncaa=30.0)
+    ecart = lambda m: m.points("B", "A", "NCAA", neutre=True)[0] - m.points("B", "A", "NCAA", neutre=True)[1]  # noqa: E731
+    assert ecart(rappel) > ecart(base) and ecart(court) > ecart(base)   # la saison en cours (B fort) compte plus
+    assert rappel.n_matchs["A"] < base.n_matchs["A"]
+    for m in (rappel, court):  # NBA : rien ne change
+        assert m.points("C", "D", "NBA") == pytest.approx(base.points("C", "D", "NBA"))
+        assert m.ecarts_types("NBA") == pytest.approx(base.ecarts_types("NBA"))
+
+
+def test_basket_desaccord_modele_marche():
+    """t4 : avertissement quand le modèle seul et le marché diffèrent de 15 points ou plus ; « Outsider » pour une
+    équipe à cote ≥ 2,20 que le marché voit perdante ; rien sous 15 points."""
+    from kateni.basket_marche import message_desaccord, outsider
+    fort = {"pk": 0.62, "pm": 0.40, "source": "marché"}           # modèle : dom ; marché : ext à 60 %
+    msg = message_desaccord(fort, "Vermont", "Princeton", taux_marche=(0.54, 52))
+    assert msg == ("Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton. Quand le modèle et le "
+                   "marché ne donnent pas le même vainqueur, le marché a eu raison dans 54 % des cas (52 matchs).")
+    assert message_desaccord({"pk": 0.55, "pm": 0.45, "source": "marché"}, "A", "B", taux_marche=(0.54, 52)) is None
+    assert message_desaccord({"pk": 0.60, "pm": 0.45, "source": "marché"}, "A", "B") is not None   # 15 pts : inclus
+    meme = message_desaccord({"pk": 0.75, "pm": 0.55, "source": "marché"}, "A", "B", taux_marche=(0.54, 52))
+    assert meme == "Le marché n'est pas d'accord avec le modèle : il donne 55 % à A."   # même vainqueur : pas de taux
+    assert message_desaccord({"pk": 0.70, "pm": None, "source": "modèle"}, "A", "B") is None      # pas de cotes
+    sans_taux = message_desaccord(fort, "Vermont", "Princeton", taux_marche=None)
+    assert sans_taux == "Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton."
+    assert outsider(2.40, 0.38) == "Outsider : le marché la voit perdante"
+    assert outsider(2.40, 0.55) is None and outsider(1.90, 0.38) is None and outsider(None, 0.3) is None
+
+
+def test_basket_fiabilite_bilan(tmp_path):
+    """t5 : tableau de fiabilité du basket pour Bilan (6 ligues, tranches « annoncé → arrivé »), ligne « Kateni contre
+    le marché » pour les ligues mesurées en t1, et fichier absent -> None (la page affiche « pas encore disponible »)."""
+    import json
+    from kateni.fiabilite_basket import charger, lignes_fiabilite, lignes_marche, mesurer
+    resultats, _ = _basket_synthetique()
+    d = mesurer(resultats, debut="2025-11-20")
+    assert d["NCAA"]["matchs"] > 100 and len(d["NCAA"]["tranches"]) == 3
+    lignes = lignes_fiabilite(d)
+    assert lignes[0]["Ligue"] == "NCAA" and "→" in "".join(str(v) for v in lignes[0].values())
+    assert {"Ligue", "Matchs", "Bons vainqueurs", "50 à 65 %", "65 à 80 %", "80 % et plus"} <= set(lignes[0])
+    marche = {"NCAA": {"statut": "mesuré", "matchs": 428, "log_loss": {"modèle": 0.5047, "marché": 0.4762},
+                       "bons_vainqueurs": {"modèle": 0.741, "marché": 0.723}},
+              "NBA": {"statut": "trop peu de matchs, modèle seul conservé", "matchs": 10, "part_modele": 1.0}}
+    lm = lignes_marche(marche)
+    assert [x["Ligue"] for x in lm] == ["NCAA"] and lm[0]["Chances les plus justes"] == "le marché"
+    assert charger(tmp_path / "absent.json") is None
+    (tmp_path / "f.json").write_text(json.dumps(d))
+    assert charger(tmp_path / "f.json")["NCAA"]["matchs"] == d["NCAA"]["matchs"]
