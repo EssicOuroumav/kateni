@@ -5,7 +5,7 @@ import streamlit as st
 
 from kateni.affichage import barre_chances
 from kateni.basket import MI_TEMPS, PERIODES, fr, libelle, marches
-from kateni.basket_marche import ajuster_au_marche, cotes_du_match
+from kateni.basket_marche import ajuster_au_marche, cotes_du_match, message_desaccord, taux_marche_desaccords
 from kateni.ui import fr as fr2
 from kateni.ui import basket_a_venir, basket_joues, jour_choisi, modele_basket
 
@@ -178,6 +178,9 @@ def carte(r: dict, modeles: dict) -> None:
                      icon=":material/insights:", color="green",
                      help="Pronostic tiré des cotes du marché relevées par le robot (DraftKings), marge retirée : mesuré "
                           "plus fiable que le modèle seul pour cette ligue. Le modèle Kateni reste affiché dans le détail.")
+        desaccord = message_desaccord(rm, dom, ext, taux_marche_desaccords(ligue))
+        if desaccord:
+            st.warning(desaccord, icon=":material/compare_arrows:")
         if not joue:
             st.caption(f":material/sell: **Bon pari seulement si Betclic paie plus de** : {dom} {fr2(1 / v['1'])} · "
                        f"{ext} {fr2(1 / v['2'])}",

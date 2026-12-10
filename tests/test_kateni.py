@@ -678,3 +678,22 @@ def test_basket_debut_saison_ncaa():
     for m in (rappel, court):  # NBA : rien ne change
         assert m.points("C", "D", "NBA") == pytest.approx(base.points("C", "D", "NBA"))
         assert m.ecarts_types("NBA") == pytest.approx(base.ecarts_types("NBA"))
+
+
+def test_basket_desaccord_modele_marche():
+    """t4 : avertissement quand le modèle seul et le marché diffèrent de 15 points ou plus ; « Outsider » pour une
+    équipe à cote ≥ 2,20 que le marché voit perdante ; rien sous 15 points."""
+    from kateni.basket_marche import message_desaccord, outsider
+    fort = {"pk": 0.62, "pm": 0.40, "source": "marché"}           # modèle : dom ; marché : ext à 60 %
+    msg = message_desaccord(fort, "Vermont", "Princeton", taux_marche=(0.54, 52))
+    assert msg == ("Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton. Quand le modèle et le "
+                   "marché ne donnent pas le même vainqueur, le marché a eu raison dans 54 % des cas (52 matchs).")
+    assert message_desaccord({"pk": 0.55, "pm": 0.45, "source": "marché"}, "A", "B", taux_marche=(0.54, 52)) is None
+    assert message_desaccord({"pk": 0.60, "pm": 0.45, "source": "marché"}, "A", "B") is not None   # 15 pts : inclus
+    meme = message_desaccord({"pk": 0.75, "pm": 0.55, "source": "marché"}, "A", "B", taux_marche=(0.54, 52))
+    assert meme == "Le marché n'est pas d'accord avec le modèle : il donne 55 % à A."   # même vainqueur : pas de taux
+    assert message_desaccord({"pk": 0.70, "pm": None, "source": "modèle"}, "A", "B") is None      # pas de cotes
+    sans_taux = message_desaccord(fort, "Vermont", "Princeton", taux_marche=None)
+    assert sans_taux == "Le marché n'est pas d'accord avec le modèle : il donne 60 % à Princeton."
+    assert outsider(2.40, 0.38) == "Outsider : le marché la voit perdante"
+    assert outsider(2.40, 0.55) is None and outsider(1.90, 0.38) is None and outsider(None, 0.3) is None

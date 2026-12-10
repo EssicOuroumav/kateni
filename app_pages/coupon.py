@@ -12,7 +12,7 @@ from kateni.combine import CHOIX_PARIS, chance_combine
 from kateni.cotes import esperance
 from kateni.coupon import cote_totale_lue, lecteur_disponible, lire_image, prix, reconnaitre, verdict
 from kateni.basket import AVEC_LIGNE, CHOIX_BASKET, chance_selection
-from kateni.basket_marche import ajuster_au_marche, cotes_du_match
+from kateni.basket_marche import ajuster_au_marche, cotes_du_match, message_desaccord, outsider, taux_marche_desaccords
 from kateni.ui import NOMS_COURTS, a_venir, basket_a_venir, fr, libelle, modele_basket
 
 CHOIX = CHOIX_PARIS + [("Mi-temps 1N2", "1"), ("Mi-temps 1N2", "N"), ("Mi-temps 1N2", "2"),
@@ -200,6 +200,16 @@ for x, m, s_, q in paris:
             st.warning(f"Cote Betclic **{fr(x['cote'])}** très au-dessus de la cote juste ({fr(1 / q)}) : vérifie qu'elle "
                        "est bien lue (une virgule perdue, ou la cote totale prise pour celle du pari).",
                        icon=":material/error:")
+        if m["sport"] == "basket":   # le modèle seul et le marché ne sont pas d'accord ? équipe outsider ?
+            rm = ajuster_au_marche(modele_basket("Match"), m["dom"], m["ext"], m["competition"], m["neutre"],
+                                   cotes_bk(s_))
+            if s_["marche"] == "Basket Vainqueur" and rm["pm"] is not None:
+                o = outsider(x["cote"], rm["pm"] if s_["selection"] == "1" else 1 - rm["pm"])
+                if o:
+                    st.badge(o, icon=":material/trending_down:", color="red")
+            desaccord = message_desaccord(rm, m["dom"], m["ext"], taux_marche_desaccords(m["competition"]))
+            if desaccord:
+                st.warning(desaccord, icon=":material/compare_arrows:")
         # Pari plus sûr sur le même match (mêmes chiffres que le détail du pronostic)
         if q < 0.70 and m["sport"] == "basket":
             from kateni.basket import libelle as lib_bk

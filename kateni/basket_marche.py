@@ -124,6 +124,47 @@ def ajuster_au_marche(mod, dom: str, ext: str, ligue: str | None, neutre: bool, 
             "source": "marché" if w == 0 else "modèle + marché"}
 
 
+SEUIL_DESACCORD = 0.15   # 15 points d'écart entre le modèle seul et le marché sur le vainqueur
+
+
+MIN_DESACCORDS = 20      # en dessous, le taux mesuré n'est pas affiché (trop peu de matchs pour être parlant)
+
+
+def taux_marche_desaccords(ligue: str | None) -> tuple[float, int] | None:
+    """(part des désaccords où le marché a eu raison, nombre de ces matchs), d'après la mesure
+    (docs/mesures/basket_marche.json) : matchs où modèle et marché désignent des vainqueurs OPPOSÉS."""
+    import json
+    from pathlib import Path
+    f = Path(__file__).resolve().parent.parent / "docs/mesures/basket_marche.json"
+    try:
+        d = json.loads(f.read_text(encoding="utf-8")).get(ligue or "", {}).get("desaccords") or {}
+    except (OSError, ValueError):
+        return None
+    k, n = d.get("equipe_kateni_gagne"), int(d.get("n") or 0)
+    return None if k is None or n < MIN_DESACCORDS else (1 - float(k), n)
+
+
+def message_desaccord(rm: dict, dom: str, ext: str, taux_marche: tuple[float, int] | None = None) -> str | None:
+    """Avertissement quand le modèle seul (pk) et le marché (pm) diffèrent de 15 points ou plus ; sinon None.
+    Le taux mesuré n'est cité que si modèle et marché désignent des vainqueurs opposés (c'est ce qu'il mesure)."""
+    pk, pm = rm.get("pk"), rm.get("pm")
+    if pk is None or pm is None or abs(pk - pm) < SEUIL_DESACCORD - 1e-9:   # 15 points inclus (arrondi des calculs)
+        return None
+    equipe, q = (dom, pm) if pm >= 0.5 else (ext, 1 - pm)
+    msg = f"Le marché n'est pas d'accord avec le modèle : il donne {q:.0%} à {equipe}."
+    if taux_marche is not None and (pk > 0.5) != (pm > 0.5):
+        msg += (f" Quand le modèle et le marché ne donnent pas le même vainqueur, le marché a eu raison dans "
+                f"{taux_marche[0]:.0%} des cas ({taux_marche[1]} matchs).")
+    return msg.replace("%", " %").replace("  %", " %")
+
+
+def outsider(cote: float | None, chance_marche: float | None) -> str | None:
+    """Sélection sur une équipe payée 2,20 ou plus que le marché voit perdante (moins de 50 %)."""
+    if cote is None or chance_marche is None or float(cote) < 2.20 or chance_marche >= 0.5:
+        return None
+    return "Outsider : le marché la voit perdante"
+
+
 def _ll(p: np.ndarray, y: np.ndarray) -> float:
     p = np.clip(p, 1e-4, 1 - 1e-4)
     return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))
