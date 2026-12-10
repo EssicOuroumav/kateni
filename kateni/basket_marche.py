@@ -52,6 +52,74 @@ def points_marche(handicap_dom, total) -> tuple[float, float] | None:
     return (t - h) / 2, (t + h) / 2
 
 
+def part_modele(ligue: str | None) -> float:
+    """Part du modèle dans le pronostic quand les cotes existent, mesurée par scripts/mesure_basket_marche.py
+    (docs/mesures/basket_marche.json). Ligue non mesurée : 1,0 (modèle seul)."""
+    import json
+    from pathlib import Path
+    f = Path(__file__).resolve().parent.parent / "docs/mesures/basket_marche.json"
+    try:
+        r = json.loads(f.read_text(encoding="utf-8")).get(ligue or "", {})
+    except (OSError, ValueError):
+        return 1.0
+    return float(r.get("part_modele", 1.0)) if r.get("statut") == "mesuré" else 1.0
+
+
+_COTES_CACHE: dict = {}
+
+
+def cotes_du_match(ligue: str, date_utc, dom: str, ext: str) -> dict | None:
+    """Dernières cotes relevées par le robot pour ce match (basket_cotes.csv), ou None."""
+    from pathlib import Path
+    f = Path(__file__).resolve().parent.parent / "basket_cotes.csv"
+    if not f.exists():
+        return None
+    cle = f.stat().st_mtime
+    if _COTES_CACHE.get("cle") != cle:
+        c = pd.read_csv(f)
+        c["t"] = pd.to_datetime(c["DateUtc"], utc=True, format="ISO8601")
+        _COTES_CACHE.update(cle=cle, df=c)
+    c = _COTES_CACHE["df"]
+    try:
+        t = pd.Timestamp(date_utc)
+        t = t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC")
+    except (TypeError, ValueError):
+        return None
+    m = c[(c["ligue"] == ligue) & (c["HomeTeam"] == dom) & (c["AwayTeam"] == ext)
+          & ((c["t"] - t).abs() <= pd.Timedelta(hours=12))]
+    if not len(m):
+        return None
+    x = m.iloc[-1]
+    return {k: (None if pd.isna(x.get(k)) else x.get(k)) for k in ("cote_dom", "cote_ext", "handicap_dom", "total")}
+
+
+def ajuster_au_marche(mod, dom: str, ext: str, ligue: str | None, neutre: bool, cotes: dict | None,
+                      part: float | None = None) -> dict:
+    """Pronostic du match entier : points attendus et chances de tous les paris, tirés du marché selon la part du
+    modèle de la ligue (0 = marché seul). Sans cotes utilisables : modèle seul, identique à avant.
+    Rend {"p": marchés, "a", "b", "sd_e", "sd_t", "pk": vainqueur selon le modèle seul, "pm": selon le marché,
+    "source": "modèle" | "marché" | "modèle + marché"}."""
+    from kateni.basket import marches
+    a, b = mod.points(dom, ext, ligue, neutre)
+    sd_e, sd_t = mod.ecarts_types(ligue)
+    pk = float(marches(a, b, sd_e, sd_t)["Vainqueur"]["1"])
+    cotes = cotes or {}
+    pm = proba_marche(cotes.get("cote_dom"), cotes.get("cote_ext"), cotes.get("handicap_dom"), sd_e)
+    pts = points_marche(cotes.get("handicap_dom"), cotes.get("total"))
+    w = part_modele(ligue) if part is None else float(part)
+    if pm is None and pts is None or w >= 1.0:
+        return {"p": marches(a, b, sd_e, sd_t), "a": a, "b": b, "sd_e": sd_e, "sd_t": sd_t, "pk": pk, "pm": pm,
+                "source": "modèle"}
+    if pts is not None:
+        a, b = w * a + (1 - w) * pts[0], w * b + (1 - w) * pts[1]
+    p = marches(a, b, sd_e, sd_t)
+    if pm is not None:   # le vainqueur suit les cotes « vainqueur » elles-mêmes, pas seulement le handicap
+        v = w * pk + (1 - w) * pm
+        p["Vainqueur"] = {"1": v, "2": 1 - v}
+    return {"p": p, "a": a, "b": b, "sd_e": sd_e, "sd_t": sd_t, "pk": pk, "pm": pm,
+            "source": "marché" if w == 0 else "modèle + marché"}
+
+
 def _ll(p: np.ndarray, y: np.ndarray) -> float:
     p = np.clip(p, 1e-4, 1 - 1e-4)
     return float(-np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)))

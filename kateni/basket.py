@@ -299,16 +299,18 @@ def libelle_selection(marche: str, sel: str, dom: str, ext: str, ligne: float | 
     return f"Points de {qui} : {sens} de {l}"
 
 
-def chance_selection(m: "ModeleBasket", s: dict, neutre: bool = False) -> float | None:
-    """Chance que la sélection passe (match entier, prolongations comprises), avec les écarts-types mesurés."""
+def chance_selection(m: "ModeleBasket", s: dict, neutre: bool = False, cotes: dict | None = None,
+                     part: float | None = None) -> float | None:
+    """Chance que la sélection passe (match entier, prolongations comprises), avec les écarts-types mesurés.
+    Avec les cotes du marché du match : mêmes chiffres que la page Basket (kateni/basket_marche.ajuster_au_marche)."""
+    from kateni.basket_marche import ajuster_au_marche
     if not (m.connait(s["dom"]) and m.connait(s["ext"])):
         return None
-    a, b = m.points(s["dom"], s["ext"], s.get("competition"), neutre)
-    sd_e, sd_t = m.ecarts_types(s.get("competition"))
+    r = ajuster_au_marche(m, s["dom"], s["ext"], s.get("competition"), neutre, cotes, part)
+    a, b, sd_e, sd_t = r["a"], r["b"], r["sd_e"], r["sd_t"]
     marche, sel, ligne = s["marche"], s["selection"], s.get("ligne")
     if marche == "Basket Vainqueur":
-        v = marches(a, b, sd_e, sd_t)["Vainqueur"]
-        return float(v[sel])
+        return float(r["p"]["Vainqueur"][sel])
     if ligne is None:
         return None
     if marche == "Basket Handicap":   # dom avec handicap h gagne si écart + h > 0 ; ext si écart < h
