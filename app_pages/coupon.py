@@ -12,6 +12,7 @@ from kateni.combine import CHOIX_PARIS, chance_combine
 from kateni.cotes import esperance
 from kateni.coupon import cote_totale_lue, lecteur_disponible, lire_image, prix, reconnaitre, verdict
 from kateni.basket import AVEC_LIGNE, CHOIX_BASKET, chance_selection
+from kateni.basket_marche import ajuster_au_marche, cotes_du_match
 from kateni.ui import NOMS_COURTS, a_venir, basket_a_venir, fr, libelle, modele_basket
 
 CHOIX = CHOIX_PARIS + [("Mi-temps 1N2", "1"), ("Mi-temps 1N2", "N"), ("Mi-temps 1N2", "2"),
@@ -29,7 +30,7 @@ if len(bk):
     t = pd.to_datetime(bk["DateUtc"], utc=True, format="ISO8601")
     bk = pd.DataFrame({"sport": "basket", "competition": bk["ligue"], "Date": t.dt.strftime("%Y-%m-%d"),
                        "Heure": t.dt.strftime("%H:%M"), "dom": bk["HomeTeam"], "ext": bk["AwayTeam"],
-                       "HomeTeam": bk["HomeTeam"], "AwayTeam": bk["AwayTeam"],
+                       "HomeTeam": bk["HomeTeam"], "AwayTeam": bk["AwayTeam"], "DateUtc": bk["DateUtc"],
                        "Neutre": bk["Neutre"] if "Neutre" in bk else False})
 cal = pd.concat([foot, bk], ignore_index=True) if len(bk) else foot
 if len(cal):
@@ -48,13 +49,19 @@ def match_de(i: int) -> dict:
     r = cal.loc[i]
     neutre = r.get("Neutre")
     return {"date": r["Date"], "competition": r["competition"], "dom": r["dom"], "ext": r["ext"], "sport": r["sport"],
-            "neutre": bool(neutre) if neutre is not None and not pd.isna(neutre) else False}
+            "neutre": bool(neutre) if neutre is not None and not pd.isna(neutre) else False,
+            "date_utc": r.get("DateUtc")}
+
+
+def cotes_bk(s_: dict) -> dict | None:
+    """Cotes du marché relevées par le robot pour ce match de basket (mêmes chiffres que la page Basket)."""
+    return cotes_du_match(s_["competition"], s_.get("date_utc"), s_["dom"], s_["ext"])
 
 
 def chance_de(s_: dict) -> float | None:
     """Chance d'une sélection : modèle de basket, ou pronostic de la page Football."""
     if s_.get("sport") == "basket":
-        return chance_selection(modele_basket("Match"), s_, s_.get("neutre", False))
+        return chance_selection(modele_basket("Match"), s_, s_.get("neutre", False), cotes=cotes_bk(s_))
     return chance_combine([s_], pronostic_cal)
 
 
@@ -173,7 +180,7 @@ for x in completes:
     s_ = {"date_match": str(m["date"]), "competition": m["competition"], "dom": m["dom"], "ext": m["ext"],
           "marche": x["choix"][0], "selection": x["choix"][1], "statut": "en attente", "cote": x["cote"]}
     if m["sport"] == "basket":
-        s_.update(sport="basket", ligne=x.get("ligne"), neutre=m["neutre"])
+        s_.update(sport="basket", ligne=x.get("ligne"), neutre=m["neutre"], date_utc=m["date_utc"])
     q = chance_de(s_)
     paris.append((x, m, s_, q))
 
@@ -196,10 +203,8 @@ for x, m, s_, q in paris:
         # Pari plus sûr sur le même match (mêmes chiffres que le détail du pronostic)
         if q < 0.70 and m["sport"] == "basket":
             from kateni.basket import libelle as lib_bk
-            from kateni.basket import marches as marches_bk
-            mb = modele_basket("Match")
-            a, b = mb.points(m["dom"], m["ext"], m["competition"], m["neutre"])
-            pb = marches_bk(a, b, *mb.ecarts_types(m["competition"]))
+            pb = ajuster_au_marche(modele_basket("Match"), m["dom"], m["ext"], m["competition"], m["neutre"],
+                                   cotes_bk(s_))["p"]
             equipe = {"1": m["dom"], "2": m["ext"]}.get(s_["selection"])
             alt = [(lib_bk(mk, c, m["dom"], m["ext"]), v) for mk, d_ in pb.items()
                    if mk not in ("Écart final", "Total pair ou impair") for c, v in d_.items()

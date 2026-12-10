@@ -5,6 +5,7 @@ import streamlit as st
 
 from kateni.affichage import barre_chances
 from kateni.basket import MI_TEMPS, PERIODES, fr, libelle, marches
+from kateni.basket_marche import ajuster_au_marche, cotes_du_match
 from kateni.ui import fr as fr2
 from kateni.ui import basket_a_venir, basket_joues, jour_choisi, modele_basket
 
@@ -31,10 +32,15 @@ def neutre_de(r) -> bool:
     return bool(v) if v is not None and not pd.isna(v) else False
 
 
-def tous_les_marches(modeles: dict, dom: str, ext: str, ligue: str, neutre: bool = False) -> dict:
+def tous_les_marches(modeles: dict, dom: str, ext: str, ligue: str, neutre: bool = False,
+                     match: dict | None = None) -> dict:
+    """Tous les paris ; match = paris du match entier déjà calculés avec les cotes du marché (ajuster_au_marche)."""
     out = {}
     for periode, mod in modeles.items():
         if mod is None or (periode == "1er quart-temps" and ligue in MI_TEMPS):
+            continue
+        if periode == "Match" and match is not None:
+            out.update(match)
             continue
         a, b = mod.points(dom, ext, ligue, neutre)
         out.update(marches(a, b, *mod.ecarts_types(ligue), periode))
@@ -79,9 +85,13 @@ def _proches(p: dict, prefixe: str, centre: float, n: int = 3) -> list[float]:
     return sorted(sorted(lignes, key=lambda x: abs(x - centre))[:n])
 
 
-def detail(r: dict, modeles: dict, p: dict, a: float, b: float) -> None:
+def detail(r: dict, modeles: dict, p: dict, a: float, b: float, rm: dict | None = None) -> None:
     """« Pourquoi ce pronostic ? » et les paris principaux en lignes Betclic (plus de x,5), comme au foot."""
     dom, ext, ligue = r["HomeTeam"], r["AwayTeam"], r["ligue"]
+    if rm and rm["source"] != "modèle" and rm["pm"] is not None:
+        st.markdown(f"**Modèle Kateni seul** : {dom} {rm['pk']:.0%} · {ext} {1 - rm['pk']:.0%} — **marché** (cotes "
+                    f"relevées, marge retirée) : {dom} {rm['pm']:.0%} · {ext} {1 - rm['pm']:.0%} — écart "
+                    f"{round(abs(rm['pk'] - rm['pm']) * 100)} point{'s' if round(abs(rm['pk'] - rm['pm']) * 100) > 1 else ''}.")
     mm = modeles["Match"]
     v = p["Vainqueur"]
     fav, q, autre = (dom, v["1"], ext) if v["1"] >= v["2"] else (ext, v["2"], dom)
@@ -153,14 +163,21 @@ def carte(r: dict, modeles: dict) -> None:
         if not (mm.connait(dom) and mm.connait(ext)):
             st.caption("Une des deux équipes est trop peu connue (moins de 5 matchs) : pas de pronostic.")
             return
-        a, b = mm.points(dom, ext, ligue, neutre_de(r))
-        p = tous_les_marches(modeles, dom, ext, ligue, neutre_de(r))
+        # Cotes du marché relevées par le robot : le pronostic les suit selon la part mesurée (scripts/mesure_basket_marche.py)
+        rm = ajuster_au_marche(mm, dom, ext, ligue, neutre_de(r), cotes_du_match(ligue, r["DateUtc"], dom, ext))
+        a, b = rm["a"], rm["b"]
+        p = tous_les_marches(modeles, dom, ext, ligue, neutre_de(r), match=rm["p"])
         v = p["Vainqueur"]
         fav, q = (dom, v["1"]) if v["1"] >= v["2"] else (ext, v["2"])
         couleur = "green" if q >= 0.7 else "blue" if q >= 0.55 else "orange"
         st.markdown(f":{couleur}-badge[{fav} gagne {q:.0%}] · score attendu **{round(a)} – {round(b)}** · "
                     f"total {fr(a + b)} points · écart {fr(abs(a - b))}")
         st.html(barre_chances(dom, ext, (v["1"], 0.0, v["2"])))
+        if rm["source"] != "modèle":
+            st.badge("Cotes du marché" if rm["source"] == "marché" else "Modèle + cotes du marché",
+                     icon=":material/insights:", color="green",
+                     help="Pronostic tiré des cotes du marché relevées par le robot (DraftKings), marge retirée : mesuré "
+                          "plus fiable que le modèle seul pour cette ligue. Le modèle Kateni reste affiché dans le détail.")
         if not joue:
             st.caption(f":material/sell: **Bon pari seulement si Betclic paie plus de** : {dom} {fr2(1 / v['1'])} · "
                        f"{ext} {fr2(1 / v['2'])}",
@@ -176,7 +193,7 @@ def carte(r: dict, modeles: dict) -> None:
             st.caption(f"Total réel {total} points (attendu {fr(a + b)}) · écart réel {abs(int(r['HPTS'] - r['APTS']))} "
                        f"(attendu {fr(abs(a - b))}). Pronostic calculé avec les seuls matchs d'avant ce jour.")
         with st.expander("Détail du pronostic"):
-            detail(r, modeles, p, a, b)
+            detail(r, modeles, p, a, b, rm)
         with st.expander("Toutes les prédictions"):
             lignes = [{"Prédiction": libelle(mk, s, dom, ext), "Chance": c, "Cote juste": 1 / c if c > 0.005 else None}
                       for mk, d in p.items() for s, c in d.items() if mk != "Total pair ou impair"]

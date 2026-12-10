@@ -610,3 +610,42 @@ def test_basket_marche_mesure():
     assert n["matchs"] > 150 and set(n["log_loss"]) >= {"modèle", "marché", "10 %", "25 %", "50 %"}
     assert 0.0 <= n["part_modele"] <= 0.5 and n["fin_reglage"] < n["debut_verification"]
     assert "desaccords" in n and "cote_2_20" in n
+
+
+def _modele_ncaa_synthetique():
+    from kateni.basket import ajuster
+    resultats, _ = _basket_synthetique()
+    return ajuster(resultats)
+
+
+def test_basket_pronostic_tire_du_marche():
+    """t2 : avec cotes, la chance du vainqueur et les lignes viennent du marché (part du modèle de la ligue) ;
+    sans cotes, rien ne change ; cotes incomplètes : handicap seul, ou modèle seul ; Mon coupon = mêmes chiffres."""
+    from kateni.basket import chance_selection, marches
+    from kateni.basket_marche import ajuster_au_marche
+    m = _modele_ncaa_synthetique()
+    cotes = {"cote_dom": 1.87, "cote_ext": 1.952, "handicap_dom": -1.5, "total": 152.5}
+    r = ajuster_au_marche(m, "E6", "E5", "NCAA", False, cotes, part=0.0)
+    juste = (1 / 1.87) / (1 / 1.87 + 1 / 1.952)
+    assert r["source"] == "marché" and r["p"]["Vainqueur"]["1"] == pytest.approx(juste, abs=0.01)
+    assert r["pk"] != pytest.approx(r["p"]["Vainqueur"]["1"], abs=1e-6)        # le modèle seul reste disponible
+    assert 0.45 <= r["p"]["Match : total 152.5"]["Plus"] <= 0.55                # lignes centrées sur le marché
+    # Mon coupon : mêmes chances
+    s = {"dom": "E6", "ext": "E5", "competition": "NCAA", "marche": "Basket Vainqueur", "selection": "1"}
+    assert chance_selection(m, s, False, cotes=cotes, part=0.0) == pytest.approx(r["p"]["Vainqueur"]["1"])
+    st = {**s, "marche": "Basket Total", "selection": "Plus", "ligne": 152.5}
+    assert chance_selection(m, st, False, cotes=cotes, part=0.0) == pytest.approx(r["p"]["Match : total 152.5"]["Plus"])
+    # Sans cotes : identique au modèle d'aujourd'hui
+    a, b = m.points("E6", "E5", "NCAA")
+    avant = marches(a, b, *m.ecarts_types("NCAA"))
+    sans = ajuster_au_marche(m, "E6", "E5", "NCAA", False, None)
+    assert sans["source"] == "modèle" and sans["p"]["Vainqueur"] == pytest.approx(avant["Vainqueur"])
+    assert chance_selection(m, s, False) == pytest.approx(avant["Vainqueur"]["1"])
+    # Cotes incomplètes
+    h = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"handicap_dom": -4.5, "total": 150.5}, part=0.0)
+    assert h["source"] == "marché" and h["p"]["Vainqueur"]["1"] > 0.5
+    # Total sans handicap (recette t2 : East Carolina – Richmond) : le total reste centré sur la ligne du marché
+    t = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"cote_dom": 2.2, "cote_ext": 1.704, "total": 148.5}, part=0.0)
+    assert t["a"] + t["b"] == pytest.approx(148.5) and t["a"] < t["b"]   # écart tiré des cotes : l'extérieur favori
+    rien = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"cote_dom": None, "handicap_dom": None}, part=0.0)
+    assert rien["source"] == "modèle" and rien["p"]["Vainqueur"] == pytest.approx(avant["Vainqueur"])
