@@ -106,6 +106,10 @@ def ajuster_au_marche(mod, dom: str, ext: str, ligue: str | None, neutre: bool, 
     cotes = cotes or {}
     pm = proba_marche(cotes.get("cote_dom"), cotes.get("cote_ext"), cotes.get("handicap_dom"), sd_e)
     pts = points_marche(cotes.get("handicap_dom"), cotes.get("total"))
+    if pts is None and pm is not None and points_marche(0, cotes.get("total")) is not None:
+        # Total sans handicap : écart tiré des cotes « vainqueur » (loi normale de l'écart), total du marché
+        e = float(norm.ppf(min(max(pm, 1e-4), 1 - 1e-4)) * sd_e)
+        pts = points_marche(-e, cotes.get("total"))
     w = part_modele(ligue) if part is None else float(part)
     if pm is None and pts is None or w >= 1.0:
         return {"p": marches(a, b, sd_e, sd_t), "a": a, "b": b, "sd_e": sd_e, "sd_t": sd_t, "pk": pk, "pm": pm,

@@ -644,5 +644,8 @@ def test_basket_pronostic_tire_du_marche():
     # Cotes incomplètes
     h = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"handicap_dom": -4.5, "total": 150.5}, part=0.0)
     assert h["source"] == "marché" and h["p"]["Vainqueur"]["1"] > 0.5
+    # Total sans handicap (recette t2 : East Carolina – Richmond) : le total reste centré sur la ligne du marché
+    t = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"cote_dom": 2.2, "cote_ext": 1.704, "total": 148.5}, part=0.0)
+    assert t["a"] + t["b"] == pytest.approx(148.5) and t["a"] < t["b"]   # écart tiré des cotes : l'extérieur favori
     rien = ajuster_au_marche(m, "E6", "E5", "NCAA", False, {"cote_dom": None, "handicap_dom": None}, part=0.0)
     assert rien["source"] == "modèle" and rien["p"]["Vainqueur"] == pytest.approx(avant["Vainqueur"])

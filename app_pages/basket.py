@@ -91,7 +91,7 @@ def detail(r: dict, modeles: dict, p: dict, a: float, b: float, rm: dict | None 
     if rm and rm["source"] != "modèle" and rm["pm"] is not None:
         st.markdown(f"**Modèle Kateni seul** : {dom} {rm['pk']:.0%} · {ext} {1 - rm['pk']:.0%} — **marché** (cotes "
                     f"relevées, marge retirée) : {dom} {rm['pm']:.0%} · {ext} {1 - rm['pm']:.0%} — écart "
-                    f"{abs(rm['pk'] - rm['pm']) * 100:.0f} points.")
+                    f"{round(abs(rm['pk'] - rm['pm']) * 100)} point{'s' if round(abs(rm['pk'] - rm['pm']) * 100) > 1 else ''}.")
     mm = modeles["Match"]
     v = p["Vainqueur"]
     fav, q, autre = (dom, v["1"], ext) if v["1"] >= v["2"] else (ext, v["2"], dom)
