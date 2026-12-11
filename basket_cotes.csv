@@ -841,10 +841,23 @@ NBA,2026-12-11 03:00:00Z,Los Angeles Lakers,Utah Jazz,2026-12-10 21:03:13Z,Draft
 NBA,2026-12-11 03:00:00Z,Sacramento Kings,Minnesota Timberwolves,2026-12-10 21:03:13Z,Draft Kings,10.5,216.5,4.43,1.227
 NCAA,2026-12-11 03:00:00Z,California Golden Bears,SE Louisiana Lions,2026-12-10 21:03:30Z,Draft Kings,-19.5,143.5,1.034,16.4
 NBA,2026-12-11 03:30:00Z,LA Clippers,Houston Rockets,2026-12-10 21:03:13Z,Draft Kings,9.5,220.5,4.19,1.247
-NBA,2026-12-12 01:00:00Z,Boston Celtics,San Antonio Spurs,2026-12-10 21:03:14Z,Draft Kings,1.5,211.5,2.1,1.769
-NCAA,2026-12-12 01:00:00Z,Purdue Boilermakers,Tennessee Volunteers,2026-12-10 21:03:30Z,Draft Kings,1.5,135.5,2.1,1.758
-NCAA,2026-12-12 20:30:00Z,Alabama Crimson Tide,St. John's Red Storm,2026-12-10 21:03:30Z,Draft Kings,4.5,172.5,2.77,1.463
-NCAA,2026-12-12 21:00:00Z,Kentucky Wildcats,Louisville Cardinals,2026-12-10 21:03:30Z,Draft Kings,1.5,154.5,2.07,1.775
-NCAA,2026-12-12 22:30:00Z,Texas Longhorns,Miami Hurricanes,2026-12-10 21:03:30Z,Draft Kings,-1.5,153.5,1.794,2.04
-NCAA,2026-12-13 01:00:00Z,UConn Huskies,Kansas Jayhawks,2026-12-10 21:03:30Z,Draft Kings,1.5,149.5,1.99,1.833
-NCAA,2026-12-13 03:00:00Z,Creighton Bluejays,Gonzaga Bulldogs,2026-12-10 21:03:30Z,Draft Kings,1.5,159.5,2.19,1.699
+NCAA,2026-12-11 17:00:00Z,UTSA Roadrunners,Denver Pioneers,2026-12-11 07:15:22Z,DraftKings,-1.5,145.5,1.781,2.06
+NCAA,2026-12-12 00:00:00Z,Northern Kentucky Norse,South Carolina State Bulldogs,2026-12-11 07:15:22Z,DraftKings,-9.5,147.5,1.261,4.03
+NCAA,2026-12-12 00:00:00Z,NC State Wolfpack,UNC Greensboro Spartans,2026-12-11 07:15:22Z,DraftKings,-24.5,150.5,1.016,26.0
+NCAA,2026-12-12 00:00:00Z,Columbia Lions,Army Black Knights,2026-12-11 07:15:22Z,DraftKings,-9.5,137.5,,
+NCAA,2026-12-12 00:00:00Z,Western Illinois Leathernecks,Tennessee State Tigers,2026-12-11 07:15:22Z,DraftKings,12.5,145.5,6.73,1.128
+NCAA,2026-12-12 00:30:00Z,Drake Bulldogs,North Carolina Central Eagles,2026-12-11 07:15:22Z,DraftKings,-17.5,138.5,,
+NBA,2026-12-12 01:00:00Z,Boston Celtics,San Antonio Spurs,2026-12-11 07:15:06Z,DraftKings,1.5,211.5,2.1,1.769
+NCAA,2026-12-12 01:00:00Z,Purdue Boilermakers,Tennessee Volunteers,2026-12-11 07:15:22Z,DraftKings,2.5,136.5,2.15,1.719
+NCAA,2026-12-12 01:00:00Z,Colorado State Rams,Wyoming Cowboys,2026-12-11 07:15:22Z,DraftKings,-1.5,149.5,1.877,1.952
+NCAA,2026-12-12 01:00:00Z,Memphis Tigers,Grand Canyon Lopes,2026-12-11 07:15:22Z,DraftKings,-1.5,160.5,1.758,2.09
+NCAA,2026-12-12 01:30:00Z,Kansas State Wildcats,Wichita State Shockers,2026-12-11 07:15:22Z,DraftKings,7.5,155.5,3.54,1.316
+NCAA,2026-12-12 02:30:00Z,Oregon State Beavers,Lamar Cardinals,2026-12-11 07:15:22Z,DraftKings,-12.5,165.5,,
+NCAA,2026-12-12 02:30:00Z,San Diego Toreros,Prairie View A&M Panthers,2026-12-11 07:15:22Z,DraftKings,-18.5,137.5,,
+NCAA,2026-12-12 03:00:00Z,UC Irvine Anteaters,Northern Iowa Panthers,2026-12-11 07:15:22Z,DraftKings,-11.5,145.5,1.145,6.15
+NCAA,2026-12-12 03:00:00Z,San Diego State Aztecs,Montana State Bobcats,2026-12-11 07:15:22Z,DraftKings,-14.5,146.5,1.078,9.5
+NCAA,2026-12-12 20:30:00Z,Alabama Crimson Tide,St. John's Red Storm,2026-12-11 07:15:22Z,DraftKings,4.5,172.5,2.77,1.463
+NCAA,2026-12-12 21:00:00Z,Kentucky Wildcats,Louisville Cardinals,2026-12-11 07:15:22Z,DraftKings,1.5,154.5,2.07,1.775
+NCAA,2026-12-12 22:30:00Z,Texas Longhorns,Miami Hurricanes,2026-12-11 07:15:22Z,DraftKings,-1.5,153.5,1.752,2.1
+NCAA,2026-12-13 01:00:00Z,UConn Huskies,Kansas Jayhawks,2026-12-11 07:15:22Z,DraftKings,1.5,149.5,1.962,1.855
+NCAA,2026-12-13 03:00:00Z,Creighton Bluejays,Gonzaga Bulldogs,2026-12-11 07:15:22Z,DraftKings,1.5,159.5,2.02,1.813

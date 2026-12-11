@@ -20692,3 +20692,38 @@ NBL,2026-12-10 08:30:00Z,Illawarra Hawks,Tasmania JackJumpers,27.0,16.0,31.0,18.
 EuroLeague,2026-12-10 17:45:00Z,Fenerbahce Tarfin Istanbul,Anadolu Efes Istanbul,21.0,20.0,25.0,20.0,0,16.0,22.0,18.0,23.0,0,86,79,
 EuroLeague,2026-12-10 18:00:00Z,Zalgiris Kaunas,Kosner Baskonia Vitoria-Gasteiz,29.0,21.0,16.0,27.0,0,23.0,28.0,35.0,21.0,0,93,107,
 EuroLeague,2026-12-10 18:45:00Z,Hapoel IBI Tel Aviv,LDLC ASVEL Villeurbanne,34.0,30.0,26.0,20.0,0,17.0,18.0,22.0,24.0,0,110,81,
+EuroLeague,2026-12-10 19:30:00Z,Armani Olimpia Milan,FC Bayern Munich,20.0,30.0,20.0,11.0,0,18.0,20.0,15.0,13.0,0,81,66,
+EuroLeague,2026-12-10 19:30:00Z,Valencia Basket,Crvena Zvezda Meridianbet Belgrade,29.0,18.0,26.0,31.0,0,26.0,31.0,28.0,32.0,0,104,117,
+EuroLeague,2026-12-10 19:45:00Z,Paris Basketball,Real Madrid,18.0,20.0,19.0,23.0,0,19.0,20.0,19.0,17.0,0,80,75,
+NCAA,2026-12-10 21:00:00Z,Portland Pilots,Lamar Cardinals,48.0,,40.0,,0,38.0,,41.0,,0,88,79,False
+NCAA,2026-12-10 23:00:00Z,VMI Keydets,Bluefield Ramblin' Rams,36.0,,53.0,,0,23.0,,23.0,,0,89,46,False
+NBA,2026-12-11 00:00:00Z,Charlotte Hornets,New York Knicks,34.0,28.0,24.0,17.0,0,29.0,22.0,27.0,36.0,0,103,114,False
+NBA,2026-12-11 00:00:00Z,Orlando Magic,Chicago Bulls,24.0,29.0,22.0,26.0,0,27.0,27.0,28.0,24.0,0,101,106,False
+NBA,2026-12-11 00:00:00Z,Philadelphia 76ers,Detroit Pistons,24.0,19.0,28.0,22.0,0,31.0,34.0,27.0,18.0,0,93,110,False
+NBA,2026-12-11 00:00:00Z,Washington Wizards,Indiana Pacers,22.0,32.0,24.0,28.0,0,28.0,26.0,26.0,25.0,0,106,105,False
+NCAA,2026-12-11 00:00:00Z,Bellarmine Knights,Spalding Pelicans,40.0,,40.0,,0,20.0,,24.0,,0,80,44,False
+NCAA,2026-12-11 00:00:00Z,Coppin State Eagles,Mount St. Mary's Mountaineers,28.0,,35.0,,0,29.0,,31.0,,0,63,60,False
+NCAA,2026-12-11 00:00:00Z,Delaware Blue Hens,William & Mary Tribe,47.0,,37.0,,0,38.0,,31.0,,0,84,69,False
+NCAA,2026-12-11 00:00:00Z,Fordham Rams,Bryant Bulldogs,41.0,,36.0,,0,25.0,,35.0,,0,77,60,False
+NCAA,2026-12-11 00:00:00Z,Illinois State Redbirds,Long Beach State Beach,45.0,,33.0,,0,33.0,,21.0,,0,78,54,False
+NCAA,2026-12-11 00:00:00Z,Iowa Hawkeyes,Iowa State Cyclones,23.0,,38.0,,0,32.0,,41.0,,0,61,73,False
+NCAA,2026-12-11 00:00:00Z,Merrimack Warriors,Vermont Catamounts,35.0,,39.0,,0,44.0,,40.0,,0,74,84,False
+NCAA,2026-12-11 00:00:00Z,Virginia Tech Hokies,Maryland Eastern Shore Hawks,46.0,,37.0,,0,27.0,,24.0,,0,83,51,False
+NBA,2026-12-11 00:30:00Z,Brooklyn Nets,New Orleans Pelicans,25.0,28.0,25.0,30.0,13,29.0,24.0,26.0,29.0,8,121,116,False
+NBA,2026-12-11 00:30:00Z,Miami Heat,Cleveland Cavaliers,39.0,30.0,36.0,34.0,0,15.0,27.0,26.0,21.0,0,139,89,False
+NCAA,2026-12-11 00:30:00Z,McNeese Cowboys,Southern Miss Golden Eagles,43.0,,40.0,,0,32.0,,36.0,,0,83,68,False
+NBA,2026-12-11 01:00:00Z,Dallas Mavericks,Portland Trail Blazers,41.0,28.0,32.0,28.0,0,39.0,16.0,22.0,18.0,0,129,95,False
+NBA,2026-12-11 01:00:00Z,Milwaukee Bucks,Toronto Raptors,24.0,29.0,37.0,29.0,0,31.0,28.0,40.0,31.0,0,119,130,False
+NCAA,2026-12-11 01:00:00Z,Austin Peay Governors,Air Force Falcons,38.0,,38.0,,0,27.0,,41.0,,0,76,68,False
+NCAA,2026-12-11 01:00:00Z,Howard Bison,Loyola Chicago Ramblers,26.0,,35.0,,0,41.0,,30.0,,0,61,71,False
+NCAA,2026-12-11 01:00:00Z,Northern Arizona Lumberjacks,Nelson American Indian Warriors,40.0,,42.0,,0,44.0,,24.0,,0,82,68,False
+NCAA,2026-12-11 01:00:00Z,Rice Owls,Nicholls Colonels,47.0,,41.0,,0,35.0,,24.0,,0,88,59,False
+NCAA,2026-12-11 01:00:00Z,St. Thomas Tommies,UNC Asheville Bulldogs,40.0,,42.0,,0,36.0,,39.0,,0,82,75,False
+NBA,2026-12-11 02:00:00Z,Phoenix Suns,Oklahoma City Thunder,29.0,28.0,21.0,26.0,0,33.0,26.0,31.0,33.0,0,104,123,False
+NCAA,2026-12-11 02:00:00Z,Idaho State Bengals,Cal State Fullerton Titans,24.0,,27.0,,0,31.0,,50.0,,0,51,81,False
+NCAA,2026-12-11 02:00:00Z,Utah Tech Trailblazers,Justice Lions,61.0,,49.0,,0,37.0,,42.0,,0,110,79,False
+NBA,2026-12-11 03:00:00Z,Golden State Warriors,Denver Nuggets,35.0,26.0,38.0,43.0,0,26.0,29.0,31.0,31.0,0,142,117,False
+NBA,2026-12-11 03:00:00Z,Los Angeles Lakers,Utah Jazz,39.0,23.0,39.0,18.0,0,35.0,29.0,23.0,33.0,0,119,120,False
+NBA,2026-12-11 03:00:00Z,Sacramento Kings,Minnesota Timberwolves,24.0,26.0,23.0,36.0,0,22.0,30.0,29.0,25.0,0,109,106,False
+NCAA,2026-12-11 03:00:00Z,California Golden Bears,SE Louisiana Lions,34.0,,43.0,,0,26.0,,36.0,,0,77,62,False
+NBA,2026-12-11 03:30:00Z,LA Clippers,Houston Rockets,28.0,27.0,27.0,31.0,0,40.0,30.0,23.0,34.0,0,113,127,False
