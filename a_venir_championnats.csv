@@ -1,17 +1,186 @@
 competition,Date,Heure_UK,HomeTeam,AwayTeam,B365H,B365D,B365A,B365>2.5,B365<2.5
-CHAMP,2026-12-08,19:45,Blackburn,Norwich,3.3,3.5,2.05,1.67,2.2
-CHAMP,2026-12-08,19:45,Millwall,Sheffield United,2.5,3.25,2.8,1.91,1.91
-CHAMP,2026-12-08,19:45,QPR,Wolves,3.3,3.3,2.15,1.8,2.0
-CHAMP,2026-12-08,19:45,Swansea,Bolton,1.57,4.2,5.0,1.67,2.2
-CHAMP,2026-12-08,19:45,West Brom,Cardiff,1.62,4.1,5.0,1.5,2.63
-CHAMP,2026-12-08,19:45,Wrexham,Charlton,1.73,3.6,4.75,2.0,1.8
-CHAMP,2026-12-08,20:00,Birmingham,Watford,1.44,4.5,6.5,1.67,2.2
-CHAMP,2026-12-08,20:00,West Ham,Middlesbrough,2.2,3.4,3.1,1.73,2.1
-CHAMP,2026-12-09,19:45,Derby,Bristol City,2.5,3.25,2.75,1.91,1.91
-CHAMP,2026-12-09,19:45,Lincoln,Stoke,3.1,3.25,2.3,2.1,1.73
-CHAMP,2026-12-09,19:45,Preston,Portsmouth,3.0,3.25,2.38,2.1,1.73
-CHAMP,2026-12-09,20:00,Southampton,Burnley,1.65,4.2,4.75,1.53,2.5
-LIGA2,2026-12-09,20:00,Andorra,Mallorca,2.35,3.3,2.87,2.05,1.75
-LIGA2,2026-12-09,20:00,Castellon,Eibar,1.53,4.2,5.25,1.67,2.15
-LIGA2,2026-12-09,20:00,Granada,Tenerife,1.9,3.3,4.1,2.25,1.62
-MEX,2026-12-11,02:00,Cruz Azul,Guadalajara Chivas,2.15,3.4,3.2,,
+BEL,2026-12-11,19:45,Genk,Oud-Heverlee Leuven,1.6,4.1,5.0,1.62,2.25
+BEL,2026-12-12,15:00,Kortrijk,Lommel SK,2.15,3.5,3.1,1.62,2.25
+BEL,2026-12-12,17:15,RAAL La Louviere,Antwerp,2.25,3.4,3.0,1.9,1.9
+BEL,2026-12-12,19:45,Beveren,Cercle Brugge,2.25,3.5,2.9,1.7,2.1
+BEL,2026-12-12,19:45,Waregem,Standard,2.55,3.5,2.55,1.7,2.1
+BEL,2026-12-13,12:30,Anderlecht,Charleroi,1.8,3.8,4.0,1.7,2.1
+BEL,2026-12-13,15:00,Club Brugge,Westerlo,1.18,7.0,10.0,1.22,4.2
+BEL,2026-12-13,17:30,Mechelen,St. Gilloise,7.0,4.75,1.4,1.6,2.3
+BEL,2026-12-13,18:15,Gent,St Truiden,2.2,3.5,3.0,1.7,2.1
+BL,2026-12-11,19:30,Hamburg,Schalke 04,2.2,3.5,3.2,1.73,2.1
+BL,2026-12-12,14:30,Dortmund,Augsburg,1.53,4.75,5.25,1.4,3.0
+BL,2026-12-12,14:30,FC Koln,RB Leipzig,3.75,4.1,1.85,1.4,3.0
+BL,2026-12-12,14:30,Paderborn,Elversberg,2.3,3.7,2.88,1.5,2.63
+BL,2026-12-12,14:30,Stuttgart,Union Berlin,1.4,5.25,7.0,1.36,3.2
+BL,2026-12-12,17:30,M'gladbach,Ein Frankfurt,3.0,4.0,2.15,1.4,3.0
+BL,2026-12-13,14:30,Mainz,Freiburg,2.35,3.5,2.9,1.73,2.1
+BL,2026-12-13,16:30,Hoffenheim,Bayern Munich,4.0,4.1,1.75,1.3,3.5
+BL,2026-12-13,18:30,Werder Bremen,Leverkusen,3.8,4.2,1.8,1.36,3.2
+BL2,2026-12-11,17:30,Bielefeld,Kaiserslautern,1.91,3.5,3.8,1.85,1.95
+BL2,2026-12-11,17:30,Magdeburg,Nurnberg,1.75,4.0,4.1,1.44,2.7
+BL2,2026-12-12,12:00,Braunschweig,Karlsruhe,1.95,3.8,3.4,1.6,2.3
+BL2,2026-12-12,12:00,Hertha,Darmstadt,1.33,5.0,8.5,1.4,2.88
+BL2,2026-12-12,12:00,Holstein Kiel,Hannover,2.5,3.6,2.6,1.7,2.1
+BL2,2026-12-12,19:30,Dresden,Cottbus,1.8,3.9,3.9,1.44,2.7
+BL2,2026-12-13,12:30,Bochum,Heidenheim,2.15,3.8,2.9,1.5,2.5
+BL2,2026-12-13,12:30,Greuther Furth,Wolfsburg,3.4,4.0,1.9,1.5,2.5
+BL2,2026-12-13,12:30,Osnabruck,St Pauli,3.4,3.5,2.05,1.8,2.0
+PL,2026-12-12,15:00,Fulham,Brentford,3.1,3.5,2.25,1.73,2.1
+PL,2026-12-12,15:00,Ipswich,Newcastle,3.75,3.6,1.95,1.73,2.1
+PL,2026-12-12,15:00,Liverpool,Leeds,1.85,3.7,4.1,1.73,2.1
+PL,2026-12-12,17:30,Man City,Chelsea,1.62,4.5,4.75,1.44,2.75
+PL,2026-12-13,14:00,Arsenal,Bournemouth,1.57,3.9,6.0,1.8,2.0
+PL,2026-12-13,14:00,Brighton,Everton,1.7,3.8,5.0,1.73,2.1
+PL,2026-12-13,14:00,Sunderland,Nott'm Forest,3.8,3.1,2.15,2.38,1.57
+PL,2026-12-13,16:30,Coventry,Aston Villa,3.75,3.6,1.95,1.62,2.3
+PL,2026-12-13,19:00,Crystal Palace,Man United,3.1,3.8,2.15,1.53,2.5
+PL,2026-12-14,20:00,Hull,Tottenham,4.75,3.7,1.73,1.91,1.91
+CHAMP,2026-12-11,20:00,Bolton,Wrexham,2.8,3.1,2.6,2.2,1.67
+CHAMP,2026-12-12,12:30,Preston,Middlesbrough,6.5,4.75,1.44,1.53,2.5
+CHAMP,2026-12-12,12:30,QPR,Watford,1.53,4.0,6.0,1.67,2.2
+CHAMP,2026-12-12,12:30,Stoke,West Brom,2.8,3.1,2.55,2.2,1.67
+CHAMP,2026-12-12,15:00,Blackburn,Derby,2.25,3.3,3.1,2.0,1.8
+CHAMP,2026-12-12,15:00,Cardiff,Southampton,2.88,3.8,2.2,1.4,3.0
+CHAMP,2026-12-12,15:00,Charlton,Swansea,3.2,3.4,2.2,1.91,1.91
+CHAMP,2026-12-12,15:00,Portsmouth,Birmingham,2.9,3.25,2.4,2.1,1.73
+CHAMP,2026-12-12,15:00,Sheffield United,Burnley,1.83,3.75,4.0,1.8,2.0
+CHAMP,2026-12-12,15:00,West Ham,Bristol City,1.44,4.5,7.0,1.57,2.38
+CHAMP,2026-12-12,15:00,Wolves,Millwall,1.45,4.33,7.0,1.67,2.2
+CHAMP,2026-12-13,14:00,Lincoln,Norwich,3.4,3.7,2.0,1.8,2.0
+L1,2026-12-11,19:45,Auxerre,Toulouse,4.2,3.6,1.85,1.73,2.1
+L1,2026-12-12,16:15,Paris SG,Paris FC,1.42,4.75,7.0,1.44,2.75
+L1,2026-12-12,19:45,Angers,Strasbourg,3.9,3.7,1.91,1.67,2.2
+L1,2026-12-12,19:45,Brest,Troyes,1.75,3.75,4.5,1.8,2.0
+L1,2026-12-12,19:45,Le Havre,Le Mans,2.8,3.4,2.55,1.91,1.91
+L1,2026-12-12,19:45,Nice,Lens,2.3,3.75,2.88,1.62,2.3
+L1,2026-12-13,14:00,Lorient,Lille,3.0,3.1,2.5,2.3,1.62
+L1,2026-12-13,16:15,Rennes,Monaco,2.35,3.5,2.9,1.62,2.3
+L1,2026-12-13,19:45,Lyon,Marseille,2.15,3.75,3.1,1.73,2.1
+L2,2026-12-11,19:00,Boulogne,Rodez,2.05,3.0,3.3,1.95,1.85
+L2,2026-12-11,19:00,Guingamp,Dijon,2.2,3.2,2.88,1.7,2.1
+L2,2026-12-11,19:00,Laval,Dunkerque,2.15,3.3,2.9,1.85,1.95
+L2,2026-12-11,19:00,Nancy,Clermont,1.44,3.6,7.0,2.05,1.75
+L2,2026-12-11,19:00,Nantes,Annecy,1.53,3.6,5.5,1.75,2.05
+L2,2026-12-12,13:00,Pau FC,St Etienne,4.1,3.25,1.75,1.85,1.95
+L2,2026-12-12,13:00,Red Star,Grenoble,1.57,3.5,5.0,1.9,1.9
+L2,2026-12-12,19:00,Metz,Reims,2.45,3.25,2.5,1.7,2.1
+L2,2026-12-14,19:45,Sochaux,Montpellier,3.5,3.1,1.91,2.0,1.8
+GRE,2026-12-12,15:00,Kalamata,Panetolikos,1.86,3.3,4.2,1.95,1.85
+GRE,2026-12-12,15:30,Iraklis,Aris,3.5,3.3,2.05,2.15,1.67
+GRE,2026-12-12,16:30,Levadeiakos,Asteras Tripolis,2.2,3.1,3.4,2.6,1.48
+GRE,2026-12-13,15:00,Atromitos,Olympiakos,8.5,4.33,1.37,1.85,1.95
+GRE,2026-12-13,17:00,AEK,Volos NFC,1.1,8.5,17.0,1.4,2.88
+GRE,2026-12-13,17:30,PAOK,Panathinaikos,2.87,3.4,2.3,1.8,2.0
+GRE,2026-12-14,17:00,Kifisia,OFI Crete,2.2,3.25,3.2,2.0,1.8
+SA,2026-12-11,19:45,Udinese,Frosinone,3.0,3.75,2.2,1.62,2.3
+SA,2026-12-12,14:00,Cagliari,Venezia,2.7,3.1,2.8,2.1,1.73
+SA,2026-12-12,17:00,Lecce,Sassuolo,2.6,3.4,2.7,1.8,2.0
+SA,2026-12-12,19:45,Como,Bologna,1.57,3.9,6.0,1.8,2.0
+SA,2026-12-13,11:30,Lazio,Roma,3.6,3.6,2.0,1.62,2.3
+SA,2026-12-13,14:00,Inter,Torino,1.25,6.25,11.0,1.4,3.0
+SA,2026-12-13,17:00,Parma,Fiorentina,5.75,4.1,1.57,1.73,2.1
+SA,2026-12-13,19:45,Napoli,Milan,2.25,3.4,3.2,1.8,2.0
+SA,2026-12-14,17:30,Atalanta,Genoa,1.75,3.9,4.5,1.67,2.2
+SA,2026-12-14,19:45,Juventus,Monza,1.42,4.5,8.0,1.73,2.1
+NED,2026-12-12,15:30,Utrecht,For Sittard,1.7,3.9,4.75,1.57,2.35
+NED,2026-12-12,17:45,Heerenveen,Go Ahead Eagles,1.7,4.1,4.5,1.4,2.88
+NED,2026-12-12,20:00,Zwolle,Excelsior,2.5,3.4,2.88,1.7,2.1
+NED,2026-12-13,11:15,PSV Eindhoven,Telstar,1.13,9.0,19.0,1.2,4.33
+NED,2026-12-13,13:30,Groningen,Feyenoord,3.5,3.9,1.95,1.4,2.88
+NED,2026-12-13,13:30,Willem II,Den Haag,2.75,3.5,2.5,1.67,2.15
+NED,2026-12-13,15:45,AZ Alkmaar,Nijmegen,1.62,4.5,4.75,1.36,3.1
+NED,2026-12-13,19:00,Ajax,Cambuur,1.38,5.25,7.0,1.29,3.6
+POR,2026-12-11,20:15,Academico Viseu,Arouca,2.7,3.25,2.45,1.9,1.9
+POR,2026-12-12,15:30,Estoril,Santa Clara,2.75,3.25,2.45,2.08,1.73
+POR,2026-12-12,18:00,Maritimo,Rio Ave,2.0,3.3,3.6,2.0,1.8
+POR,2026-12-12,20:30,Gil Vicente,Sp Lisbon,4.75,3.7,1.66,1.8,2.0
+POR,2026-12-13,15:30,Casa Pia,Nacional,2.15,3.3,3.25,2.2,1.65
+POR,2026-12-13,15:30,Moreirense,Famalicao,3.5,3.0,2.2,2.25,1.62
+POR,2026-12-13,18:00,Guimaraes,Alverca,1.9,3.4,3.9,1.95,1.85
+POR,2026-12-13,20:30,Porto,Estrela,1.14,6.5,17.0,1.5,2.5
+POR,2026-12-14,20:15,Benfica,Sp Braga,1.42,4.33,7.0,1.57,2.35
+SCO,2026-12-12,15:00,Dundee United,St Mirren,1.62,4.33,4.75,1.44,2.75
+SCO,2026-12-12,15:00,Falkirk,Aberdeen,2.38,3.4,2.88,1.8,2.0
+SCO,2026-12-12,15:00,Kilmarnock,Dundee,1.91,3.75,3.6,1.67,2.2
+SCO,2026-12-13,15:00,Hearts,Motherwell,1.53,4.33,5.5,1.53,2.5
+LIGA,2026-12-11,20:00,Elche,Sevilla,4.0,3.5,1.91,1.91,1.91
+LIGA,2026-12-12,13:00,Levante,Alaves,2.63,3.4,2.63,1.91,1.91
+LIGA,2026-12-12,15:15,Villarreal,Vallecano,1.65,4.0,5.0,1.57,2.38
+LIGA,2026-12-12,17:30,Malaga,Barcelona,17.0,10.0,1.11,1.22,4.33
+LIGA,2026-12-12,20:00,Betis,Santander,1.42,5.25,6.25,1.29,3.75
+LIGA,2026-12-13,13:00,Ath Madrid,Valencia,1.3,5.25,10.0,1.67,2.2
+LIGA,2026-12-13,15:15,La Coruna,Ath Bilbao,3.4,3.4,2.15,1.91,1.91
+LIGA,2026-12-13,17:30,Sociedad,Getafe,1.55,4.2,6.0,1.8,2.0
+LIGA,2026-12-13,20:00,Real Madrid,Osasuna,1.13,9.5,17.0,1.3,3.5
+LIGA,2026-12-14,20:00,Espanol,Celta,2.6,3.2,2.8,2.1,1.73
+LIGA2,2026-12-11,19:30,Almeria,Albacete,1.86,3.5,3.9,1.7,2.1
+LIGA2,2026-12-12,13:00,Leganes,Ceuta,1.79,3.5,4.2,1.8,2.0
+LIGA2,2026-12-12,15:15,Cadiz,Sabadell,2.8,2.87,2.65,2.25,1.62
+LIGA2,2026-12-12,17:30,Oviedo,Sociedad B,1.86,3.4,4.1,1.85,1.95
+LIGA2,2026-12-12,20:00,Las Palmas,Celta B,1.57,3.8,5.5,1.62,2.25
+LIGA2,2026-12-13,13:00,Eibar,Sp Gijon,1.9,3.3,4.1,2.0,1.8
+LIGA2,2026-12-13,15:15,Granada,Girona,2.8,3.1,2.45,2.08,1.73
+LIGA2,2026-12-13,17:30,Cordoba,Castellon,2.5,3.6,2.4,1.5,2.5
+LIGA2,2026-12-13,17:30,Mallorca,Burgos,1.69,3.5,5.0,2.25,1.62
+LIGA2,2026-12-13,20:00,Valladolid,Tenerife,1.81,3.3,4.5,2.05,1.75
+LIGA2,2026-12-14,19:30,Eldense,Andorra,2.33,3.2,3.0,1.95,1.85
+TUR,2026-12-11,17:00,Corum,Amedspor,2.35,3.3,2.65,1.8,2.0
+TUR,2026-12-12,10:30,Erzurumspor,Kasimpasa,2.33,3.2,2.8,2.05,1.75
+TUR,2026-12-12,13:00,Alanyaspor,Samsunspor,2.25,3.3,2.8,1.85,1.95
+TUR,2026-12-12,16:00,Eyupspor,Galatasaray,17.0,8.0,1.1,1.33,3.4
+TUR,2026-12-13,10:30,Kocaelispor,Genclerbirligi,1.69,3.6,4.33,1.9,1.9
+TUR,2026-12-13,13:00,Goztep,Konyaspor,1.81,3.5,3.9,1.95,1.85
+TUR,2026-12-13,13:00,Rizespor,Buyuksehyr,2.1,3.7,2.87,1.44,2.7
+TUR,2026-12-13,16:00,Fenerbahce,Trabzonspor,1.69,4.0,4.0,1.44,2.7
+TUR,2026-12-14,17:00,Gaziantep,Besiktas,6.0,4.33,1.45,1.5,2.5
+ARG,2026-12-12,22:00,Rosario Central,River Plate,4.33,3.25,1.9,,
+AUT,2026-12-11,18:30,A. Lustenau,Hartberg,3.7,3.7,1.86,,
+AUT,2026-12-12,16:00,Tirol,Altach,2.45,3.4,2.65,,
+AUT,2026-12-12,18:30,SK Rapid,Ried,1.26,5.5,9.5,,
+AUT,2026-12-13,13:30,Grazer AK,Sturm Graz,4.75,3.9,1.62,,
+AUT,2026-12-13,13:30,Salzburg,Wolfsberger AC,1.19,6.5,11.0,,
+AUT,2026-12-13,16:00,LASK,Austria Vienna,1.42,4.5,6.0,,
+JPN,2026-12-12,05:00,Cerezo Osaka,Machida,3.8,3.6,1.86,,
+JPN,2026-12-12,05:00,Shimizu S-Pulse,Vissel Kobe,3.5,3.4,2.0,,
+JPN,2026-12-12,07:00,Gamba Osaka,Verdy,1.76,3.6,4.33,,
+JPN,2026-12-13,04:00,Yokohama F. Marinos,V-Varen Nagasaki,1.69,3.7,4.75,,
+JPN,2026-12-13,05:00,Kyoto,Chiba,2.0,3.5,3.4,,
+JPN,2026-12-13,05:00,Okayama,Kashiwa Reysol,3.9,3.8,1.79,,
+JPN,2026-12-13,05:00,Sanfrecce Hiroshima,Kashima Antlers,2.0,3.7,3.3,,
+JPN,2026-12-13,06:00,Avispa Fukuoka,FC Tokyo,7.0,4.1,1.42,,
+JPN,2026-12-13,06:00,Nagoya Grampus,Mito,1.71,3.7,4.5,,
+JPN,2026-12-13,06:00,Urawa Reds,Kawasaki Frontale,2.33,3.7,2.65,,
+MEX,2026-12-14,02:07,Guadalajara Chivas,Cruz Azul,2.1,3.6,3.0,,
+NOR,2026-12-13,16:00,Bodo/Glimt,Sarpsborg 08,1.1,10.0,17.0,,
+NOR,2026-12-13,16:00,Brann,Aalesund,1.5,4.75,5.25,,
+NOR,2026-12-13,16:00,Fredrikstad,Molde,3.0,4.1,2.05,,
+NOR,2026-12-13,16:00,Lillestrom,Tromso,2.7,3.7,2.38,,
+NOR,2026-12-13,16:00,Rosenborg,KFUM Oslo,1.2,6.5,8.0,,
+NOR,2026-12-13,16:00,Sandefjord,Valerenga,1.62,4.33,4.5,,
+NOR,2026-12-13,16:00,Start,Kristiansund,3.9,4.1,1.8,,
+NOR,2026-12-13,16:00,Viking,HamKam,1.17,7.5,13.0,,
+POL,2026-12-11,17:00,Wisla Plock,Rakow,3.3,3.6,1.9,,
+POL,2026-12-11,19:30,Legia,Pogon Szczecin,1.85,3.3,3.9,,
+POL,2026-12-12,13:45,Wieczysta Krakow,Radomiak Radom,1.75,3.8,3.7,,
+POL,2026-12-12,16:30,Motor Lublin,Widzew Lodz,1.95,3.6,3.25,,
+POL,2026-12-12,19:15,Slask Wroclaw,Gornik Zabrze,4.5,3.7,1.67,,
+POL,2026-12-13,11:15,Korona Kielce,Jagiellonia,2.3,3.4,2.7,,
+POL,2026-12-13,13:45,Cracovia,Lech Poznan,3.25,3.5,2.0,,
+POL,2026-12-13,16:30,GKS Katowice,Wisla,2.35,3.5,2.63,,
+POL,2026-12-14,18:00,Piast Gliwice,Zaglebie,2.1,3.4,3.1,,
+ROU,2026-12-11,18:00,U. Cluj,CFR Cluj,1.5,4.33,4.33,,
+ROU,2026-12-12,12:30,Csikszereda M. Ciuc,Farul Constanta,3.6,3.5,1.9,,
+ROU,2026-12-12,15:00,Corvinul,FC Botosani,1.67,3.8,4.33,,
+ROU,2026-12-12,18:00,FCSB,Sepsi Sf. Gheorghe,1.3,4.75,9.0,,
+ROU,2026-12-13,15:45,FC Voluntari,Dinamo Bucuresti,5.0,3.7,1.62,,
+ROU,2026-12-13,18:30,FC Rapid Bucuresti,UTA Arad,1.7,3.6,4.5,,
+ROU,2026-12-14,17:30,Otelul,Petrolul,2.05,3.3,3.25,,
+SUI,2026-12-12,17:00,St. Gallen,Vaduz,1.46,4.75,5.25,,
+SUI,2026-12-12,17:00,Zurich,Grasshoppers,1.81,3.9,3.75,,
+SUI,2026-12-12,19:30,Young Boys,Lausanne,1.35,5.0,7.0,,
+SUI,2026-12-13,13:00,Luzern,Servette,1.9,3.8,3.4,,
+SUI,2026-12-13,15:30,Lugano,Thun,1.51,4.33,5.0,,
+SUI,2026-12-13,15:30,Sion,Basel,1.57,4.2,4.75,,
+MLS,2026-12-12,23:30,New England Revolution,Charlotte,2.05,3.7,3.3,,
+MLS,2026-12-13,02:00,Vancouver Whitecaps,St. Louis City,1.53,4.33,5.25,,
