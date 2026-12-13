@@ -20778,7 +20778,7 @@ NCAA,2026-12-12 19:00:00Z,Ole Miss Rebels,UL Monroe Warhawks,38.0,,47.0,,0,23.0,
 NCAA,2026-12-12 19:00:00Z,Providence Friars,Butler Bulldogs,41.0,,56.0,,0,34.0,,33.0,,0,97,67,False
 NCAA,2026-12-12 19:00:00Z,Quinnipiac Bobcats,Hofstra Pride,31.0,,35.0,,0,22.0,,41.0,,0,66,63,False
 NCAA,2026-12-12 19:00:00Z,South Dakota Coyotes,North Florida Ospreys,40.0,,42.0,,0,47.0,,42.0,,0,82,89,False
-NCAA,2026-12-12 19:00:00Z,Stony Brook Seawolves,La Salle Explorers,42.0,,0.0,,0,18.0,,0.0,,0,77,51,False
+NCAA,2026-12-12 19:00:00Z,Stony Brook Seawolves,La Salle Explorers,42.0,,35.0,,0,18.0,,33.0,,0,77,51,False
 NCAA,2026-12-12 19:00:00Z,Temple Owls,St. Bonaventure Bonnies,31.0,,41.0,,0,44.0,,24.0,,0,72,68,True
 NCAA,2026-12-12 19:00:00Z,Tulane Green Wave,Rhode Island Rams,36.0,,43.0,,0,29.0,,36.0,,0,79,65,False
 NCAA,2026-12-12 19:00:00Z,UMass Lowell River Hawks,Stonehill Skyhawks,37.0,,29.0,,0,37.0,,35.0,,0,66,72,False
@@ -20860,3 +20860,11 @@ NCAA,2026-12-13 03:00:00Z,Cal State Northridge Matadors,North Dakota Fighting Ha
 NCAA,2026-12-13 03:00:00Z,Creighton Bluejays,Gonzaga Bulldogs,34.0,,39.0,,0,32.0,,37.0,,0,73,69,False
 NCAA,2026-12-13 03:00:00Z,Nevada Wolf Pack,Sam Houston Bearkats,37.0,,42.0,,0,34.0,,30.0,,0,79,64,False
 NCAA,2026-12-13 03:00:00Z,Utah State Aggies,Winthrop Eagles,68.0,,59.0,,0,33.0,,39.0,,0,127,72,False
+NBL,2026-12-13 04:00:00Z,Adelaide 36ers,Sydney Kings,16.0,16.0,12.0,18.0,0,18.0,24.0,25.0,16.0,0,62,83,False
+NCAA,2026-12-13 04:59:00Z,Hawai'i Rainbow Warriors,SE Louisiana Lions,37.0,,44.0,,0,20.0,,35.0,,0,81,55,False
+NCAA,2026-12-13 04:59:00Z,Murray State Racers,Santa Clara Broncos,47.0,,36.0,,0,35.0,,30.0,,0,83,65,True
+NCAA,2026-12-13 17:00:00Z,Florida Gulf Coast Eagles,Alcorn State Braves,36.0,,51.0,,0,28.0,,48.0,,0,87,76,False
+NCAA,2026-12-13 17:00:00Z,Virginia Cavaliers,Western Carolina Catamounts,43.0,,49.0,,0,23.0,,31.0,,0,92,54,False
+NCAA,2026-12-13 18:00:00Z,App State Mountaineers,East Carolina Pirates,48.0,,41.0,,0,36.0,,26.0,,0,89,62,False
+NCAA,2026-12-13 18:00:00Z,Virginia Tech Hokies,Radford Highlanders,34.0,,52.0,,0,21.0,,27.0,,0,86,48,False
+NCAA,2026-12-13 18:00:00Z,West Florida Argonauts,Navy Midshipmen,45.0,,28.0,,0,40.0,,36.0,,0,73,76,False
