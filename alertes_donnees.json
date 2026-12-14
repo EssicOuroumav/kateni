@@ -1,6 +1,15 @@
 {
- "verifie_le": "13/12/2026",
+ "verifie_le": "14/12/2026",
  "en_saison": 39,
  "treve": false,
- "alertes": []
+ "alertes": [
+  {
+   "championnat": "BRA",
+   "dernier": "03/12/2026",
+   "jours": 11,
+   "seuil": 10,
+   "jours_de_match_l_an_dernier": 2,
+   "en_retard": true
+  }
+ ]
 }
