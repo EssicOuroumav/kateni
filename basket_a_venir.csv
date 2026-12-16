@@ -1,23 +1,6 @@
 ligue,DateUtc,HomeTeam,AwayTeam,H1,H2,H3,H4,HOT,A1,A2,A3,A4,AOT,HPTS,APTS,Neutre
-EuroCup,2026-12-16 16:30:00Z,Turk Telekom Ankara,Umana Reyer Venice,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 17:00:00Z,U-BT Cluj-Napoca,Siauliai Basketball,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-16 17:00:00Z,Besiktas Fuzul Istanbul,Armani Olimpia Milan,0,0,0,0,0,0,0,0,0,0,0,0,
-NCAA,2026-12-16 17:00:00Z,Arkansas-Pine Bluff Golden Lions,Ecclesia Royals,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-16 17:00:00Z,Jacksonville State Gamecocks,Reinhardt Eagles,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-16 17:00:00Z,Rice Owls,College of Biblical Studies Ambassadors,,,,,0,,,,,0,0,0,False
-EuroCup,2026-12-16 17:30:00Z,Cedevita Olimpija Ljubljana,Riga Zelli,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 18:00:00Z,PAOK Thessaloniki,Lietkabelis Panevezys,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 18:00:00Z,NINERS Chemnitz,Dolomiti Energia Trento,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 18:00:00Z,Buducnost VOLI Podgorica,Tofas Bursa,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 18:30:00Z,BOSNA BH Telecom Sarajevo,ratiopharm ulm,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 18:30:00Z,Cosea JL Bourg-en-Bresse,Neptunas Klaipeda,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 19:00:00Z,Hapoel Midtown Jerusalem,Recoletas Salud San Pablo Burgos,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-16 19:15:00Z,Panathinaikos AKTOR Athens,Crvena Zvezda Meridianbet Belgrade,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroCup,2026-12-16 19:30:00Z,Maxima Roma,La Laguna Tenerife,0,0,0,0,0,0,0,0,0,0,0,0,
-EuroLeague,2026-12-16 19:30:00Z,Kosner Baskonia Vitoria-Gasteiz,FC Barcelona,0,0,0,0,0,0,0,0,0,0,0,0,
 NCAA,2026-12-16 23:00:00Z,Columbia Lions,Norfolk State Spartans,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-16 23:00:00Z,UMass Lowell River Hawks,Fisher Eagles,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-16 23:00:00Z,West Florida Argonauts,Alabama State Hornets,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-16 23:00:00Z,Georgia Bulldogs,West Georgia Wolves,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-16 23:30:00Z,Rutgers Scarlet Knights,Saint Peter's Peacocks,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-16 23:30:00Z,Furman Paladins,Tennessee Wesleyan Bulldogs,,,,,0,,,,,0,0,0,False
@@ -35,6 +18,7 @@ NCAA,2026-12-17 00:00:00Z,West Virginia Mountaineers,Northern Arizona Lumberjack
 NCAA,2026-12-17 00:00:00Z,Toledo Rockets,Oakland Golden Grizzlies,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-17 00:00:00Z,Hampton Pirates,Mid Atlantic Christian Mustangs,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-17 00:00:00Z,The Citadel Bulldogs,Toccoa Falls Eagles,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-17 00:00:00Z,West Florida Argonauts,Alabama State Hornets,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-17 00:00:00Z,Wright State Raiders,Stetson Hatters,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-17 00:00:00Z,Queens University Royals,UNC Asheville Bulldogs,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-17 00:00:00Z,UCF Knights,Florida International Panthers,,,,,0,,,,,0,0,0,False
@@ -628,7 +612,6 @@ NCAA,2026-12-29 20:00:00Z,Ohio Bobcats,Bryant & Stratton (OH) Bobcats,,,,,0,,,,,
 NCAA,2026-12-29 20:30:00Z,Central Michigan Chippewas,Michigan Dearborn Wolves,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-29 21:00:00Z,Houston Cougars,Texas A&M-Corpus Christi Islanders,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-29 21:00:00Z,South Carolina Gamecocks,South Carolina State Bulldogs,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-29 21:00:00Z,Baylor Bears,Mississippi Valley State Delta Devils,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-29 22:00:00Z,Texas Southern Tigers,Texas A&M-San Antonio Jaguars,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-29 22:00:00Z,Cincinnati Bearcats,Bethune-Cookman Wildcats,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-29 23:00:00Z,Florida Gators,Long Island University Sharks,,,,,0,,,,,0,0,0,False
@@ -660,6 +643,7 @@ NCAA,2026-12-30 00:00:00Z,Vermont Catamounts,Western New England Golden Bears,,,
 NCAA,2026-12-30 00:00:00Z,Le Moyne Dolphins,SUNY ESF Mighty Oaks,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-30 00:00:00Z,Massachusetts Minutemen,Akron Zips,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-30 00:00:00Z,Ball State Cardinals,East West Phantoms,,,,,0,,,,,0,0,0,False
+NCAA,2026-12-30 00:00:00Z,Baylor Bears,Mississippi Valley State Delta Devils,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-30 00:00:00Z,Georgia Bulldogs,North Florida Ospreys,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-30 00:30:00Z,Stephen F. Austin Lumberjacks,Northwestern State Demons,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-30 00:30:00Z,San José State Spartans,Lincoln (CA) Oaklanders,,,,,0,,,,,0,0,0,False
