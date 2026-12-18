@@ -71,21 +71,47 @@ EL,2027-01-28,21:00,Torreense,Olympiacos
 EL,2027-01-28,21:00,Benfica,AZ
 EL,2027-01-28,21:00,Sunderland,Levski Sofia
 EL,2027-01-28,21:00,TSG Hoffenheim,Ferencváros
-ECL,2026-12-17,21:00,Ajax,Getafe
-ECL,2026-12-17,21:00,Monaco,Lincoln Red Imps
-ECL,2026-12-17,21:00,Atalanta,Mjällby AIF
-ECL,2026-12-17,21:00,Lugano,Sint-Truiden
-ECL,2026-12-17,21:00,Midtjylland,Hajduk Split
-ECL,2026-12-17,21:00,Nordsjælland,KuPS
-ECL,2026-12-17,21:00,Twente,Kairat
-ECL,2026-12-17,21:00,Borac Banja Luka,Riga
-ECL,2026-12-17,21:00,Red Star Belgrade,Trabzonspor
-ECL,2026-12-17,21:00,Jablonec,Iberia 1999
-ECL,2026-12-17,21:00,Kauno Žalgiris,SC Freiburg
-ECL,2026-12-17,21:00,Inter Club d'Escaldes,AGF
-ECL,2026-12-17,21:00,Gent,Brann
-ECL,2026-12-17,21:00,Pafos,Heart of Midlothian
-ECL,2026-12-17,21:00,Panathinaikos,Brighton & Hove Albion
-ECL,2026-12-17,21:00,CSKA Sofia,Thun
-ECL,2026-12-17,21:00,Braga,Egnatia
-ECL,2026-12-17,21:00,Universitatea Craiova,Copenhagen
+ECL,2027-02-18,,Egnatia,Red Star Belgrade
+ECL,2027-02-25,,Red Star Belgrade or Gent,Egnatia or CSKA Sofia
+ECL,2027-02-18,,Midtjylland,Panathinaikos
+ECL,2027-02-25,,Panathinaikos or Braga,Midtjylland or Jablonec
+ECL,2027-02-18,,Getafe,Nordsjælland
+ECL,2027-02-25,,Nordsjælland or Copenhagen,Getafe or Heart of Midlothian
+ECL,2027-02-18,,Ajax,Universitatea Craiova
+ECL,2027-02-25,,Universitatea Craiova or Brann,Ajax or AGF
+ECL,2027-02-18,,CSKA Sofia,Gent
+ECL,2027-02-25,,Gent or Red Star Belgrade,CSKA Sofia or Egnatia
+ECL,2027-02-18,,Jablonec,Braga
+ECL,2027-02-25,,Braga or Panathinaikos,Jablonec or Midtjylland
+ECL,2027-02-18,,Heart of Midlothian,Copenhagen
+ECL,2027-02-25,,Copenhagen or Nordsjælland,Heart of Midlothian or Getafe
+ECL,2027-02-18,,AGF,Brann
+ECL,2027-02-25,,Brann or Universitatea Craiova,AGF or Ajax
+ECL,2027-03-11,,Winner PO1,Sint-Truiden
+ECL,2027-03-18,,Sint-Truiden or Brighton & Hove Albion,Winner PO1
+ECL,2027-03-11,,Winner PO2,Atalanta
+ECL,2027-03-18,,Atalanta or Lugano,Winner PO2
+ECL,2027-03-11,,Winner PO3,Trabzonspor
+ECL,2027-03-18,,Trabzonspor or Twente,Winner PO3
+ECL,2027-03-11,,Winner PO4,Monaco
+ECL,2027-03-18,,Monaco or SC Freiburg,Winner PO4
+ECL,2027-03-11,,Winner PO5,Brighton & Hove Albion
+ECL,2027-03-18,,Brighton & Hove Albion or Sint-Truiden,Winner PO5
+ECL,2027-03-11,,Winner PO6,Lugano
+ECL,2027-03-18,,Lugano or Atalanta,Winner PO6
+ECL,2027-03-11,,Winner PO7,Twente
+ECL,2027-03-18,,Twente or Trabzonspor,Winner PO7
+ECL,2027-03-11,,Winner PO8,SC Freiburg
+ECL,2027-03-18,,SC Freiburg or Monaco,Winner PO8
+ECL,2027-04-08,,Winner R16–1,Winner R16–2
+ECL,2027-04-15,,Winner R16–2,Winner R16–1
+ECL,2027-04-08,,Winner R16–3,Winner R16–4
+ECL,2027-04-15,,Winner R16–4,Winner R16–3
+ECL,2027-04-08,,Winner R16–5,Winner R16–6
+ECL,2027-04-15,,Winner R16–6,Winner R16–5
+ECL,2027-04-08,,Winner R16–7,Winner R16–8
+ECL,2027-04-15,,Winner R16–8,Winner R16–7
+ECL,2027-04-29,21:00,Winner QF1,Winner QF2
+ECL,2027-05-06,21:00,Winner QF2,Winner QF1
+ECL,2027-04-29,21:00,Winner QF3,Winner QF4
+ECL,2027-05-06,21:00,Winner QF4,Winner QF3
