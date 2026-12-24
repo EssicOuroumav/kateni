@@ -21486,5 +21486,38 @@ EuroLeague,2026-12-23 16:00:00Z,Dubai Basketball,Panathinaikos AKTOR Athens,19.0
 EuroCup,2026-12-23 16:30:00Z,Siauliai Basketball,Turk Telekom Ankara,19.0,17.0,23.0,28.0,0,14.0,24.0,24.0,22.0,0,87,84,
 EuroCup,2026-12-23 17:00:00Z,Riga Zelli,Hapoel Midtown Jerusalem,16.0,20.0,11.0,11.0,0,18.0,18.0,21.0,18.0,0,58,75,
 EuroCup,2026-12-23 17:00:00Z,Tofas Bursa,Napoli Basketball,27.0,22.0,15.0,28.0,0,25.0,24.0,26.0,12.0,0,92,87,
+EuroCup,2026-12-23 18:00:00Z,ratiopharm ulm,PAOK Thessaloniki,22.0,25.0,18.0,12.0,0,19.0,20.0,20.0,22.0,0,77,81,
 EuroLeague,2026-12-23 18:00:00Z,Zalgiris Kaunas,Valencia Basket,23.0,26.0,17.0,23.0,0,25.0,32.0,19.0,20.0,0,89,96,
 NCAA,2026-12-23 18:00:00Z,Wagner Seahawks,NJIT Highlanders,40.0,,31.0,,0,28.0,,41.0,,0,71,69,False
+EuroCup,2026-12-23 19:00:00Z,Le Mans Sarthe Basket,Cedevita Olimpija Ljubljana,24.0,15.0,24.0,20.0,0,11.0,21.0,10.0,18.0,0,83,60,
+EuroCup,2026-12-23 19:00:00Z,Umana Reyer Venice,Maxima Roma,19.0,27.0,19.0,21.0,0,20.0,20.0,20.0,19.0,0,86,79,
+EuroLeague,2026-12-23 19:00:00Z,Crvena Zvezda Meridianbet Belgrade,Kosner Baskonia Vitoria-Gasteiz,26.0,23.0,23.0,10.0,0,24.0,16.0,18.0,15.0,0,82,73,
+NCAA,2026-12-23 19:00:00Z,Robert Morris Colonials,Ohio Bobcats,29.0,,45.0,,0,37.0,,55.0,,0,74,92,False
+EuroLeague,2026-12-23 19:05:00Z,Maccabi Rapyd Tel Aviv,Anadolu Efes Istanbul,28.0,26.0,24.0,25.0,0,27.0,20.0,25.0,22.0,0,103,94,
+EuroCup,2026-12-23 19:30:00Z,London Lions,U-BT Cluj-Napoca,18.0,19.0,20.0,24.0,0,18.0,19.0,21.0,21.0,0,81,79,
+EuroLeague,2026-12-23 19:30:00Z,Armani Olimpia Milan,Paris Basketball,23.0,24.0,27.0,29.0,0,27.0,18.0,16.0,33.0,0,103,94,
+EuroCup,2026-12-23 20:00:00Z,La Laguna Tenerife,Skyliners Frankfurt,28.0,21.0,19.0,21.0,0,17.0,20.0,18.0,21.0,0,89,76,
+NCAA,2026-12-23 20:00:00Z,UConn Huskies,Georgetown Hoyas,41.0,,46.0,,0,20.0,,43.0,,0,87,63,False
+NCAA,2026-12-23 20:30:00Z,Boise State Broncos,New Mexico Lobos,23.0,,38.0,,0,33.0,,40.0,,0,61,73,True
+NCAA,2026-12-23 23:00:00Z,Butler Bulldogs,Marquette Golden Eagles,32.0,,45.0,,0,38.0,,42.0,,0,77,80,False
+NCAA,2026-12-23 23:00:00Z,Oregon State Beavers,Santa Clara Broncos,46.0,,39.0,,0,37.0,,63.0,,0,85,100,True
+NBA,2026-12-24 00:00:00Z,Atlanta Hawks,Detroit Pistons,39.0,41.0,28.0,21.0,0,36.0,29.0,19.0,18.0,0,129,102,False
+NBA,2026-12-24 00:00:00Z,Orlando Magic,Charlotte Hornets,30.0,25.0,30.0,29.0,0,31.0,29.0,39.0,30.0,0,114,129,False
+NBA,2026-12-24 00:00:00Z,Washington Wizards,Cleveland Cavaliers,25.0,36.0,28.0,23.0,0,40.0,29.0,27.0,29.0,0,112,125,False
+NCAA,2026-12-24 00:00:00Z,Dayton Flyers,SE Louisiana Lions,35.0,,36.0,,0,28.0,,26.0,,0,71,54,False
+NCAA,2026-12-24 00:00:00Z,Marshall Thundering Herd,WVU Tech Golden Bears,54.0,,51.0,,0,29.0,,31.0,,0,105,60,False
+NBA,2026-12-24 00:30:00Z,Boston Celtics,Portland Trail Blazers,29.0,11.0,28.0,22.0,17,31.0,20.0,15.0,24.0,14,107,104,False
+NBA,2026-12-24 00:30:00Z,Brooklyn Nets,San Antonio Spurs,21.0,15.0,26.0,28.0,0,9.0,35.0,24.0,26.0,0,90,94,False
+NBA,2026-12-24 00:30:00Z,Miami Heat,Chicago Bulls,24.0,31.0,28.0,27.0,0,26.0,38.0,35.0,44.0,0,110,143,False
+NBA,2026-12-24 00:30:00Z,New York Knicks,Utah Jazz,23.0,36.0,31.0,24.0,0,30.0,35.0,38.0,24.0,0,114,127,False
+NBA,2026-12-24 00:30:00Z,Philadelphia 76ers,Houston Rockets,20.0,27.0,20.0,30.0,0,27.0,38.0,32.0,27.0,0,97,124,False
+NBA,2026-12-24 01:00:00Z,Memphis Grizzlies,Toronto Raptors,41.0,34.0,33.0,33.0,0,28.0,24.0,24.0,28.0,0,141,104,False
+NBA,2026-12-24 01:00:00Z,Milwaukee Bucks,Minnesota Timberwolves,31.0,16.0,24.0,25.0,0,28.0,23.0,35.0,18.0,0,96,104,False
+NBA,2026-12-24 01:00:00Z,New Orleans Pelicans,Oklahoma City Thunder,28.0,25.0,27.0,18.0,0,30.0,30.0,23.0,25.0,0,98,108,False
+NCAA,2026-12-24 01:00:00Z,Arizona State Sun Devils,Idaho Vandals,26.0,,46.0,,0,28.0,,32.0,,0,72,60,False
+NCAA,2026-12-24 01:00:00Z,Seton Hall Pirates,St. John's Red Storm,32.0,,36.0,,0,47.0,,28.0,,0,68,75,False
+NBA,2026-12-24 02:00:00Z,Phoenix Suns,Indiana Pacers,35.0,14.0,18.0,15.0,0,20.0,32.0,38.0,21.0,0,82,111,False
+NBA,2026-12-24 03:00:00Z,Los Angeles Lakers,Denver Nuggets,37.0,21.0,24.0,28.0,0,41.0,30.0,36.0,25.0,0,110,132,False
+NBA,2026-12-24 03:00:00Z,Sacramento Kings,Dallas Mavericks,21.0,38.0,30.0,22.0,0,31.0,31.0,28.0,27.0,0,111,117,False
+NBA,2026-12-24 03:30:00Z,LA Clippers,Golden State Warriors,30.0,28.0,31.0,25.0,0,22.0,24.0,26.0,37.0,0,114,109,False
+NBL,2026-12-24 08:00:00Z,Adelaide 36ers,Perth Wildcats,20.0,31.0,24.0,28.0,0,15.0,23.0,29.0,29.0,0,103,96,False
