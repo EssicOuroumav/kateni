@@ -1,6 +1,5 @@
 competition,DateUtc,HomeTeam,AwayTeam,Neutre
 NED,2026-09-08 12:00:00Z,FC Utrecht,Go Ahead Eagles,
-AUS,2026-12-26 08:40:00Z,Western Sydney Wanderers FC,Newcastle Jets,
 CHAMP,2026-12-26 12:30:00Z,Bolton Wanderers,Burnley,
 CHAMP,2026-12-26 12:30:00Z,Sheffield United,Middlesbrough,
 PL,2026-12-26 12:30:00Z,Aston Villa,Leeds,
@@ -169,7 +168,10 @@ SA,2027-01-07 17:30:00Z,Sassuolo,Udinese,
 SA,2027-01-07 19:45:00Z,Napoli,Cagliari,
 PL,2027-01-07 20:00:00Z,Man Utd,Newcastle,
 AUS,2027-01-08 08:40:00Z,Central Coast Mariners FC,Western Sydney Wanderers FC,
+INT,2027-01-08 10:30:00Z,Bahrain,North Korea,False
 AUS,2027-01-08 10:45:00Z,Perth Glory FC,Macarthur FC,
+INT,2027-01-08 13:30:00Z,Kuwait,Oman,False
+INT,2027-01-08 16:30:00Z,Uzbekistan,Jordan,False
 NED,2027-01-08 19:00:00Z,FC Twente,Fortuna Sittard,
 BL,2027-01-08 19:30:00Z,Borussia Dortmund,1. FSV Mainz 05,
 LIGA,2027-01-08 20:00:00Z,Elche CF,Getafe CF,
@@ -341,6 +343,7 @@ SA,2027-01-18 19:45:00Z,Venezia,Frosinone,
 PL,2027-01-18 20:00:00Z,Brentford,Brighton,
 POR,2027-01-18 20:45:00Z,FC Arouca,Vitória SC,
 AUS,2027-01-19 08:00:00Z,Newcastle Jets,Melbourne City FC,
+AUS,2027-01-22 08:40:00Z,Western Sydney Wanderers FC,Melbourne City FC,
 TUR,2027-01-22 17:00:00Z,Trabzonspor,Kasimpasa,
 L2,2027-01-22 19:00:00Z,Grenoble Foot 38,Montpellier Hérault SC,
 L2,2027-01-22 19:00:00Z,Rodez Aveyron Football,FC Annecy,
