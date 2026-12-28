@@ -10480,14 +10480,9 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,Neutre,Tournoi
 2026-11-11,India,Maldives,1,0,H,True,SAFF Cup
 2026-11-11,Vietnam,Taiwan,2,0,H,False,VFF Cup
 2026-11-12,Albania,Finland,2,0,H,False,UEFA Nations League
-2026-11-12,Antigua and Barbuda,Trinidad and Tobago,2,3,A,False,gold-cup-play-in-prelims
 2026-11-12,Armenia,Cyprus,1,1,D,False,UEFA Nations League
-2026-11-12,Aruba,Martinique,0,0,D,False,gold-cup-play-in-prelims
-2026-11-12,Barbados,Guadeloupe,0,3,A,False,group-stage
 2026-11-12,Benin,Central African Republic,4,1,H,False,African Cup of Nations qualification
-2026-11-12,Bonaire,Cuba,1,7,A,False,group-stage
 2026-11-12,Cameroon,Namibia,2,0,H,False,African Cup of Nations qualification
-2026-11-12,Cayman Islands,Guyana,0,6,A,False,group-stage
 2026-11-12,Cuba,Bonaire,7,1,H,False,CONCACAF Nations League
 2026-11-12,Curaçao,Panama,0,0,D,False,CONCACAF Nations League
 2026-11-12,Czech Republic,Spain,0,2,A,False,UEFA Nations League
@@ -10517,7 +10512,6 @@ Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,Neutre,Tournoi
 2026-11-13,Cape Verde,Liberia,4,2,H,False,African Cup of Nations qualification
 2026-11-13,Colombia,Chile,1,0,H,False,Friendly
 2026-11-13,Comoros,Congo,0,0,D,False,African Cup of Nations qualification
-2026-11-13,Curaçao,Panama,0,0,D,False,quarterfinals
 2026-11-13,Ecuador,Costa Rica,2,0,H,False,Friendly
 2026-11-13,Egypt,Malawi,5,0,H,False,African Cup of Nations qualification
 2026-11-13,Gabon,Lesotho,2,0,H,False,African Cup of Nations qualification

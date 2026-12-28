@@ -1484,18 +1484,22 @@ NBA,2026-12-28 01:00:00Z,Denver Nuggets,Indiana Pacers,2026-12-27 19:01:37Z,Draf
 NBA,2026-12-28 01:30:00Z,Golden State Warriors,Minnesota Timberwolves,2026-12-27 19:01:37Z,DraftKings,1.5,230.5,1.971,1.87
 NBA,2026-12-28 02:00:00Z,LA Clippers,Philadelphia 76ers,2026-12-27 19:01:37Z,DraftKings,9.5,220.5,4.11,1.254
 NBA,2026-12-28 02:00:00Z,Los Angeles Lakers,Memphis Grizzlies,2026-12-27 19:01:37Z,DraftKings,-2.5,220.5,1.763,2.11
-NCAA,2026-12-28 22:00:00Z,Old Dominion Monarchs,Charleston Southern Buccaneers,2026-12-27 19:02:11Z,DraftKings,-13.5,144.5,,
-NCAA,2026-12-29 00:00:00Z,Ole Miss Rebels,Jackson State Tigers,2026-12-27 19:02:11Z,DraftKings,-34.5,142.5,,
-NCAA,2026-12-29 00:00:00Z,Kentucky Wildcats,Gardner-Webb Runnin' Bulldogs,2026-12-27 19:02:11Z,DraftKings,-30.5,147.5,,
-NCAA,2026-12-29 00:30:00Z,Texas Tech Red Raiders,Mississippi Valley State Delta Devils,2026-12-27 19:02:11Z,DraftKings,-36.5,135.5,,
-NCAA,2026-12-29 00:30:00Z,Central Arkansas Bears,Stetson Hatters,2026-12-27 19:02:11Z,DraftKings,-13.5,156.5,1.114,7.3
-NCAA,2026-12-29 00:30:00Z,Mississippi State Bulldogs,Campbell Fighting Camels,2026-12-27 19:02:11Z,DraftKings,-16.5,153.5,,
-NCAA,2026-12-29 01:00:00Z,LSU Tigers,Washington State Cougars,2026-12-27 19:02:11Z,DraftKings,-20.5,152.5,1.029,18.4
-NCAA,2026-12-29 01:00:00Z,Tarleton State Texans,West Florida Argonauts,2026-12-27 19:02:11Z,DraftKings,-7.5,143.5,,
-NCAA,2026-12-29 01:00:00Z,Oklahoma Sooners,UL Monroe Warhawks,2026-12-27 19:02:11Z,DraftKings,-26.5,144.5,,
-NCAA,2026-12-29 02:00:00Z,Arizona Wildcats,Incarnate Word Cardinals,2026-12-27 19:02:11Z,DraftKings,-36.5,150.5,,
-NCAA,2026-12-29 03:00:00Z,Washington Huskies,Cornell Big Red,2026-12-27 19:02:11Z,DraftKings,-14.5,159.5,1.096,8.3
-NCAA,2026-12-29 17:00:00Z,Clemson Tigers,Virginia Cavaliers,2026-12-27 19:02:11Z,DraftKings,10.5,139.5,,
-NCAA,2026-12-29 23:00:00Z,Florida State Seminoles,Syracuse Orange,2026-12-27 19:02:11Z,DraftKings,1.5,158.5,1.99,1.84
-NCAA,2026-12-30 01:00:00Z,Miami Hurricanes,NC State Wolfpack,2026-12-27 19:02:11Z,DraftKings,-10.5,155.5,1.194,4.98
-NCAA,2026-12-30 03:00:00Z,UCLA Bruins,San Diego State Aztecs,2026-12-27 19:02:11Z,DraftKings,-9.5,149.5,1.233,4.37
+NCAA,2026-12-28 22:00:00Z,Old Dominion Monarchs,Charleston Southern Buccaneers,2026-12-28 14:29:31Z,DraftKings,-12.5,144.5,1.118,7.1
+NCAA,2026-12-29 00:00:00Z,Ole Miss Rebels,Jackson State Tigers,2026-12-28 14:29:31Z,DraftKings,-34.5,142.5,,72.0
+NCAA,2026-12-29 00:00:00Z,Kentucky Wildcats,Gardner-Webb Runnin' Bulldogs,2026-12-28 14:29:31Z,DraftKings,-29.5,146.5,,54.0
+NBA,2026-12-29 00:30:00Z,Toronto Raptors,New Orleans Pelicans,2026-12-28 14:29:13Z,DraftKings,-4.5,223.5,1.543,2.55
+NCAA,2026-12-29 00:30:00Z,Texas Tech Red Raiders,Mississippi Valley State Delta Devils,2026-12-28 14:29:31Z,DraftKings,-38.5,132.5,,
+NCAA,2026-12-29 00:30:00Z,Central Arkansas Bears,Stetson Hatters,2026-12-28 14:29:31Z,DraftKings,-14.5,157.5,1.089,8.7
+NCAA,2026-12-29 00:30:00Z,Mississippi State Bulldogs,Campbell Fighting Camels,2026-12-28 14:29:31Z,DraftKings,-18.5,153.5,1.04,15.0
+NBA,2026-12-29 01:00:00Z,Boston Celtics,Cleveland Cavaliers,2026-12-28 14:29:13Z,DraftKings,-10.5,221.5,1.247,4.19
+NCAA,2026-12-29 01:00:00Z,LSU Tigers,Washington State Cougars,2026-12-28 14:29:31Z,DraftKings,-19.5,152.5,1.029,18.4
+NCAA,2026-12-29 01:00:00Z,Tarleton State Texans,West Florida Argonauts,2026-12-28 14:29:31Z,DraftKings,-9.5,142.5,1.265,3.99
+NCAA,2026-12-29 01:00:00Z,Oklahoma Sooners,UL Monroe Warhawks,2026-12-28 14:29:31Z,DraftKings,-27.5,143.5,1.01,44.0
+NBA,2026-12-29 02:00:00Z,Phoenix Suns,Golden State Warriors,2026-12-28 14:29:13Z,DraftKings,-9.5,219.5,1.269,3.96
+NCAA,2026-12-29 02:00:00Z,Arizona Wildcats,Incarnate Word Cardinals,2026-12-28 14:29:31Z,DraftKings,-36.5,151.5,,
+NCAA,2026-12-29 03:00:00Z,Washington Huskies,Cornell Big Red,2026-12-28 14:29:31Z,DraftKings,-14.5,159.5,1.082,9.3
+NBA,2026-12-29 03:30:00Z,Denver Nuggets,Minnesota Timberwolves,2026-12-28 14:29:13Z,DraftKings,-5.5,231.5,1.463,2.8
+NCAA,2026-12-29 17:00:00Z,Clemson Tigers,Virginia Cavaliers,2026-12-28 14:29:31Z,DraftKings,10.5,139.5,5.85,1.154
+NCAA,2026-12-29 23:00:00Z,Florida State Seminoles,Syracuse Orange,2026-12-28 14:29:31Z,DraftKings,1.5,158.5,1.99,1.833
+NCAA,2026-12-30 01:00:00Z,Miami Hurricanes,NC State Wolfpack,2026-12-28 14:29:31Z,DraftKings,-10.5,155.5,1.179,5.28
+NCAA,2026-12-30 03:00:00Z,UCLA Bruins,San Diego State Aztecs,2026-12-28 14:29:31Z,DraftKings,-9.5,148.5,1.224,4.49

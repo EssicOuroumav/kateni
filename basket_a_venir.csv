@@ -1,20 +1,4 @@
 ligue,DateUtc,HomeTeam,AwayTeam,H1,H2,H3,H4,HOT,A1,A2,A3,A4,AOT,HPTS,APTS,Neutre
-NCAA,2026-12-27 19:00:00Z,Duquesne Dukes,Cleary University Cougars,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-27 20:00:00Z,Saint Louis Billikens,Missouri Baptist Spartans,,,,,0,,,,,0,0,0,False
-NBA,2026-12-27 20:30:00Z,Houston Rockets,Oklahoma City Thunder,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-27 20:30:00Z,Sam Houston Bearkats,Our Lady of the Lake Saints,,,,,0,,,,,0,0,0,False
-NCAA,2026-12-27 21:00:00Z,George Mason Patriots,McDaniel Green Terror,,,,,0,,,,,0,0,0,False
-NBA,2026-12-27 23:00:00Z,Cleveland Cavaliers,Washington Wizards,,,,,0,,,,,0,0,0,False
-NBA,2026-12-27 23:00:00Z,Miami Heat,Charlotte Hornets,,,,,0,,,,,0,0,0,False
-NBA,2026-12-27 23:00:00Z,New York Knicks,Brooklyn Nets,,,,,0,,,,,0,0,0,False
-NBA,2026-12-27 23:00:00Z,Orlando Magic,Milwaukee Bucks,,,,,0,,,,,0,0,0,False
-NBA,2026-12-27 23:00:00Z,Sacramento Kings,Utah Jazz,,,,,0,,,,,0,0,0,False
-NBA,2026-12-28 00:00:00Z,Detroit Pistons,Portland Trail Blazers,,,,,0,,,,,0,0,0,False
-NBA,2026-12-28 00:00:00Z,San Antonio Spurs,Atlanta Hawks,,,,,0,,,,,0,0,0,False
-NBA,2026-12-28 01:00:00Z,Denver Nuggets,Indiana Pacers,,,,,0,,,,,0,0,0,False
-NBA,2026-12-28 01:30:00Z,Golden State Warriors,Minnesota Timberwolves,,,,,0,,,,,0,0,0,False
-NBA,2026-12-28 02:00:00Z,LA Clippers,Philadelphia 76ers,,,,,0,,,,,0,0,0,False
-NBA,2026-12-28 02:00:00Z,Los Angeles Lakers,Memphis Grizzlies,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-28 17:00:00Z,Drexel Dragons,Cairn Highlanders,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-28 17:00:00Z,Fairleigh Dickinson Knights,Manhattanville Valiants,,,,,0,,,,,0,0,0,False
 NCAA,2026-12-28 18:00:00Z,Florida Atlantic Owls,St. Thomas (FL) Bobcats,,,,,0,,,,,0,0,0,False
@@ -932,6 +916,31 @@ NBA,2027-01-10 23:00:00Z,Memphis Grizzlies,Dallas Mavericks,,,,,0,,,,,0,0,0,Fals
 NCAA,2027-01-10 23:30:00Z,Oregon Ducks,Nebraska Cornhuskers,,,,,0,,,,,0,0,0,False
 NBA,2027-01-11 00:00:00Z,Phoenix Suns,Chicago Bulls,,,,,0,,,,,0,0,0,False
 NBA,2027-01-11 02:00:00Z,Sacramento Kings,Charlotte Hornets,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-11 05:00:00Z,Arkansas-Pine Bluff Golden Lions,Prairie View A&M Panthers,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-11 05:00:00Z,Mississippi Valley State Delta Devils,Texas Southern Tigers,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-11 05:00:00Z,Southern Jaguars,Bethune-Cookman Wildcats,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-11 21:00:00Z,Jackson State Tigers,Alabama A&M Bulldogs,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-11 23:00:00Z,Maryland Eastern Shore Hawks,Norfolk State Spartans,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-11 23:30:00Z,Loyola Maryland Greyhounds,American University Eagles,,,,,0,,,,,0,0,0,False
+NBA,2027-01-12 00:00:00Z,Indiana Pacers,Brooklyn Nets,,,,,0,,,,,0,0,0,False
+NBA,2027-01-12 00:00:00Z,Washington Wizards,Atlanta Hawks,,,,,0,,,,,0,0,0,False
+NBA,2027-01-12 00:00:00Z,New York Knicks,Denver Nuggets,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:00:00Z,North Carolina Central Eagles,Morgan State Bears,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:00:00Z,Alcorn State Braves,Alabama State Hornets,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:00:00Z,Delaware State Hornets,Howard Bison,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:00:00Z,South Carolina State Bulldogs,Coppin State Eagles,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:00:00Z,Incarnate Word Cardinals,Stephen F. Austin Lumberjacks,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:00:00Z,Mercer Bears,Samford Bulldogs,,,,,0,,,,,0,0,0,False
+NBA,2027-01-12 00:30:00Z,Boston Celtics,Houston Rockets,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:30:00Z,Grambling Tigers,Florida A&M Rattlers,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:30:00Z,UT Rio Grande Valley Vaqueros,Northwestern State Demons,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:30:00Z,Nicholls Colonels,McNeese Cowboys,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 00:30:00Z,LSU New Orleans Privateers,SE Louisiana Lions,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 01:00:00Z,Houston Christian Huskies,Lamar Cardinals,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 01:00:00Z,Texas A&M-Corpus Christi Islanders,East Texas A&M Lions,,,,,0,,,,,0,0,0,False
+NCAA,2027-01-12 01:30:00Z,Elon Phoenix,UNC Wilmington Seahawks,,,,,0,,,,,0,0,0,False
+NBA,2027-01-12 02:30:00Z,Minnesota Timberwolves,Cleveland Cavaliers,,,,,0,,,,,0,0,0,False
+NBA,2027-01-12 03:30:00Z,LA Clippers,Los Angeles Lakers,,,,,0,,,,,0,0,0,False
 EuroLeague,2027-01-12 16:00:00Z,Dubai Basketball,Fenerbahce Tarfin Istanbul,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroCup,2027-01-12 17:00:00Z,Tofas Bursa,Dolomiti Energia Trento,0,0,0,0,0,0,0,0,0,0,0,0,
 EuroCup,2027-01-12 17:00:00Z,Riga Zelli,Aris Thessaloniki,0,0,0,0,0,0,0,0,0,0,0,0,
