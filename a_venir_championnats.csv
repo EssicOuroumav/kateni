@@ -1,35 +1,85 @@
 competition,Date,Heure_UK,HomeTeam,AwayTeam,B365H,B365D,B365A,B365>2.5,B365<2.5
-PL,2026-12-29,19:30,Hull,Leeds,4.75,3.6,1.8,2.1,1.73
-PL,2026-12-29,19:30,Tottenham,Brighton,3.2,3.4,2.25,1.8,2.0
-PL,2026-12-29,20:15,Everton,Man City,5.0,4.33,1.57,1.57,2.38
-PL,2026-12-30,19:30,Coventry,Brentford,4.2,4.1,1.75,1.62,2.3
-PL,2026-12-30,19:30,Crystal Palace,Bournemouth,3.6,3.75,2.0,1.67,2.2
-PL,2026-12-30,19:30,Fulham,Arsenal,6.5,4.33,1.5,1.73,2.1
-PL,2026-12-30,19:30,Man United,Sunderland,1.57,4.33,5.5,1.67,2.2
-PL,2026-12-30,19:30,Newcastle,Nott'm Forest,2.1,3.5,3.4,1.8,2.0
-PL,2026-12-30,20:15,Aston Villa,Liverpool,2.55,3.8,2.5,1.44,2.75
-PL,2026-12-30,20:15,Ipswich,Chelsea,5.25,4.33,1.6,1.62,2.3
-CHAMP,2026-12-29,18:00,Wrexham,Blackburn,1.8,3.5,4.5,2.1,1.73
-CHAMP,2026-12-29,19:45,Bristol City,Stoke,3.1,3.3,2.3,2.1,1.73
-CHAMP,2026-12-29,19:45,Burnley,Lincoln,2.15,3.4,3.25,1.91,1.91
-CHAMP,2026-12-29,19:45,Derby,Sheffield United,3.2,3.4,2.2,2.0,1.8
-CHAMP,2026-12-29,19:45,Middlesbrough,Bolton,1.4,4.75,6.5,1.5,2.63
-CHAMP,2026-12-29,19:45,Millwall,Portsmouth,1.85,3.5,4.2,2.1,1.73
-CHAMP,2026-12-29,19:45,Norwich,Charlton,1.55,4.2,5.5,1.67,2.2
-CHAMP,2026-12-29,19:45,Swansea,QPR,2.0,3.7,3.4,1.67,2.2
-CHAMP,2026-12-29,19:45,Watford,Wolves,4.75,3.9,1.67,1.67,2.2
-CHAMP,2026-12-29,19:45,West Brom,Preston,1.42,4.75,7.0,1.73,2.1
-CHAMP,2026-12-29,20:00,Birmingham,Cardiff,1.85,4.1,3.6,1.36,3.2
-CHAMP,2026-12-29,20:15,Southampton,West Ham,2.55,3.75,2.55,1.57,2.38
-POR,2026-12-29,18:45,Casa Pia,Famalicao,2.75,3.3,2.45,2.15,1.67
-POR,2026-12-29,20:45,Benfica,Sp Lisbon,1.66,4.0,4.75,1.57,2.35
-POR,2026-12-30,20:15,Estoril,Alverca,2.5,3.3,2.65,1.85,1.95
-SCO,2026-12-30,19:45,Aberdeen,Motherwell,2.15,3.7,3.0,1.73,2.1
-SCO,2026-12-30,19:45,Dundee United,Celtic,5.25,4.75,1.5,1.36,3.2
-SCO,2026-12-30,19:45,Hibernian,St Mirren,1.7,4.0,4.5,1.67,2.2
-SCO,2026-12-30,19:45,Kilmarnock,Falkirk,2.1,3.75,3.1,1.67,2.2
-SCO,2026-12-30,19:45,Rangers,Dundee,1.14,7.5,17.0,1.33,3.4
-SCO,2026-12-30,19:45,St Johnstone,Hearts,4.75,4.33,1.57,1.5,2.63
+PL,2027-01-01,20:00,Leeds,Everton,1.8,3.5,4.75,2.0,1.8
+PL,2027-01-02,12:30,Brighton,Man United,1.83,4.0,3.9,1.53,2.5
+PL,2027-01-02,15:00,Arsenal,Ipswich,1.17,8.0,15.0,1.44,2.75
+PL,2027-01-02,15:00,Brentford,Crystal Palace,1.57,4.33,5.5,1.57,2.38
+PL,2027-01-02,15:00,Liverpool,Coventry,1.25,6.25,12.0,1.36,3.2
+PL,2027-01-02,15:00,Nott'm Forest,Fulham,1.9,3.5,4.1,2.0,1.8
+PL,2027-01-02,15:00,Sunderland,Hull,2.0,3.3,4.0,2.2,1.67
+PL,2027-01-02,17:30,Bournemouth,Aston Villa,2.25,3.7,2.9,1.62,2.3
+PL,2027-01-03,14:00,Chelsea,Newcastle,1.75,4.1,4.2,1.57,2.38
+PL,2027-01-03,16:30,Man City,Tottenham,1.65,4.2,5.0,1.57,2.38
+CHAMP,2027-01-01,12:30,Millwall,Wolves,3.4,3.5,2.05,1.91,1.91
+CHAMP,2027-01-01,15:00,Birmingham,Portsmouth,1.73,3.8,4.5,2.0,1.8
+CHAMP,2027-01-01,15:00,Bristol City,West Ham,5.25,3.8,1.65,1.8,2.0
+CHAMP,2027-01-01,15:00,Derby,Blackburn,2.3,3.4,3.0,1.91,1.91
+CHAMP,2027-01-01,15:00,Middlesbrough,Preston,1.3,5.75,9.0,1.5,2.63
+CHAMP,2027-01-01,15:00,Norwich,Lincoln,1.62,4.1,5.0,1.73,2.1
+CHAMP,2027-01-01,15:00,Southampton,Cardiff,1.91,4.1,3.4,1.33,3.4
+CHAMP,2027-01-01,15:00,Swansea,Charlton,1.53,4.1,5.75,1.67,2.2
+CHAMP,2027-01-01,15:00,Watford,QPR,2.9,3.4,2.35,1.8,2.0
+CHAMP,2027-01-01,15:00,West Brom,Stoke,2.2,3.4,3.2,2.1,1.73
+CHAMP,2027-01-01,15:00,Wrexham,Bolton,1.91,3.5,3.9,2.0,1.8
+CHAMP,2027-01-01,17:30,Burnley,Sheffield United,3.2,3.4,2.2,1.91,1.91
+L1,2027-01-02,16:00,Brest,Marseille,2.7,3.6,2.45,1.67,2.2
+L1,2027-01-02,20:00,Lorient,Auxerre,1.7,3.6,5.25,2.1,1.73
+L1,2027-01-02,20:00,Monaco,Nice,1.91,3.7,3.9,1.67,2.2
+L1,2027-01-02,20:00,Toulouse,Angers,1.5,4.33,6.5,1.62,2.3
+L1,2027-01-02,20:00,Troyes,Rennes,3.75,3.6,1.95,1.62,2.3
+L1,2027-01-03,14:00,Le Mans,Lyon,3.9,3.4,2.0,1.91,1.91
+L1,2027-01-03,16:15,Lille,Strasbourg,1.91,3.4,4.2,1.91,1.91
+L1,2027-01-03,16:15,Paris FC,Le Havre,1.33,5.25,9.0,1.53,2.5
+L1,2027-01-03,19:45,Lens,Paris SG,5.25,4.2,1.6,1.44,2.75
+L2,2027-01-02,18:00,Clermont,Pau FC,3.1,3.1,2.15,2.0,1.8
+L2,2027-01-02,18:00,Dijon,Nantes,2.7,3.1,2.38,1.95,1.85
+L2,2027-01-02,18:00,Dunkerque,Boulogne,2.3,3.0,2.9,1.9,1.9
+L2,2027-01-02,18:00,Grenoble,Sochaux,2.3,2.88,2.9,2.4,1.53
+L2,2027-01-02,18:00,Montpellier,Guingamp,1.9,3.2,3.7,1.85,1.95
+L2,2027-01-02,18:00,Rodez,Red Star,2.45,3.3,2.45,1.62,2.25
+L2,2027-01-04,19:45,Annecy,St Etienne,4.5,3.5,1.65,1.7,2.1
+L2,2027-01-04,19:45,Metz,Nancy,3.0,3.2,2.15,1.95,1.85
+L2,2027-01-04,19:45,Reims,Laval,1.67,3.4,4.33,1.73,2.08
+SA,2027-01-02,11:30,Cagliari,Genoa,2.7,3.0,2.88,2.5,1.53
+SA,2027-01-02,14:00,Fiorentina,Lazio,3.6,3.9,1.91,1.62,2.3
+SA,2027-01-02,14:00,Torino,Venezia,2.25,3.25,3.3,2.0,1.8
+SA,2027-01-02,17:00,Roma,Frosinone,1.45,5.0,6.0,1.22,4.33
+SA,2027-01-02,19:45,Monza,Milan,4.75,3.7,1.75,1.73,2.1
+SA,2027-01-03,11:30,Inter,Sassuolo,1.22,7.0,11.0,1.33,3.4
+SA,2027-01-03,14:00,Como,Lecce,1.25,6.0,11.0,1.5,2.63
+SA,2027-01-03,14:00,Udinese,Atalanta,3.4,3.6,2.1,1.67,2.2
+SA,2027-01-03,17:00,Parma,Napoli,8.0,4.75,1.4,1.67,2.2
+SA,2027-01-03,19:45,Bologna,Juventus,4.1,3.4,1.95,2.1,1.73
+POR,2027-01-02,20:30,Sp Lisbon,Santa Clara,1.3,4.75,9.5,1.67,2.15
+POR,2027-01-03,15:30,Moreirense,Academico Viseu,2.55,3.25,2.65,2.05,1.75
+POR,2027-01-03,20:30,Guimaraes,Rio Ave,1.49,4.0,6.0,1.7,2.1
+POR,2027-01-04,20:15,Estoril,Maritimo,2.05,3.4,3.4,1.85,1.95
+SCO,2027-01-02,12:30,Dundee,Dundee United,2.9,3.6,2.25,1.67,2.2
+SCO,2027-01-02,15:00,Falkirk,Hibernian,3.2,3.4,2.2,1.8,2.0
+SCO,2027-01-02,15:00,Hearts,Kilmarnock,1.33,5.25,8.0,1.4,3.0
+SCO,2027-01-02,15:00,Motherwell,St Johnstone,1.95,3.6,3.6,1.8,2.0
+SCO,2027-01-03,12:00,Rangers,Celtic,1.75,4.0,4.0,1.57,2.38
+SCO,2027-01-03,14:30,St Mirren,Aberdeen,2.45,3.5,2.7,1.73,2.1
+LIGA,2027-01-02,13:00,Vallecano,Ath Madrid,5.0,4.0,1.67,1.73,2.1
+LIGA,2027-01-02,15:15,Levante,Valencia,2.6,3.3,2.7,2.0,1.8
+LIGA,2027-01-02,17:30,Sociedad,Osasuna,1.6,4.33,5.0,1.62,2.3
+LIGA,2027-01-02,20:00,Espanol,Barcelona,12.0,9.0,1.17,1.29,3.75
+LIGA,2027-01-03,13:00,Villarreal,Sevilla,1.9,3.9,3.75,1.62,2.3
+LIGA,2027-01-03,15:15,Real Madrid,Getafe,1.09,11.0,23.0,1.33,3.4
+LIGA,2027-01-03,17:30,Malaga,Elche,2.55,3.4,2.7,1.73,2.1
+LIGA,2027-01-03,17:30,Santander,Ath Bilbao,4.5,4.1,1.7,1.44,2.75
+LIGA,2027-01-03,20:00,Celta,La Coruna,1.91,3.4,4.2,2.0,1.8
+LIGA,2027-01-04,20:00,Betis,Alaves,1.7,3.9,4.75,1.62,2.3
+LIGA2,2027-01-02,13:00,Eibar,Sociedad B,1.71,3.6,4.5,1.73,2.08
+LIGA2,2027-01-02,15:15,Girona,Sabadell,1.86,3.5,4.1,2.15,1.67
+LIGA2,2027-01-02,17:30,Valladolid,Burgos,1.79,3.5,4.2,2.05,1.75
+LIGA2,2027-01-02,20:00,Granada,Almeria,2.5,3.25,2.7,2.1,1.7
+LIGA2,2027-01-03,13:00,Cordoba,Andorra,1.81,3.6,4.0,1.53,2.4
+LIGA2,2027-01-03,15:15,Cadiz,Albacete,2.6,3.3,2.6,1.85,1.95
+LIGA2,2027-01-03,17:30,Las Palmas,Tenerife,2.0,3.3,3.6,2.08,1.73
+LIGA2,2027-01-03,17:30,Oviedo,Castellon,3.75,3.5,1.9,1.95,1.85
+LIGA2,2027-01-03,20:00,Mallorca,Sp Gijon,1.71,3.4,5.0,2.15,1.67
+LIGA2,2027-01-04,18:00,Leganes,Celta B,1.71,3.6,4.5,1.75,2.05
+LIGA2,2027-01-04,20:00,Eldense,Ceuta,1.62,3.5,5.5,1.9,1.9
 JPN,2026-12-19,04:00,Chiba,Cerezo Osaka,2.5,3.4,2.6,,
 JPN,2026-12-19,04:00,Kyoto,Okayama,2.33,3.4,2.75,,
 JPN,2026-12-19,05:00,Mito,FC Tokyo,7.0,4.5,1.41,,
