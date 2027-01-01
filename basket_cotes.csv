@@ -1672,12 +1672,53 @@ NCAA,2027-01-01 19:00:00Z,Marist Red Foxes,Canisius Golden Griffins,2027-01-01 1
 NCAA,2027-01-01 20:00:00Z,Siena Saints,Iona Gaels,2027-01-01 13:51:51Z,Draft Kings,-8.5,165.5,1.267,3.97
 NCAA,2027-01-01 21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,2027-01-01 13:51:51Z,Draft Kings,-1.5,139.5,1.826,2.0
 NCAA,2027-01-01 21:00:00Z,Murray State Racers,Drake Bulldogs,2027-01-01 13:51:51Z,Draft Kings,-15.5,153.5,1.055,12.2
-NBA,2027-01-01 22:00:00Z,Washington Wizards,San Antonio Spurs,2027-01-01 13:51:17Z,Draft Kings,12.5,217.5,5.98,1.145
-NCAA,2027-01-01 22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01 13:51:51Z,Draft Kings,-2.5,161.5,1.588,2.41
-NCAA,2027-01-01 22:00:00Z,Belmont Bruins,UIC Flames,2027-01-01 13:51:51Z,Draft Kings,1.5,136.5,1.935,1.885
-NCAA,2027-01-02 00:00:00Z,Rider Broncs,Fairfield Stags,2027-01-01 13:51:51Z,Draft Kings,9.5,138.5,4.66,1.212
-NBA,2027-01-02 00:30:00Z,Detroit Pistons,Orlando Magic,2027-01-01 13:51:17Z,Draft Kings,-7.5,211.5,1.373,3.2
-NBA,2027-01-02 00:30:00Z,Toronto Raptors,LA Clippers,2027-01-01 13:51:17Z,Draft Kings,-8.5,218.5,1.29,3.77
-NBA,2027-01-02 01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,2027-01-01 13:51:17Z,Draft Kings,11.5,228.5,5.46,1.164
-NBA,2027-01-02 01:30:00Z,Houston Rockets,Dallas Mavericks,2027-01-01 13:51:17Z,Draft Kings,-14.5,221.5,1.114,7.0
-NBA,2027-01-02 02:30:00Z,Utah Jazz,Boston Celtics,2027-01-01 13:51:17Z,Draft Kings,8.5,226.5,3.78,1.287
+NBA,2027-01-01 22:00:00Z,Washington Wizards,San Antonio Spurs,2027-01-01 21:29:18Z,Draft Kings,11.5,216.5,5.12,1.183
+NCAA,2027-01-01 22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01 21:29:44Z,Draft Kings,-4.5,162.5,1.524,2.57
+NCAA,2027-01-01 22:00:00Z,Belmont Bruins,UIC Flames,2027-01-01 21:29:44Z,Draft Kings,1.5,134.5,2.01,1.82
+NCAA,2027-01-02 00:00:00Z,Rider Broncs,Fairfield Stags,2027-01-01 21:29:44Z,Draft Kings,9.5,138.5,4.51,1.222
+NBA,2027-01-02 00:30:00Z,Detroit Pistons,Orlando Magic,2027-01-01 21:29:18Z,Draft Kings,-6.5,213.5,1.386,3.12
+NBA,2027-01-02 00:30:00Z,Toronto Raptors,LA Clippers,2027-01-01 21:29:18Z,Draft Kings,-9.5,217.5,1.262,4.02
+NBA,2027-01-02 01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,2027-01-01 21:29:18Z,Draft Kings,12.5,229.5,5.11,1.183
+NBA,2027-01-02 01:30:00Z,Houston Rockets,Dallas Mavericks,2027-01-01 21:29:18Z,Draft Kings,-13.5,219.5,1.141,6.1
+NBA,2027-01-02 02:30:00Z,Utah Jazz,Boston Celtics,2027-01-01 21:29:18Z,Draft Kings,8.5,224.5,3.42,1.336
+NCAA,2027-01-02 17:00:00Z,Iowa State Cyclones,Arizona Wildcats,2027-01-01 21:29:44Z,Draft Kings,-4.5,150.5,1.621,2.33
+NCAA,2027-01-02 17:00:00Z,Cincinnati Bearcats,Texas Tech Red Raiders,2027-01-01 21:29:44Z,Draft Kings,-1.5,137.5,1.82,2.01
+NCAA,2027-01-02 17:00:00Z,Baylor Bears,Kansas State Wildcats,2027-01-01 21:29:44Z,Draft Kings,-15.5,152.5,,
+NCAA,2027-01-02 17:00:00Z,Purdue Boilermakers,Rutgers Scarlet Knights,2027-01-01 21:29:44Z,Draft Kings,-8.5,149.5,1.284,3.8
+NCAA,2027-01-02 17:00:00Z,Iowa Hawkeyes,Ohio State Buckeyes,2027-01-01 21:29:44Z,Draft Kings,-3.5,142.5,1.645,2.28
+NCAA,2027-01-02 17:00:00Z,Xavier Musketeers,Seton Hall Pirates,2027-01-01 21:29:44Z,Draft Kings,-7.5,140.5,1.306,3.62
+NCAA,2027-01-02 17:00:00Z,Syracuse Orange,Georgia Tech Yellow Jackets,2027-01-01 21:29:44Z,Draft Kings,-15.5,150.5,,
+NCAA,2027-01-02 17:00:00Z,Campbell Fighting Camels,Towson Tigers,2027-01-01 21:29:44Z,Draft Kings,-1.5,138.5,1.885,1.935
+NCAA,2027-01-02 17:30:00Z,VCU Rams,Duquesne Dukes,2027-01-01 21:29:44Z,Draft Kings,-14.5,144.5,,
+NCAA,2027-01-02 18:00:00Z,Ole Miss Rebels,Georgia Bulldogs,2027-01-01 21:29:44Z,Draft Kings,-8.5,148.5,1.251,4.14
+NCAA,2027-01-02 18:00:00Z,NC State Wolfpack,Clemson Tigers,2027-01-01 21:29:44Z,Draft Kings,-8.5,140.5,1.285,3.8
+NCAA,2027-01-02 18:30:00Z,Kansas Jayhawks,West Virginia Mountaineers,2027-01-01 21:29:44Z,Draft Kings,-8.5,146.5,1.299,3.67
+NCAA,2027-01-02 19:00:00Z,Indiana Hoosiers,USC Trojans,2027-01-01 21:29:44Z,Draft Kings,-6.5,154.5,1.352,3.29
+NCAA,2027-01-02 19:00:00Z,Pittsburgh Panthers,Miami Hurricanes,2027-01-01 21:29:44Z,Draft Kings,5.5,150.5,3.06,1.394
+NCAA,2027-01-02 19:00:00Z,Penn State Nittany Lions,Oregon Ducks,2027-01-01 21:29:44Z,Draft Kings,1.5,154.5,2.09,1.763
+NCAA,2027-01-02 19:00:00Z,Michigan Wolverines,Washington Huskies,2027-01-01 21:29:44Z,Draft Kings,-11.5,162.5,,
+NCAA,2027-01-02 19:00:00Z,DePaul Blue Demons,Providence Friars,2027-01-01 21:29:44Z,Draft Kings,1.5,137.5,1.926,1.893
+NCAA,2027-01-02 19:15:00Z,Duke Blue Devils,California Golden Bears,2027-01-01 21:29:44Z,Draft Kings,-16.5,145.5,,
+NCAA,2027-01-02 20:30:00Z,LSU Tigers,South Carolina Gamecocks,2027-01-01 21:29:44Z,Draft Kings,-12.5,149.5,1.118,7.1
+NCAA,2027-01-02 20:30:00Z,Wake Forest Demon Deacons,Virginia Tech Hokies,2027-01-01 21:29:44Z,Draft Kings,-1.5,152.5,1.806,2.03
+NCAA,2027-01-02 20:45:00Z,Nebraska Cornhuskers,Michigan State Spartans,2027-01-01 21:29:44Z,Draft Kings,-3.5,149.5,1.613,2.35
+NCAA,2027-01-02 21:00:00Z,Oklahoma Sooners,Kentucky Wildcats,2027-01-01 21:29:44Z,Draft Kings,1.5,142.5,1.99,1.833
+NCAA,2027-01-02 21:00:00Z,UCF Knights,Utah Utes,2027-01-01 21:29:44Z,Draft Kings,-11.5,148.5,1.128,6.68
+NCAA,2027-01-02 21:00:00Z,Boston College Eagles,North Carolina Tar Heels,2027-01-01 21:29:44Z,Draft Kings,1.5,146.5,2.03,1.806
+NCAA,2027-01-02 21:00:00Z,Arkansas Razorbacks,Missouri Tigers,2027-01-01 21:29:44Z,Draft Kings,-7.5,152.5,1.353,3.29
+NCAA,2027-01-02 22:00:00Z,San José State Spartans,Hawai'i Rainbow Warriors,2027-01-01 21:29:44Z,Draft Kings,-3.5,147.5,1.645,2.28
+NCAA,2027-01-02 23:00:00Z,Texas Longhorns,Florida Gators,2027-01-01 21:29:44Z,Draft Kings,-2.5,155.5,1.741,2.12
+NCAA,2027-01-02 23:00:00Z,Virginia Cavaliers,SMU Mustangs,2027-01-01 21:29:44Z,Draft Kings,-14.5,150.5,,
+NCAA,2027-01-02 23:00:00Z,Maryland Terrapins,UCLA Bruins,2027-01-01 21:29:44Z,Draft Kings,5.5,147.5,2.85,1.442
+NCAA,2027-01-02 23:00:00Z,Louisville Cardinals,Stanford Cardinal,2027-01-01 21:29:44Z,Draft Kings,-11.5,139.5,1.147,6.06
+NCAA,2027-01-02 23:00:00Z,Mississippi State Bulldogs,Alabama Crimson Tide,2027-01-01 21:29:44Z,Draft Kings,1.5,164.5,1.99,1.84
+NCAA,2027-01-03 00:00:00Z,Pacific Tigers,Santa Clara Broncos,2027-01-01 21:29:44Z,Draft Kings,4.5,151.5,2.73,1.474
+NCAA,2027-01-03 01:00:00Z,Wisconsin Badgers,Illinois Fighting Illini,2027-01-01 21:29:44Z,Draft Kings,13.5,167.5,,
+NCAA,2027-01-03 01:00:00Z,Houston Cougars,TCU Horned Frogs,2027-01-01 21:29:44Z,Draft Kings,-13.5,143.5,1.096,8.2
+NCAA,2027-01-03 01:00:00Z,Tennessee Volunteers,Vanderbilt Commodores,2027-01-01 21:29:44Z,Draft Kings,2.5,145.5,2.21,1.68
+NCAA,2027-01-03 01:00:00Z,Oklahoma State Cowboys,Colorado Buffaloes,2027-01-01 21:29:44Z,Draft Kings,-12.5,155.5,,
+NCAA,2027-01-03 01:30:00Z,Texas A&M Aggies,Auburn Tigers,2027-01-01 21:29:44Z,Draft Kings,-4.5,165.5,1.526,2.56
+NCAA,2027-01-03 03:00:00Z,Arizona State Sun Devils,BYU Cougars,2027-01-01 21:29:44Z,Draft Kings,1.5,151.5,2.04,1.794
+NCAA,2027-01-03 03:00:00Z,Seattle U Redhawks,Loyola Marymount Lions,2027-01-01 21:29:44Z,Draft Kings,-12.5,143.5,,
+NCAA,2027-01-03 03:00:00Z,Saint Mary's Gaels,San Diego Toreros,2027-01-01 21:29:44Z,Draft Kings,-11.5,152.5,,
+NCAA,2027-01-03 03:00:00Z,Sacramento State Hornets,Cal State Bakersfield Roadrunners,2027-01-01 21:29:44Z,Draft Kings,-2.5,155.5,1.746,2.11
