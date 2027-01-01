@@ -1,7 +1,5 @@
 competition,DateUtc,HomeTeam,AwayTeam,Neutre
 NED,2026-09-08 12:00:00Z,FC Utrecht,Go Ahead Eagles,
-AUS,2027-01-01 04:00:00Z,Auckland FC,Adelaide United FC,
-AUS,2027-01-01 08:00:00Z,Western Sydney Wanderers FC,Macarthur FC,
 CHAMP,2027-01-01 12:30:00Z,Millwall,Wolverhampton Wanderers,
 CHAMP,2027-01-01 15:00:00Z,Birmingham City,Portsmouth,
 CHAMP,2027-01-01 15:00:00Z,Bristol City,West Ham United,
@@ -185,6 +183,9 @@ BL,2027-01-13 19:30:00Z,Sport-Club Freiburg,Hamburger SV,
 SCO,2027-01-13 19:45:00Z,Celtic,Hibernian,
 SCO,2027-01-13 20:00:00Z,St. Johnstone,Rangers,
 AUS,2027-01-14 08:40:00Z,Macarthur FC,Wellington Phoenix,
+INT,2027-01-14 10:30:00Z,Iraq,Australia,False
+INT,2027-01-14 13:30:00Z,China,Syria,False
+INT,2027-01-14 16:30:00Z,Singapore,Tajikistan,False
 BL,2027-01-14 19:30:00Z,FC Schalke 04,SV Werder Bremen,
 AUS,2027-01-15 08:40:00Z,Melbourne Victory,Auckland FC,
 TUR,2027-01-15 17:00:00Z,Gaziantep,Galatasaray,

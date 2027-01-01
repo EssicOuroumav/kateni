@@ -1663,11 +1663,21 @@ NCAA,2027-01-01 01:30:00Z,Southern Indiana Screaming Eagles,Tennessee State Tige
 NBA,2027-01-01 02:00:00Z,Phoenix Suns,New York Knicks,2026-12-31 21:05:28Z,Draft Kings,-1.5,212.5,1.82,2.03
 NCAA,2027-01-01 02:00:00Z,California Baptist Lancers,UC Santa Barbara Gauchos,2026-12-31 21:06:06Z,Draft Kings,9.5,139.5,4.61,1.216
 NCAA,2027-01-01 02:00:00Z,Idaho Vandals,Utah Tech Trailblazers,2026-12-31 21:06:06Z,Draft Kings,-6.5,154.5,1.389,3.09
-NCAA,2027-01-01 19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,2026-12-31 21:06:06Z,Draft Kings,-4.5,131.5,1.526,2.57
-NCAA,2027-01-01 19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,2026-12-31 21:06:06Z,Draft Kings,-4.5,154.5,1.529,2.55
-NCAA,2027-01-01 19:00:00Z,Manhattan Jaspers,Merrimack Warriors,2026-12-31 21:06:06Z,Draft Kings,3.5,134.5,2.36,1.606
-NCAA,2027-01-01 19:00:00Z,Marist Red Foxes,Canisius Golden Griffins,2026-12-31 21:06:06Z,Draft Kings,-11.5,131.5,,
-NCAA,2027-01-01 20:00:00Z,Siena Saints,Iona Gaels,2026-12-31 21:06:06Z,Draft Kings,-8.5,162.5,1.301,3.66
-NCAA,2027-01-01 21:00:00Z,Murray State Racers,Drake Bulldogs,2026-12-31 21:06:06Z,Draft Kings,-16.5,153.5,,
-NCAA,2027-01-01 22:00:00Z,Belmont Bruins,UIC Flames,2026-12-31 21:06:06Z,Draft Kings,1.5,136.5,1.98,1.847
-NCAA,2027-01-02 00:00:00Z,Rider Broncs,Fairfield Stags,2026-12-31 21:06:06Z,Draft Kings,9.5,139.5,4.26,1.241
+NCAA,2027-01-01 19:00:00Z,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01 13:51:51Z,Draft Kings,-3.5,130.5,1.595,2.38
+NCAA,2027-01-01 19:00:00Z,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01 13:51:51Z,Draft Kings,-5.5,153.5,1.465,2.76
+NCAA,2027-01-01 19:00:00Z,Manhattan Jaspers,Merrimack Warriors,2027-01-01 13:51:51Z,Draft Kings,4.5,133.5,2.47,1.559
+NCAA,2027-01-01 19:00:00Z,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01 13:51:51Z,Draft Kings,-1.5,142.5,1.862,1.962
+NCAA,2027-01-01 19:00:00Z,Winthrop Eagles,Gardner-Webb Runnin' Bulldogs,2027-01-01 13:51:51Z,Draft Kings,-5.5,157.5,1.448,2.82
+NCAA,2027-01-01 19:00:00Z,Marist Red Foxes,Canisius Golden Griffins,2027-01-01 13:51:51Z,Draft Kings,-12.5,131.5,1.112,7.4
+NCAA,2027-01-01 20:00:00Z,Siena Saints,Iona Gaels,2027-01-01 13:51:51Z,Draft Kings,-8.5,165.5,1.267,3.97
+NCAA,2027-01-01 21:00:00Z,Radford Highlanders,Presbyterian Blue Hose,2027-01-01 13:51:51Z,Draft Kings,-1.5,139.5,1.826,2.0
+NCAA,2027-01-01 21:00:00Z,Murray State Racers,Drake Bulldogs,2027-01-01 13:51:51Z,Draft Kings,-15.5,153.5,1.055,12.2
+NBA,2027-01-01 22:00:00Z,Washington Wizards,San Antonio Spurs,2027-01-01 13:51:17Z,Draft Kings,12.5,217.5,5.98,1.145
+NCAA,2027-01-01 22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01 13:51:51Z,Draft Kings,-2.5,161.5,1.588,2.41
+NCAA,2027-01-01 22:00:00Z,Belmont Bruins,UIC Flames,2027-01-01 13:51:51Z,Draft Kings,1.5,136.5,1.935,1.885
+NCAA,2027-01-02 00:00:00Z,Rider Broncs,Fairfield Stags,2027-01-01 13:51:51Z,Draft Kings,9.5,138.5,4.66,1.212
+NBA,2027-01-02 00:30:00Z,Detroit Pistons,Orlando Magic,2027-01-01 13:51:17Z,Draft Kings,-7.5,211.5,1.373,3.2
+NBA,2027-01-02 00:30:00Z,Toronto Raptors,LA Clippers,2027-01-01 13:51:17Z,Draft Kings,-8.5,218.5,1.29,3.77
+NBA,2027-01-02 01:00:00Z,Milwaukee Bucks,Philadelphia 76ers,2027-01-01 13:51:17Z,Draft Kings,11.5,228.5,5.46,1.164
+NBA,2027-01-02 01:30:00Z,Houston Rockets,Dallas Mavericks,2027-01-01 13:51:17Z,Draft Kings,-14.5,221.5,1.114,7.0
+NBA,2027-01-02 02:30:00Z,Utah Jazz,Boston Celtics,2027-01-01 13:51:17Z,Draft Kings,8.5,226.5,3.78,1.287
